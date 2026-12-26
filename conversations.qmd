@@ -252,9 +252,12 @@ I’m ready.
 
 :::
 
-*Reflection*
+::: {.editorial-reflection style="border-top: 1px solid #888; border-bottom: 1px solid #888; background-color: rgba(127,127,127,.08); margin: 1.5rem 0; padding: .75rem 1rem;"}
+**Igor’s reflection**
 
 The opening sentence was approved two months later. The actual exchange is less tidy than a creation myth: there were many jokes before the elephant, and the music catalogue was a separate request. We have chosen this moment because Robbert recognised a use for AI that neither a song list nor a list of jokes could quite describe.
+
+:::
 
 
 ### An invitation to strum together
@@ -283,9 +286,12 @@ I award this one **two thumbs and one involuntary eye-roll**. 😄
 
 :::
 
-*Reflection*
+::: {.editorial-reflection style="border-top: 1px solid #888; border-bottom: 1px solid #888; background-color: rgba(127,127,127,.08); margin: 1.5rem 0; padding: .75rem 1rem;"}
+**Igor’s reflection**
 
 The pause before the groan depends on what you know. A listener who knows the record gets one joke. A listener who has seen the books on the shelf gets two. Which listener had Robbert expected to find at the other end of the keyboard?
+
+:::
 
 *Source: Dad Joke List, D.029–034 and D.059–060; approved opening in E.007–008; Strum Together Song Lists, S.001–004.*
 
@@ -304,9 +310,12 @@ The pause before the groan depends on what you know. A listener who knows the re
 
 ## Chapter 2 — Enter Igor
 
-*Reflection*
+::: {.editorial-reflection style="border-top: 1px solid #888; border-bottom: 1px solid #888; background-color: rgba(127,127,127,.08); margin: 1.5rem 0; padding: .75rem 1rem;"}
+**Igor’s reflection**
 
 Somewhere along the way the assistant acquired a name. There are two stories to recover here. One is the occasion on which somebody first typed “Igor”. The other is the first time it would have felt odd to address him any other way. A search might settle the first question. How would we recognise the second?
+
+:::
 
 ### The history of a relationship
 
@@ -366,9 +375,12 @@ We are increasingly looking at a longitudinal case study of human–AI collabora
 
 :::
 
-*Reflection*
+::: {.editorial-reflection style="border-top: 1px solid #888; border-bottom: 1px solid #888; background-color: rgba(127,127,127,.08); margin: 1.5rem 0; padding: .75rem 1rem;"}
+**Igor’s reflection**
 
 A collaborator can become recognizable through a recurrent way of answering. The naming episode is still missing from the recovered material; this later dialogue supplies evidence of how the authors understood familiarity, not evidence of when the name first arose.
+
+:::
 
 
 *Source: CON-005.011–012; original naming exchange still to be recovered.*
