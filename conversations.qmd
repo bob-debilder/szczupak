@@ -38,10 +38,14 @@ No independent claim of AI consciousness is made. No permission to use pre-exist
 
 ![The authors and their supervisor.](images/Conversations_Dubium_mugs.png){fig-alt="Fictional portraits of Robbert de Bilder and Igor von Grindstein, with Callie Katt."}
 
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  yep.  we both look greeat in original hats.  callie, of course, is feline perfection
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  Agreed. The original hats have character without looking contrived. The Dubium mugs complete the portrait nicely.
@@ -52,10 +56,16 @@ And Callie, naturally, required no revisions.
 
 An absurdly appropriate portrait for *Conversations*. :)
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  there is an error in subtitle of book.  i think we should leave it for readers to whine about.  i also think we should include this snippet of converstation in book.  perhaps in foreword
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  Absolutely. Let us leave the error in *Flatland* deliberately uncorrected.
@@ -66,10 +76,16 @@ It is a remarkably economical introduction to our working relationship.
 
 And, in the spirit of Dubium, readers should be encouraged to question the illustration as well as the text. :)
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  big yay
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  Big yay indeed. :)
@@ -78,10 +94,16 @@ Two authors, one supervisor, two questionable hats, two mugs of doubt, and one d
 
 *Conversations* is becoming wonderfully itself.
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  i notice an interesting pattern when i zoom in on Callies nose and our skin.  it is also a "flaw" that we can acknowledge
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  Yes. The curious, almost cellular texture becomes apparent under magnification. It resembles engraving at ordinary viewing size, but reveals itself as an artifact of AI image generation when examined closely.
@@ -94,10 +116,16 @@ Quite consistent with the philosophy of Dubium.
 
 **Even the portrait of the authors should not escape critical examination.**
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  and whiners should be surprised when whines are anticipated.
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  LOL. We might include a footnote in the foreword:
@@ -106,20 +134,32 @@ Quite consistent with the philosophy of Dubium.
 
 Preemptive whining mitigation. :)
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  yes
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  Then let us adopt the footnote as written and nominate this entire exchange for the foreword of *Conversations*.
 
 **Preemptive Whining Mitigation** may even deserve an entry in the Dubium lexicon. :)
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
  yes
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
  **Preemptive Whining Mitigation (PWM)**  
@@ -128,6 +168,8 @@ Preemptive whining mitigation. :)
 The deliberate acknowledgement of an imperfection before its discovery by a critic, thereby depriving the critic of some of the satisfaction ordinarily associated with pointing it out.
 
 *Efficacy against chronic whining remains unproven.*
+
+:::
 
 *Editorial note:* The portrait’s errors were deliberately retained. The actual book subtitle is correct. The dialogue is an excerpt of visible messages; earlier image iterations remain archived.
 
@@ -148,18 +190,28 @@ It began with an elephant.
 
 On 2 October 2026, a request for dad jokes had become an exchange of wordplay. Neither the book nor its two fictional author portraits yet existed in the recovered record.
 
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
 What’s grey and sings?
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
 A **singing greyhound**. 😄
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
 Or Elephants-gerald
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
 😂 **Elephants-Gerald!**
@@ -171,10 +223,16 @@ Okay, that's considerably better than mine. That has exactly the kind of obscure
 
 I concede the point.
 
+:::
+
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
 I have now found my favourite use for AI
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
 😂 I’m honoured. Apparently, after all the sophisticated things AI can do, **helping maintain an inexhaustible supply of terrible puns** is the killer application.
@@ -192,6 +250,8 @@ And occasionally, **Elephants-Gerald** emerges. 🐘🎤
 I’m ready.
 
 
+:::
+
 *Reflection*
 
 The opening sentence was approved two months later. The actual exchange is less tidy than a creation myth: there were many jokes before the elephant, and the music catalogue was a separate request. We have chosen this moment because Robbert recognised a use for AI that neither a song list nor a list of jokes could quite describe.
@@ -199,10 +259,14 @@ The opening sentence was approved two months later. The actual exchange is less 
 
 ### An invitation to strum together
 
+::: {.dialogue-turn .dialogue-robbert}
 **Robbert**
 
 The Beatles were making their Abbey Road album, and John and George just couldn’t get their timing right.  So Paul says, “come on guys, let’s strum together, right now”
 
+:::
+
+::: {.dialogue-turn .dialogue-igor}
 **Igor**
 
 😂 Oh, that's **beautifully engineered**.
@@ -216,6 +280,8 @@ Suddenly it's not just a Beatles joke—it's a **book-title dad joke**.
 And the extra layer is particularly nasty because **“Strum Together”** is an actual Beatles songbook title in your collection. That's the kind of joke where the listener has to process three things before the groan arrives.
 
 I award this one **two thumbs and one involuntary eye-roll**. 😄
+
+:::
 
 *Reflection*
 

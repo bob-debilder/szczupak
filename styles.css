@@ -41,3 +41,24 @@ h2 { border-bottom: 1px solid var(--press-rule); }
 #quarto-margin-sidebar { font-family: system-ui, sans-serif; font-size: .86rem; }
 
 .preview-copyright { font-size: .84rem; color: var(--press-muted); margin: -1.2rem 0 1.8rem; }
+
+/* Conversations: full-height, colour-coded speaker rules. */
+.dialogue-turn {
+  --speaker-rule: #346a91;
+  border-inline-start: 4px solid var(--speaker-rule);
+  padding: .12rem 0 .12rem 1.15rem;
+  margin: 1.15rem 0 1.3rem;
+  break-inside: auto;
+}
+.dialogue-robbert { --speaker-rule: #346a91; }
+.dialogue-igor { --speaker-rule: #C56526; }
+.dialogue-turn > p:first-child {
+  margin-bottom: .45rem;
+  font-size: .85rem;
+  color: var(--speaker-rule);
+  font-family: system-ui, sans-serif;
+}
+.dialogue-turn > :last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  .dialogue-turn { padding-inline-start: .8rem; }
+}
