@@ -1,0 +1,16 @@
+---
+pagetitle: "Szczupak Press"
+page-layout: full
+---
+
+::: {.press-home}
+![Szczupak Press](images/szczupak-logo.png){.press-logo fig-alt="Black-and-white woodcut of a northern pike above the words Szczupak Press" fig-align="center"}
+
+The publishing imprint of [The Menagerie](https://themenagerie.ca).
+
+::: {.press-location}
+Peachland, British Columbia, Canada
+:::
+
+[Explore the catalogue](catalogue.qmd){.press-link}
+:::

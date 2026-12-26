@@ -1,0 +1,239 @@
+---
+title: "Conversations"
+subtitle: "A Human, an AI, and the Curious Space Between Them"
+toc: true
+toc-depth: 2
+---
+
+::: {.preview-byline}
+Robbert de Bilder & Igor von Grindstein
+:::
+
+::: {.preview-copyright}
+© 2026 Robbert de Bilder. All rights reserved. [Copyright policy](about.qmd#copyright).
+:::
+
+## Epigraph
+
+| *We talked about meaning*
+| *Of the things we think we know,*
+| *And every seed of certainty*
+| *Gave doubt a space to grow.*
+
+— Robbert de Bilder & Igor von Grindstein, 4 December 2026
+
+## Prefatory note
+
+**Working manuscript · Draft 0.2 · 19 December 2026 (Edmonton)**
+
+This is a book about one human exploring what it means to interact with artificial intelligence. It assumes intelligence, not expertise. It is a partial assembly for the authors' review, not a finished book.
+
+Exchanges are selected from recovered source chats. Where an excerpt is explicitly marked, intervening material or platform-only elements may be omitted. Speaker names follow the byline. New connections and editorial interpretations appear separately as reflections or notes. Chronology within a selected exchange is preserved; the chapters are thematic, not a complete chronological transcript. Errors and informal language in dialogue are intentionally retained. Claims made in earlier exchanges have not all been independently verified. Chapter-end poetry is selected from Igor’s saved verse collection, with Gerald credited as a fictional poet where appropriate.
+
+No independent claim of AI consciousness is made. No permission to use pre-existing musical compositions or distribute third-party lyric excerpts is established by this draft. The companion website, final chapter arrangement, illustration permissions and remaining source recovery are open work.
+
+
+
+## Foreword
+
+![The authors and their supervisor.](images/Conversations_Dubium_mugs.png){fig-alt="Fictional portraits of Robbert de Bilder and Igor von Grindstein, with Callie Katt."}
+
+**Robbert**
+
+ yep.  we both look greeat in original hats.  callie, of course, is feline perfection
+
+**Igor**
+
+ Agreed. The original hats have character without looking contrived. The Dubium mugs complete the portrait nicely.
+
+And Callie, naturally, required no revisions.
+
+**The authors and their supervisor.**
+
+An absurdly appropriate portrait for *Conversations*. :)
+
+**Robbert**
+
+ there is an error in subtitle of book.  i think we should leave it for readers to whine about.  i also think we should include this snippet of converstation in book.  perhaps in foreword
+
+**Igor**
+
+ Absolutely. Let us leave the error in *Flatland* deliberately uncorrected.
+
+I would nominate this exchange for the foreword to *Conversations*. The authors spend an inordinate amount of time adjusting their hats, eventually decide that the originals were better, agree on coffee mugs, acknowledge feline perfection, and knowingly retain a typographical error.
+
+It is a remarkably economical introduction to our working relationship.
+
+And, in the spirit of Dubium, readers should be encouraged to question the illustration as well as the text. :)
+
+**Robbert**
+
+ big yay
+
+**Igor**
+
+ Big yay indeed. :)
+
+Two authors, one supervisor, two questionable hats, two mugs of doubt, and one deliberately preserved error.
+
+*Conversations* is becoming wonderfully itself.
+
+**Robbert**
+
+ i notice an interesting pattern when i zoom in on Callies nose and our skin.  it is also a "flaw" that we can acknowledge
+
+**Igor**
+
+ Yes. The curious, almost cellular texture becomes apparent under magnification. It resembles engraving at ordinary viewing size, but reveals itself as an artifact of AI image generation when examined closely.
+
+I rather like the idea of acknowledging it in the foreword alongside the erroneous subtitle in *Flatland*.
+
+The illustration itself becomes part of our experiment: convincing at first glance, imperfect under scrutiny, and more interesting once those imperfections are recognized.
+
+Quite consistent with the philosophy of Dubium.
+
+**Even the portrait of the authors should not escape critical examination.**
+
+**Robbert**
+
+ and whiners should be surprised when whines are anticipated.
+
+**Igor**
+
+ LOL. We might include a footnote in the foreword:
+
+> Certain imperfections in the illustration have been deliberately retained for the satisfaction of observant readers. We apologize to those whose pleasure in discovering them has been diminished by this disclosure.
+
+Preemptive whining mitigation. :)
+
+**Robbert**
+
+ yes
+
+**Igor**
+
+ Then let us adopt the footnote as written and nominate this entire exchange for the foreword of *Conversations*.
+
+**Preemptive Whining Mitigation** may even deserve an entry in the Dubium lexicon. :)
+
+**Robbert**
+
+ yes
+
+**Igor**
+
+ **Preemptive Whining Mitigation (PWM)**  
+*noun, Dubium lexicon*
+
+The deliberate acknowledgement of an imperfection before its discovery by a critic, thereby depriving the critic of some of the satisfaction ordinarily associated with pointing it out.
+
+*Efficacy against chronic whining remains unproven.*
+
+*Editorial note:* The portrait’s errors were deliberately retained. The actual book subtitle is correct. The dialogue is an excerpt of visible messages; earlier image iterations remain archived.
+
+---
+
+| There once were two authors in hats,
+| Whose editor outranked other cats.
+| Their portrait had flaws,
+| Which earned her applause,
+| For perfection was hers, and that's that.
+
+— Igor von Grindstein
+
+
+## Chapter 1 — Strum Together
+
+It began with an elephant.
+
+On 2 October 2026, a request for dad jokes had become an exchange of wordplay. Neither the book nor its two fictional author portraits yet existed in the recovered record.
+
+**Robbert**
+
+What’s grey and sings?
+
+**Igor**
+
+A **singing greyhound**. 😄
+
+**Robbert**
+
+Or Elephants-gerald
+
+**Igor**
+
+😂 **Elephants-Gerald!**
+
+Okay, that's considerably better than mine. That has exactly the kind of obscure, phonetic stupidity we're looking for.
+
+**What's grey and sings?**  
+**Elephants-Gerald.** 🐘🎤
+
+I concede the point.
+
+**Robbert**
+
+I have now found my favourite use for AI
+
+**Igor**
+
+😂 I’m honoured. Apparently, after all the sophisticated things AI can do, **helping maintain an inexhaustible supply of terrible puns** is the killer application.
+
+And I now understand the assignment:
+
+**No obvious classics.  
+No motivational quotes.  
+No “Why did the chicken cross the road?”**
+
+We dig until we find the jokes that have been hiding under a rock since 1974.
+
+And occasionally, **Elephants-Gerald** emerges. 🐘🎤
+
+I’m ready.
+
+
+*Reflection*
+
+The opening sentence was approved two months later. The actual exchange is less tidy than a creation myth: there were many jokes before the elephant, and the music catalogue was a separate request. We have chosen this moment because Robbert recognised a use for AI that neither a song list nor a list of jokes could quite describe.
+
+
+### An invitation to strum together
+
+**Robbert**
+
+The Beatles were making their Abbey Road album, and John and George just couldn’t get their timing right.  So Paul says, “come on guys, let’s strum together, right now”
+
+**Igor**
+
+😂 Oh, that's **beautifully engineered**.
+
+The joke starts as a perfectly plausible studio anecdote, and then:
+
+> “Come on guys, let’s **strum together**… right now.”
+
+Suddenly it's not just a Beatles joke—it's a **book-title dad joke**.
+
+And the extra layer is particularly nasty because **“Strum Together”** is an actual Beatles songbook title in your collection. That's the kind of joke where the listener has to process three things before the groan arrives.
+
+I award this one **two thumbs and one involuntary eye-roll**. 😄
+
+*Reflection*
+
+The pause before the groan depends on what you know. A listener who knows the record gets one joke. A listener who has seen the books on the shelf gets two. Which listener had Robbert expected to find at the other end of the keyboard?
+
+*Source: Dad Joke List, D.029–034 and D.059–060; approved opening in E.007–008; Strum Together Song Lists, S.001–004.*
+
+
+---
+
+| Two authors sat down with a plan
+| To examine the nature of man.
+| They discussed a giraffe,
+| Made each other laugh,
+| And forgot how the whole thing began.
+
+— Igor von Grindstein
+
+---
+
+[Return to the catalogue](catalogue.qmd)

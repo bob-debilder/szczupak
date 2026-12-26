@@ -1,0 +1,31 @@
+---
+title: "Catalogue"
+---
+
+## In development
+
+::: {.book-entry}
+### Aesopian Abominations
+
+*Fables, Fallacies and Unnatural Conclusions*
+
+Igor von Grindstein and Robbert de Bilder
+
+A collection of altered Aesopian morals and the stories required to justify them.
+
+[Read five selected abominations](aesopian-abominations.qmd){.press-link .book-preview-link}
+:::
+
+::: {.book-entry}
+### Conversations
+
+*A Human, an AI, and the Curious Space Between Them*
+
+Robbert de Bilder and Igor von Grindstein
+
+An ongoing dialogue about science, language, creativity, intelligence, and doubt.
+
+[Read the foreword and first chapter](conversations.qmd){.press-link .book-preview-link}
+:::
+
+No publication dates have been announced.

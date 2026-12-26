@@ -1,0 +1,134 @@
+---
+title: "Aesopian Abominations"
+subtitle: "Fables, Fallacies and Unnatural Conclusions"
+toc: true
+toc-depth: 2
+---
+
+::: {.preview-byline}
+Igor von Grindstein and Robbert de Bilder
+:::
+
+::: {.preview-copyright}
+© 2026 Robbert de Bilder. All rights reserved. [Copyright policy](about.qmd#copyright).
+:::
+
+Five selected stories from the manuscript in development. This preview presents the abominations themselves; their corresponding historical fables and source notes are reserved for the book.
+
+## The Peculiarities of Puddleton
+
+The editor of the *Puddleton Advertiser* was informed by his accountant that the newspaper could no longer afford a reporter.
+
+This presented certain difficulties. Puddleton had never experienced a serious crime, its municipal council had been unanimous on every matter of substance since 1903, and its principal annual sporting event was a contest to determine who could peel an apple without breaking the peel.
+
+He therefore invited contributions from the public.
+
+The first arrived from a retired surveyor who had spent seventeen years measuring the circumference of the village pond, hoping to establish whether it was growing. The second came from a woman who collected photographs of disappointed dogs. The third came from a man who maintained that all the world's problems could be resolved by moving Wednesday to the end of the week.
+
+By the end of the month, the newspaper had doubled its circulation.
+
+A visiting journalism professor asked the editor why he did not attempt to cultivate more conventional sources of news.
+
+The editor pointed towards the three inhabitants arguing in the street about whether a pond ought to be measured before or after the ducks had been removed.
+
+**“Peculiarity breeds content.”**
+
+---
+
+## The Devil's Tailor
+
+In 1897, a gentleman of considerable wealth but questionable reputation arrived at a small tailor's shop in Edinburgh.
+
+He was contemplating a career in philanthropy, having discovered that charitable institutions offered surprisingly attractive opportunities for embezzlement. Unfortunately, his appearance was an impediment. Children cried when he approached them, dogs refused to accept food from his hand, and even the local undertaker found him unsettling.
+
+The tailor, a practical Scotsman named McTavish, recommended a three-piece suit of Harris tweed.
+
+The transformation was remarkable. Within weeks, the gentleman had been appointed to the boards of three charitable institutions and invited to become honorary treasurer of an orphanage.
+
+McTavish, encouraged by his success, began advertising his services as a specialist in the sartorial rehabilitation of morally compromised individuals.
+
+Business flourished. He dressed fraudulent bankers, dishonest solicitors and a particularly unpleasant bishop. He even published a pamphlet entitled *The Influence of Worsted and Woollen Fabrics upon the Perception of Moral Character*\.
+
+His enterprise came to an abrupt end when his original customer absconded with the orphanage's entire endowment.
+
+At the subsequent trial, McTavish was called as a character witness. The prosecuting barrister asked whether, in his professional opinion, the wearing of respectable clothing could bring about a genuine improvement in a man's character.
+
+McTavish considered the question carefully.
+
+“Regrettably, no,” he replied.
+
+**“A fiend in tweed is a fiend in deed.”**
+
+---
+
+## The Right Honourable Mite
+
+In the years following the Russian Revolution, the inhabitants of an unusually large mattress in a London boarding house became increasingly divided along political lines.
+
+The bedbugs advocated collective ownership of the mattress. The fleas favoured unrestricted freedom of movement. The dust mites, being largely concerned with the consumption of dead skin, had traditionally remained politically indifferent.
+
+This changed when a young dust mite named Percival discovered that politics offered an attractive alternative to honest employment.
+
+He initially joined the socialists but found their meetings excessively long. He subsequently joined the liberals but was unable to establish what they believed. Finally, he attended a Conservative Party meeting beneath the pillow, where he discovered that a sufficiently confident manner could compensate for an almost complete absence of political knowledge.
+
+Percival purchased a miniature bowler hat, affected an aristocratic accent and began campaigning for the preservation of traditional mattress values.
+
+He advocated restrictions on foreign fleas, opposed the redistribution of feathers and promised to restore the mattress to its former greatness.
+
+His popularity grew enormously.
+
+Shortly before the general election, however, an investigative journalist from the *Daily Mite* discovered Percival's previous party memberships, together with a private diary in which he admitted to having no political convictions whatsoever.
+
+The journalist took his findings to the editor, who examined the evidence and immediately began composing the following morning's headline\:
+
+**Mite fakes right.**
+
+---
+
+## The Cheshire Cheese Experiment
+
+In the late nineteenth century, an eccentric English cheesemaker named Arthur Wensleydale became convinced that the quality of cheese could be improved by sorting its curds according to size, density and electrical conductivity.
+
+He secured a modest research grant from the Royal Agricultural Society and converted an abandoned Methodist chapel into a laboratory.
+
+His first apparatus employed a series of progressively finer brass sieves. Unfortunately, the curds adhered to the brass. His second apparatus employed centrifugal force, with results that necessitated replastering the ceiling.
+
+Undeterred, Wensleydale recruited a retired telegraph engineer who constructed an elaborate electromagnetic separator. Neither man understood why cheese curds should respond to a magnetic field, but both agreed that the apparatus looked sufficiently scientific to justify additional funding.
+
+After seven years, Wensleydale discovered that he could successfully separate the curds of different varieties of cheese by carefully manipulating temperature, acidity and agitation.
+
+There remained, however, one particularly troublesome variety.
+
+He tried mechanical separation, chemical separation and, briefly, an experimental technique involving a church organ tuned to the presumed resonant frequency of dairy proteins.
+
+Nothing worked.
+
+Finally, the Royal Agricultural Society dispatched an investigator to determine why so much public money had been spent on what appeared to be a remarkably inefficient cheese factory.
+
+After examining the laboratory notebooks, interviewing the surviving assistants and inspecting the contents of the experimental vats, the investigator submitted a report consisting of a single sentence\:
+
+**Curds of a cheddar clot together.**
+
+---
+
+## The Royal Society of the Infusion
+
+A retired professor of analytical chemistry in York established an institution devoted to determining the optimum temperature at which one ought to drink tea.
+
+He recruited nine fellows, two honorary fellows, and a gentleman from Harrogate who had acquired considerable fame by distinguishing seventeen varieties of tea while blindfolded.
+
+The experimental programme was ambitious. Every participant was required to compare six infusion temperatures, four steeping times, and three varieties of china.
+
+The first session lasted until four o'clock in the afternoon. The second was delayed while the fellows discussed whether their palates should be standardized with biscuits.
+
+By the third week, the members had become experts in the sensory characteristics of tea but were increasingly reluctant to attend meetings. One explained that he could no longer look at a teapot without hearing a faint bubbling noise emanating from his own abdomen.
+
+The society's annual dinner was abandoned after the treasurer objected to the proposal that the keynote address should be followed by an additional comparative tasting.
+
+A physician invited to oversee the winding-up of the institution was asked to provide a succinct statement of the principal finding.
+
+**“Excess tea is the mother of indigestion.”**
+
+---
+
+[Return to the catalogue](catalogue.qmd)

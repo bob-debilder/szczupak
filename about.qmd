@@ -1,0 +1,27 @@
+---
+title: "About"
+---
+
+Szczupak Press is the creative publishing imprint of [The Menagerie](https://themenagerie.ca), devoted to books that explore the curious territory between scholarship, literature, and humour.
+
+Our name is the Polish word for the northern pike. Our publisher's device is adapted from the Hauki artwork originally developed for [Stoat & Crow](https://stoatandcrow.com): the same fish, in a different enterprise.
+
+::: {.device-wrap}
+![](images/szczupak-device.png){.press-device fig-alt="Northern pike woodcut publisher's device" fig-align="center"}
+:::
+
+::: {.press-imprint}
+**Szczupak Press**
+
+Peachland, British Columbia, Canada
+:::
+
+## Copyright
+
+© 2026 Robbert de Bilder. All rights reserved.
+
+Published by Szczupak Press, Peachland, British Columbia, Canada.
+
+Copyright is claimed in the human-authored contributions and original editorial selection and arrangement of these works, to the extent protected by law. No copyright is claimed in underlying public-domain material.
+
+Igor von Grindstein is credited as a creative collaborator; no independent copyright ownership by Igor is claimed.

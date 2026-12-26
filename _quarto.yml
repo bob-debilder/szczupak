@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - catalogue.qmd
+    - about.qmd
+    - aesopian-abominations.qmd
+    - conversations.qmd
+  resources:
+    - CNAME
+    - .nojekyll
+
+website:
+  title: "Szczupak Press"
+  description: "The publishing imprint of The Menagerie."
+  site-url: https://szczupak.ca
+  favicon: images/szczupak-device.png
+  search: false
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: catalogue.qmd
+        text: Catalogue
+      - href: about.qmd
+        text: About
+    right:
+      - href: https://themenagerie.ca
+        text: The Menagerie
+  page-footer:
+    center:
+      - text: "© 2026 Robbert de Bilder. All rights reserved."
+        href: about.qmd#copyright
+      - text: "Szczupak Press · Peachland, British Columbia, Canada"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    lang: en-CA
+    toc: false
+
+execute:
+  freeze: auto
