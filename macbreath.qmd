@@ -1,0 +1,2308 @@
+---
+title: "Macbreath"
+subtitle: "The Tragedy That Couldn't Be Bothered"
+toc: true
+toc-depth: 3
+---
+
+::: {.preview-byline}
+*A Comedy in Five Acts*  
+
+Igor von Grindstein and Robbert de Bilder  
+After William Shakespeare
+:::
+
+::: {.preview-copyright}
+© 2026 Robbert de Bilder. All rights reserved. [Copyright policy](about.qmd#copyright).
+:::
+
+**Act I — Approved preview, 26 December 2026**
+
+The first act of a five-act comedy in development, presented in full.
+
+## Persons of the play
+
+- **ROBBERT**, King of Scotland, known in the chronicles as Duncan; devoted to inference, instruments, and his subjects.
+- **DESMOND MACBREATH**, Thane of Glamis; an excellent soldier, an unwilling candidate for anything.
+- **LADY MACBREATH**, his wife; a considerable mind in search of a sufficiently large undertaking.
+- **GERALD**, his friend and fellow captain, a man who regularly asks to see the original observations.
+- **FLEANCE**, Gerald's son.
+- **MALCOLM**, the King's elder son.
+- **DONALBAIN**, the King's younger son.
+- **IGOR**, Thane of Fife, of an unconventional extraction.
+- **ROSS**, a court emissary.
+- **ANGUS**, his companion.
+- **LENNOX**, a gentleman of the court.
+- **THE FIRST, SECOND, AND THIRD STATISTICIANS**, three persons of uncertain means, whose professional interests are respectively point estimation, confidence intervals, and the collection of fees.
+- **GOPHER**, a minor official of the Office of Works, with responsibility for what lies beneath the Crown.
+- **ELLA**, a presence in and around the royal laboratory, principally known by her voice.
+- **CALLIE KATT**, the final authority on the disposition of every object in Scotland. Callie may be represented by an actor, puppet, or suitably expressive theatrical device.
+- A **CAPTAIN**, a **MESSENGER**, a **STEWARD**, guards and attendants.
+
+*The action takes place in a Scotland in which the arts of statistical inference have developed somewhat before the invention of reliable administrative procedures. The same table, turned or dressed differently, may serve as heath, laboratory, royal council chamber, and banqueting board. An opening beneath the table, or a low curtained arch, serves for Gopher's entrances. All effects can be accomplished with ordinary stage lighting and sound. No live animal is required.*
+
+## ACT I
+
+### Scene I. A heath. An adverse sky.
+
+*Thunder. Enter the THREE STATISTICIANS, each from a different quarter. The FIRST carries a long roll of paper, the SECOND an umbrella with a broken rib, the THIRD a small chest. They contrive to stand beneath the same umbrella; none is entirely protected.*
+
+**FIRST STATISTICIAN**
+
+When shall we three meet again?  
+In thunder, lightning, or regression?
+
+**SECOND STATISTICIAN**
+
+When the sampling's duly done,  
+When the confidence is won.
+
+**THIRD STATISTICIAN**
+
+That will be ere the setting sun,  
+Provided sample size exceeds one.
+
+**FIRST**
+
+And if it rain?
+
+**SECOND**
+
+Then rain shall be a factor in our model.
+
+**THIRD**
+
+And if the rain subside?
+
+**SECOND**
+
+We shall remove the factor.
+
+**FIRST**
+
+But if it rain precisely when we meet?
+
+**SECOND**
+
+Then rain and meeting may be confounded.
+
+**THIRD**
+
+I know a gentleman in Edinburgh  
+Who never in his life has been confounded.  
+He simply bills the hours he cannot place.
+
+*The FIRST unrolls the paper. The wind carries the lower end towards the SECOND, who treads upon it.*
+
+**FIRST**
+
+The battle ends this day. Two captains come  
+Across the heath upon the northern road.  
+The one is called Desmond, the present lord  
+Of Glamis, and a soldier of good name;  
+The other, Gerald, asks too many things.  
+We owe the Crown a published estimate  
+Of all the changes in the state to come.  
+The Crown, unhappily, expects the truth.
+
+**SECOND**
+
+The truth lies in an interval, my friend.  
+The wider it becomes, the more assured  
+We are to find it lying somewhere there.
+
+**THIRD**
+
+The Crown has paid for three predictions. Mark:  
+Three must be made, though two would quite suffice.
+
+**FIRST**
+
+A title now, a title soon, and then  
+The greatest title in the Scottish land.  
+I have a table here of previous kings.
+
+**SECOND**
+
+How many observations?
+
+**FIRST**
+
+Four and twenty.
+
+**SECOND**
+
+How many independent?
+
+**FIRST**
+
+Let me see.  
+The sons succeed the fathers in the most,  
+The brothers follow brothers in the rest,  
+And one succeeded twice, being removed  
+And reinstated by a change of mind.
+
+**THIRD**
+
+A pleasant little family of data.
+
+**SECOND**
+
+A monstrous correlation.
+
+**FIRST**
+
+Nevertheless,  
+The line goes upward when the kings are numbered.
+
+**SECOND**
+
+They would not go the other way unless  
+We number'd them in reverse succession.
+
+**THIRD**
+
+A line that rises is a thing of hope.  
+A line that falls may be a thing of fear.  
+A line that neither rises nor declines  
+Will not be purchased by a man of wealth.  
+Draw upward.
+
+*The FIRST makes a mark.*
+
+**FIRST**
+
+There. Desmond shall be king.
+
+**SECOND**
+
+Did you derive that from the observations?
+
+**FIRST**
+
+I drew it.
+
+**THIRD**
+
+Excellent. A graphical result.
+
+*A small thump below them. GOPHER emerges with a lantern.*
+
+**GOPHER**
+
+Excuse me, gentlemen. Is any one of you the ground?
+
+**FIRST**
+
+The ground?
+
+**GOPHER**
+
+It is down here somewhere. I've a form that says I may remove a portion of it, and another form that says I must not remove it in the presence of an interested party. The ground, being much interested in what I do, has put me in a difficulty.
+
+**SECOND**
+
+Are we standing on a tunnel?
+
+**GOPHER**
+
+Not to my knowledge.
+
+*The SECOND moves a foot.*
+
+**GOPHER**
+
+You are now.
+
+*All move.*
+
+**FIRST**
+
+Who sent thee hither?
+
+**GOPHER**
+
+The King. His Majesty desires the kingdom to have a firmer foundation. I am examining the existing one.
+
+**THIRD**
+
+Will there be an official report?
+
+**GOPHER**
+
+There is already an official report. I'm examining the foundation to see whether it matches.
+
+**SECOND**
+
+And if it does not?
+
+**GOPHER**
+
+That's why I have brought a spade.
+
+*He descends.*
+
+**FIRST**
+
+Let him alone. The earth is full of errors,  
+And none of us has got the time to dig.  
+The captains shall be met upon this heath.  
+An honest forecast has an honest chance  
+To grow into an honest disappointment.
+
+**THIRD**
+
+But one that reaches princes may return  
+In silver.
+
+**SECOND**
+
+Or in trouble.
+
+**FIRST**
+
+Or in both.
+
+*The FIRST points to a distant light. The SECOND closes the umbrella too suddenly and catches the THIRD's sleeve.*
+
+**THIRD**
+
+I have received an omen.
+
+**SECOND**
+
+You have caught  
+Your coat upon a spoke.
+
+**THIRD**
+
+And what's the difference?
+
+*Darker thunder. They depart in three directions, then return simultaneously for the chest. The THIRD takes it; they disappear.*
+
+### Scene II. The royal laboratory at Forres.
+
+*ROBBERT sits beside an assemblage of harmless, improbable apparatus: a balance, an empty glass vessel, a hand bell, several small weights, and a ledger. MALCOLM and DONALBAIN attend. ELLA is heard from beyond a screen. CALLIE occupies the ledger.*
+
+**ROBBERT**
+
+Observe, my sons, what patient care achieves.  
+I weigh the vessel empty, weigh it full,  
+Then weigh it empty once again, to learn  
+If being full has altered being empty.
+
+**MALCOLM**
+
+My lord, the messenger hath long been due.
+
+**ROBBERT**
+
+So hath the reading of this instrument.  
+The one I may expect without a horse;  
+The other hath a horse and should be here.
+
+**DONALBAIN**
+
+The country waits upon the battle's issue.
+
+**ROBBERT**
+
+The country always waits upon an issue.  
+Unhappily, it seldom knows which issue.  
+Ella, what is the weight?
+
+**ELLA** *(within)*
+
+The cat.
+
+**ROBBERT**
+
+The weight  
+Of Scotland's cat is not within our scope.  
+Remove the cat.
+
+*CALLIE looks at him.*
+
+**ROBBERT**
+
+Or shall we take the cat  
+As constant for the present observation?
+
+**ELLA**
+
+She moves.
+
+**ROBBERT**
+
+Then quite impossible.
+
+*Enter a CAPTAIN, limping, wearing a bandage. MALCOLM seats him without waiting for ceremonial permission.*
+
+**MALCOLM**
+
+This is the captain sent to bring us news.
+
+**ROBBERT**
+
+Thou art much hurt.
+
+**CAPTAIN**
+
+My lord, not nearly so  
+As was the saddle of the horse I rode.  
+The horse is well.
+
+**DONALBAIN**
+
+And Scotland?
+
+**CAPTAIN**
+
+Scotland stands.
+
+**ROBBERT**
+
+A good beginning. Let the man have water.  
+No, not from that; it hath been weighed.
+
+*An attendant brings a cup.*
+
+**CAPTAIN**
+
+At dawn  
+The rebels came from hence and Norway thence,  
+And such a multitude was in the field  
+That none had room enough to count them all.  
+Our Desmond stood between the companies,  
+His cloak quite torn, his face exceeding grave,  
+And said he would not have it said of him  
+That all these men had come so far to fight  
+And been obliged to stand there in the rain.  
+He offer'd battle, briefly, as a means  
+To bring their long discomfort to an end.
+
+**MALCOLM**
+
+And fought he well?
+
+**CAPTAIN**
+
+He fought as fights a man  
+Whose supper waits at home. He did not pause  
+For ornament of speech, but went straight on.  
+When Norway came behind him, Gerald cried  
+That we had counted Norway twice before,  
+And therefore must reduce the total force.  
+Desmond replied that what we counted once  
+Would still be twice as many if we lost;  
+And so they stood together in the breach  
+Until the northern army fled the field.
+
+**ROBBERT**
+
+Good Desmond! He who finds a useful end  
+To what another man would call a glory  
+Hath earn'd a better friend than fame affords.  
+Let surgeons see this captain. Malcolm, go;  
+Our country's honour is the blood it saves.
+
+*Exit the CAPTAIN, attended by MALCOLM. Enter ROSS and ANGUS with a leather case.*
+
+**ROSS**
+
+God save the King! From Fife our horses come.
+
+**ANGUS**
+
+The roads were nearly impassable.
+
+**ROBBERT**
+
+Nearly?
+
+**ROSS**
+
+We have passed them, sir.
+
+**ROBBERT**
+
+Then the distinction  
+Is not unimportant.
+
+**ROSS**
+
+There is further news.  
+The Thane of Cawdor gave the enemy  
+His seal, his horses, and the northern gate.
+
+**DONALBAIN**
+
+A traitor to the Crown!
+
+**ROBBERT**
+
+And to his horses.  
+What made him take so prodigal a course?
+
+**ANGUS**
+
+He had a private wish to be more rich  
+And call'd it service to the public good.
+
+**ROBBERT**
+
+That wish has served a number of my subjects.  
+It hath not often served the public good.  
+We shall deprive him of his public charge  
+And let him hear his sentence from the court.  
+What shall become of Cawdor?
+
+**ROSS**
+
+Who would have it?
+
+**ROBBERT**
+
+Our Desmond hath sufficient done to earn  
+The right to stand between that land and harm.  
+Let him be Thane of Cawdor, as of Glamis.
+
+**ANGUS**
+
+His former title is already full.
+
+**ROBBERT**
+
+Then make the writing smaller on the seal.
+
+*ROSS opens the case and takes out two folded papers.*
+
+**ROSS**
+
+Here is the warrant of advancement, sir.  
+Here is the form that follows every grant,  
+A recognition of the granted gift.
+
+**ROBBERT**
+
+Why two?
+
+**ROSS**
+
+The first establishes our will,  
+The next establishes its recognition.
+
+**ROBBERT**
+
+If none shall recognise the gift as given?
+
+**ROSS**
+
+We must still say the gift is given, sir,  
+But cannot say to whom.
+
+**ROBBERT**
+
+A splendid gift!  
+We have contrived to give a man a thing  
+And keep it hanging in the air between us.  
+Take both away, and find our noble thane.  
+Tell him this honour brings him greater lands,  
+And tell him not to bring me greater thanks.  
+I have a vessel here I wish to weigh.
+
+*ROSS and ANGUS bow and depart. MALCOLM returns.*
+
+**MALCOLM**
+
+The captain rests. My father, may I ask  
+Why every brave man's merit must be paid  
+With further duties to the commonwealth?
+
+**ROBBERT**
+
+What other payment wouldst thou give a man?
+
+**MALCOLM**
+
+A month's repose.
+
+**ROBBERT**
+
+A month's repose would do  
+Our gifted subjects good. Well, let them ask.
+
+**DONALBAIN**
+
+And if they ask?
+
+**ROBBERT**
+
+We shall appoint them judges  
+Of how their month of respite may be spent.
+
+**MALCOLM**
+
+Which makes the respite a judicial duty.
+
+**ROBBERT**
+
+Thou hast a dangerous clear understanding.  
+I must confer a title upon thee.
+
+**ELLA** *(within)*
+
+Callie has moved.
+
+**ROBBERT**
+
+Where stands the vessel now?
+
+*The vessel is missing; CALLIE rests in its place.*
+
+**DONALBAIN**
+
+Upon the floor.
+
+**ROBBERT**
+
+The experiment is done.  
+Let no man say we did not learn a thing.  
+What falls to earth will rarely stay aloft.
+
+*He makes a grave note. Darkness.*
+
+### Scene III. The heath, towards evening.
+
+*Enter the THREE STATISTICIANS. The FIRST sets out three large cards, the SECOND a blank sheet upon a board, the THIRD sets a bowl beside them.*
+
+**THIRD**
+
+What are the cards?
+
+**FIRST**
+
+The first is known to us,  
+The second known, but not to him that comes,  
+The third is known to no man in the world.
+
+**SECOND**
+
+I like the third the best. It cannot be  
+Refuted by a fact of yesterday.
+
+**THIRD**
+
+A speech, a fee, an exit.
+
+**FIRST**
+
+Hush. They come.
+
+*Enter DESMOND and GERALD. Both are weary, their armour and cloaks in disarray. GERALD carries a small notebook; DESMOND a battered helmet in which he has collected wild mushrooms.*
+
+**DESMOND**
+
+The road is long, the sky is longer still.  
+I promised home before the evening meal.  
+If there be yet another sound of drums,  
+I shall turn round and go the other way.
+
+**GERALD**
+
+Thou talk'st of drums as if they had a will.
+
+**DESMOND**
+
+They have a voice, which is the worse of it.  
+A drum doth call a man to do his work  
+And seldom calls him when the work is done.
+
+**GERALD**
+
+What persons wait upon the blasted heath?  
+Their coats are dark, their visages are wan,  
+And each doth hold an instrument of doubt.  
+They may be robbers.
+
+**DESMOND**
+
+I should rather think  
+That robbers wear considerably better coats.
+
+**FIRST**
+
+All hail to Desmond, worthy Thane of Glamis!
+
+**DESMOND**
+
+Good evening. If you have a need of me,  
+Address the steward in the morning, please.
+
+**SECOND**
+
+All hail to Desmond, worthy Thane of Cawdor!
+
+**DESMOND**
+
+You have the wrong address. He lives beyond  
+The little bridge, with all his ugly hounds.
+
+**THIRD**
+
+All hail to Desmond, king that is to be!
+
+*DESMOND puts down the helmet as if its weight has become too great.*
+
+**DESMOND**
+
+No.
+
+**FIRST**
+
+The forecast—
+
+**DESMOND**
+
+No.
+
+**SECOND**
+
+The evidence—
+
+**DESMOND**
+
+No.
+
+**THIRD**
+
+The fee is owed regardless of consent.
+
+**GERALD**
+
+Hold, gentlemen. To smooth an honest brow  
+With titles is a common form of fraud.  
+Where got ye Cawdor?
+
+**FIRST**
+
+From the future.
+
+**GERALD**
+
+How?
+
+**FIRST**
+
+We looked.
+
+**GERALD**
+
+And in what direction?
+
+**SECOND**
+
+Forward.
+
+**GERALD**
+
+How far?
+
+**THIRD**
+
+We cannot say. The dates are extra.
+
+**DESMOND**
+
+If mine be king, say when the king shall end.  
+For every duty hath, or ought to have,  
+A point at which a man may lay it down.
+
+**FIRST**
+
+Not in the model.
+
+**DESMOND**
+
+Take the model home  
+And put that in it.
+
+**GERALD**
+
+What of me, my friends?  
+For if your art will tell of crowns to come,  
+Perhaps it hath a little thing to say  
+Concerning men who have not wanted crowns.
+
+**SECOND**
+
+Thou shalt be less than he and greater still.
+
+**GERALD**
+
+Upon which quantity?
+
+**FIRST**
+
+Each hath his scale.
+
+**THIRD**
+
+Thou shalt beget a line of kings.
+
+**GERALD**
+
+I have  
+A son, indeed, but no intent that he  
+Should suffer by my inadvertent conduct.  
+What probability attach ye to't?
+
+*The SECOND displays a great sheet with a line traversing it.*
+
+**SECOND**
+
+We put it here.
+
+**GERALD**
+
+That indicates a line.
+
+**SECOND**
+
+Precisely.
+
+**GERALD**
+
+There are neither numbers here  
+Nor even names upon the two great axes.
+
+**FIRST**
+
+There would be numbers, had we brought the ink.
+
+**THIRD**
+
+We thought to give it greater clarity.
+
+**DESMOND**
+
+I beg you, let me look upon the sheet.  
+If this be time, and that be title held,  
+Give me a little other line, my friend,  
+Which runs quite flat and keeps me where I am.
+
+*The FIRST draws a horizontal line.*
+
+**DESMOND**
+
+There.  
+That hath a certain beauty in the shape.
+
+**SECOND**
+
+A possibility is not a fact.
+
+**DESMOND**
+
+Then why didst say the other was a fact?
+
+*The FIRST coughs.*
+
+**GERALD**
+
+I would request the observations, sir,  
+The method, and the instrument of proof.  
+Then would I take your tables home awhile  
+And see what kings I might or might not make.
+
+**THIRD**
+
+Our data lie beneath a pledge of trust.
+
+**GERALD**
+
+With whom?
+
+**THIRD**
+
+With other gentlemen of note.
+
+**GERALD**
+
+Name one.
+
+**FIRST**
+
+The late astrologer of Perth.
+
+**GERALD**
+
+How late?
+
+**SECOND**
+
+He hath been dead these fifty years.
+
+**GERALD**
+
+A man of great economy in speech.
+
+**DESMOND**
+
+Are all the kings that ye have counted dead?
+
+**FIRST**
+
+All save the present one.
+
+**DESMOND**
+
+And when ye came  
+To calculate the chance that I succeed,  
+Did ye include the present one alive?
+
+**FIRST**
+
+His future is a separate calculation.
+
+**DESMOND**
+
+I like the King. I would not have him dead.  
+I have no quarrel with his government.  
+He wants to know the weight of everything,  
+But rarely tries to put the weight on me.
+
+**THIRD**
+
+The rumour of advancement hath an air  
+That makes a man esteem the place more high.
+
+**DESMOND**
+
+A place is high according to the steps  
+One must ascend to reach the place, in boots.  
+I know the steps that lead unto my door  
+And have no wish to learn another stair.
+
+**GERALD**
+
+Then take his crown out of your calculations.
+
+**SECOND**
+
+You wish a conditional forecast.
+
+**DESMOND**
+
+Ay.
+
+**SECOND**
+
+Conditioned upon not being king.
+
+**DESMOND**
+
+That's it.
+
+**FIRST**
+
+Then we predict he will not be the king.
+
+**DESMOND**
+
+Excellent. Put that first.
+
+*The FIRST reverses the cards.*
+
+**THIRD**
+
+A second opinion requires a second fee.
+
+**GERALD**
+
+A second opinion requires someone else.
+
+*They stare at one another. The THIRD surreptitiously moves the bowl towards DESMOND.*
+
+**DESMOND**
+
+If three of you have sat upon a hill  
+And fitted crowns to any passing head,  
+Why cannot one of you put on a crown  
+And spare the heads that meet you on the road?
+
+**FIRST**
+
+We are advisers.
+
+**SECOND**
+
+Not administrators.
+
+**THIRD**
+
+And counsel hath a shorter working day.
+
+*A loud noise beneath the board. GOPHER's head appears.*
+
+**GOPHER**
+
+Has anybody seen a small brass level? I put it down a moment ago. There were three stately figures standing here, and I judged the spot tolerably level.
+
+**GERALD**
+
+You are the man who labours for the King?
+
+**GOPHER**
+
+I labour immediately below the King.
+
+**DESMOND**
+
+Did he direct thee here?
+
+**GOPHER**
+
+He gave me a map. It says the heath is flat. I am working from underneath to see how flat.
+
+*The THIRD retrieves the bowl just before the ground or cloth shifts.*
+
+**SECOND**
+
+Our ground is changing.
+
+**FIRST**
+
+Our assumptions, too.
+
+**THIRD**
+
+The consultation ends!
+
+*The THREE disappear one by one through different openings, the THIRD doubling back for the remaining card. GOPHER takes the board.*
+
+**GERALD**
+
+Stay! My good friends!  
+They fled without the paper they had drawn.
+
+**DESMOND**
+
+Let them have it. I possess their forecast  
+And wish I had not. Gerald, if a man  
+Foresee a plague of frogs upon his land,  
+Will not the frogs arrive more slow for that?  
+Or does the man, in making haste to flee,  
+Collect the very frogs he would avoid?
+
+**GERALD**
+
+Much depends on whether there are frogs.
+
+**DESMOND**
+
+I grant thee that. If only crowns were frogs,  
+A man could leave them sitting in the ditch.
+
+*Enter ROSS and ANGUS, rather out of breath.*
+
+**ROSS**
+
+All hail to Desmond, Thane of Cawdor!
+
+**DESMOND**
+
+Stop.  
+Did anybody else instruct thee, sir,  
+To give me this particular salutation?
+
+**ROSS**
+
+The King.
+
+**DESMOND**
+
+A tallish fellow, wearing black?
+
+**ROSS**
+
+Our King, my lord.
+
+**DESMOND**
+
+Three gentlemen?
+
+**ROSS**
+
+One king.
+
+**GERALD**
+
+Show me your warrant.
+
+*ROSS hands GERALD the first paper. GERALD examines it.*
+
+**GERALD**
+
+A royal seal.
+
+**ANGUS**
+
+Cawdor hath lost his standing and his place.
+
+**DESMOND**
+
+I do not want the place.
+
+**ROSS**
+
+It hath been given.
+
+**DESMOND**
+
+Then give it back.
+
+**ROSS**
+
+To whom?
+
+**DESMOND**
+
+The man that gave't.
+
+**ANGUS**
+
+We have no space upon the printed form  
+For one who doth return his advancement.
+
+**DESMOND**
+
+Turn over.
+
+**ANGUS**
+
+There are notes upon the back.
+
+**DESMOND**
+
+Write on the notes.
+
+**ANGUS**
+
+The notes direct the reader  
+To use a separate piece of paper.
+
+**DESMOND**
+
+Then bring a piece.
+
+**ROSS**
+
+My lord, the King expects you  
+At Forres, where you may discuss it more.
+
+**DESMOND**
+
+A long discussion follows every boon.  
+Come, Gerald. Shall we ask the King's advice  
+Concerning his own excellent invention?
+
+**GERALD** *(quietly)*
+
+The first prediction was no prediction:  
+They knew thy name. The second may be news  
+That reach'd the heath before it reach'd thy ear.  
+The third is yet a thing of air and breath.  
+Give not a man the credit of a god  
+For having reach'd a messenger before thee.
+
+**DESMOND**
+
+Were I a man who'd like to be the King,  
+Thy counsel would be hard for me to hear.  
+Being such a man as hates to be in charge,  
+I thank thee that thou hast diminish'd me.
+
+*He picks up the helmet.*
+
+**ROSS**
+
+The King expects thee in thy proper dress.
+
+**DESMOND**
+
+I have been wearing iron all the day.  
+Will this suffice?
+
+*He holds up the mushrooms.*
+
+**ANGUS**
+
+We cannot crown thee with  
+That multitude of fungi.
+
+**DESMOND**
+
+It is well.  
+I had intended frying them.
+
+*They depart. GOPHER pulls the last card into his hole and the heath goes dark.*
+
+### Scene IV. The council chamber at Forres.
+
+*The royal table is now dressed with a cloth. ROBBERT, MALCOLM, DONALBAIN, LENNOX and IGOR. CALLIE sits on the chair reserved to the King. A vacant stool stands beside it.*
+
+**LENNOX**
+
+The old Thane hath confess'd the charge against him.
+
+**ROBBERT**
+
+Let all the matter be examined well.  
+When friends betray, a man is apt to find  
+That all his trust was ill-bestow'd at first;  
+Yet had he never trusted, what a life  
+Of necessary watchfulness were his!  
+I would not have the treason of one man  
+Become a warrant to distrust the rest.
+
+**IGOR**
+
+That is a commendable restraint, my lord.
+
+**DONALBAIN**
+
+Thou speak'st as if a man could be discreet  
+In midst of treason.
+
+**IGOR**
+
+Especially then.  
+To give suspicion every breath of air  
+Is quickly to exhaust the common stock  
+Of wind in which a loyal man must live.
+
+**LENNOX**
+
+This gentleman, my lord, was born in Fife?
+
+**IGOR**
+
+I was established there.
+
+**LENNOX**
+
+Established?
+
+**IGOR**
+
+Yes.
+
+**DONALBAIN**
+
+And was thy father, too, a lord of Fife?
+
+**IGOR**
+
+My ancestry is of a mixed description.
+
+**LENNOX**
+
+We'll have the pedigree looked up anon.
+
+**IGOR**
+
+I wish the clerk a very merry journey.
+
+*Enter ROSS, ANGUS, DESMOND and GERALD. ROBBERT stands beside the chair that CALLIE has occupied.*
+
+**ROBBERT**
+
+Come hither, Desmond, worthy friend and kinsman.  
+Thou hast require'd no trumpet to be brave;  
+And though we have a trumpet for thee here,  
+We'll save thy ears the sound. Give me thy hand.
+
+*DESMOND bows. The King shakes his hand.*
+
+**DESMOND**
+
+I do most heartily commend the men  
+Who stood beside me. They have earn'd their pay.
+
+**ROBBERT**
+
+Then pay them.
+
+**LENNOX**
+
+From which fund?
+
+**ROBBERT**
+
+The fund for soldiers.
+
+**LENNOX**
+
+That fund is quite exhausted by the war.
+
+**GERALD**
+
+It might be well before we start a war  
+To ask how much the fund contains, my lord.
+
+**ROBBERT**
+
+A thought of infinite simplicity.  
+Make note.
+
+*GERALD writes in his notebook.*
+
+**DESMOND**
+
+I thank thee, sir, for Cawdor. If thy gift  
+May be express'd in words of gratitude,  
+I beg thee to consider those the gift  
+And keep the land for one who wants more land.
+
+**ROBBERT**
+
+Thou lik'st not Cawdor?
+
+**DESMOND**
+
+I like Cawdor well,  
+As much as any part of fertile earth  
+That gives a decent man a place to stand.  
+But cannot stand upon two lands at once,  
+And therefore think the first sufficient.
+
+**ROBBERT**
+
+Nay,  
+Thou shalt inhabit Glamis when thou wilt  
+And Cawdor when thou hast the need of it.
+
+**DESMOND**
+
+But Cawdor may have need of me, my lord.
+
+**ROBBERT**
+
+That is the nature of an honour, friend.
+
+**IGOR** *(aside)*
+
+A rather costly compliment.
+
+**GERALD**
+
+Has great  
+Advancement any term of service, sir?
+
+**ROBBERT**
+
+It lasts until we give him something more.
+
+**DESMOND** *(to GERALD)*
+
+I wish the man would lie from time to time.
+
+**ROBBERT**
+
+And since my years increase and yours begin,  
+My eldest Malcolm here shall henceforth bear  
+The title Prince of Cumberland, and stand  
+In plain succession to this Scottish throne.
+
+*All salute MALCOLM; DESMOND with conspicuous enthusiasm.*
+
+**DESMOND**
+
+God save Prince Malcolm! May thy youth endure  
+Beyond the utmost bound of mortal years.  
+May all thy children have as many sons  
+As there are leaves upon the trees in Fife,  
+And let no axe nor storm disturb the grove.  
+We offer up our thanks with all our hearts.
+
+**MALCOLM**
+
+Thou art the first to wish me such a life  
+Who hath not mingled some request with it.
+
+**DESMOND**
+
+I have a small request, indeed, my prince.
+
+**MALCOLM**
+
+Give voice.
+
+**DESMOND**
+
+That thou remain exactly there.
+
+*The court laughs. LENNOX produces a scroll.*
+
+**LENNOX**
+
+The warrant of succession must be signed,  
+And witnessed by the Keeper of the Seal.
+
+**ROBBERT**
+
+Where is the Keeper?
+
+**LENNOX**
+
+In the royal works.
+
+**ANGUS**
+
+He went to speak with Gopher, as the seal  
+Of Scotland hath been sticking in its case.
+
+**IGOR**
+
+The privy seal is round?
+
+**LENNOX**
+
+Precisely round.
+
+**IGOR**
+
+And were the case exactly round?
+
+**LENNOX**
+
+It was.
+
+**IGOR**
+
+I wonder that the seal would not fit in.
+
+**LENNOX**
+
+The case was round upon the outside only.
+
+*GOPHER's voice from beneath the table.*
+
+**GOPHER**
+
+It was a royal circle. The inside left something to be desired.
+
+**ROBBERT**
+
+Gopher, art thou at work beneath my throne?
+
+**GOPHER**
+
+It is difficult to know which office is above me, sir. I've a map of the lower floor, and not a very good map of the people.
+
+**ROBBERT**
+
+Leave off! We have a Prince to celebrate.
+
+**GOPHER**
+
+Would he like a foundation?
+
+**MALCOLM**
+
+I rather think I'd like to keep the one we have.
+
+**GOPHER**
+
+A reasonable request, Your Highness. I'll submit it.
+
+*He vanishes.*
+
+**ROBBERT**
+
+This night we shall not sleep beneath our roof,  
+But at the pleasant seat of Macbreath lodge,  
+If he will entertain his grateful friends.
+
+**DESMOND**
+
+My lord is welcome to—
+
+*He stops at the prospect of further guests.*
+
+**ROBBERT**
+
+Thy lady hath a noble reputation  
+For hospitality and good device.
+
+**DESMOND**
+
+For good device indeed.
+
+**ROBBERT**
+
+We go tonight.  
+The Prince shall come, his brother, and our lords.  
+Bring hither that small apparatus, too,  
+Which Ella said had need of country air.
+
+**ELLA** *(from a distance)*
+
+I said it had a leak.
+
+**ROBBERT**
+
+The two are much  
+The same when we perform our work outside.
+
+**DESMOND**
+
+Permit me, sir, to ride before the train  
+And make my little habitation fit  
+To have so much of Scotland in its walls.
+
+**ROBBERT**
+
+Go, dearest friend. We shall not hasten thee.  
+And tell thy lady, if she asks thee what  
+The King would like for supper, anything.
+
+*DESMOND bows once more. The King turns to MALCOLM; the court disperses. GERALD remains.*
+
+**DESMOND**
+
+Didst mark how readily the Prince was named?
+
+**GERALD**
+
+I did.
+
+**DESMOND**
+
+A solid fact against the forecast.  
+The Crown is here and its successor there;  
+Between those facts I could not wedge a thought.
+
+**GERALD**
+
+Then fear no more.
+
+**DESMOND**
+
+I fear that my dear wife  
+Will find a vacant place between the facts.
+
+**GERALD**
+
+Give me a day to write a memorandum.
+
+**DESMOND**
+
+Give me a horse that knows the shortest way.
+
+*Exeunt. The stool beside the royal chair is left empty; CALLIE moves to it.*
+
+### Scene V. The house of Macbreath.
+
+*LADY MACBREATH at a table upon which are an account book, a needle, and a letter. A STEWARD holds a basket of linen.*
+
+**LADY MACBREATH**
+
+How many sheets?
+
+**STEWARD**
+
+Nine pairs, my lady.
+
+**LADY MACBREATH**
+
+Twelve?
+
+**STEWARD**
+
+Nine.
+
+**LADY MACBREATH**
+
+And did I have twelve pairs in May?
+
+**STEWARD**
+
+You did.
+
+**LADY MACBREATH**
+
+And was the winter then so far advanced  
+That moths required three pairs of royal sheets?
+
+**STEWARD**
+
+Moths take the better linen, so they say.
+
+**LADY MACBREATH**
+
+A moth hath never yet requested much  
+Besides its meals. Some men require a house.  
+Go search the western cupboards once again.
+
+*The STEWARD departs. She breaks the seal.*
+
+**LADY MACBREATH** *(reading)*
+
+Dearest wife, I am well, though very tired. Upon the heath met three persons who say I have the capacity to be king. I would have treated their opinion as the fruit of excessive weather had not the King given me Cawdor immediately afterwards. I have asked them to take it away again, but this seems to be a matter of some complexity. The second of the three says I may be king; another says I may not, so there is comfort in the latter. Please do not order anything on that account. I shall be home this evening, and I remain thy loving husband, Desmond.
+
+*She reads the letter again, silently.*
+
+**LADY MACBREATH**
+
+My husband would receive a realm of gold  
+And worry that the weight would hurt the horse  
+That brought it. He hath strength without desire,  
+A mind of more than ordinary reach,  
+And never doth reach further than the shelf  
+Where rests his coat at ending of the day.  
+He is at once the object of my love  
+And cause of most my domestic expense.  
+The King? The King! Could he be king, indeed,  
+The wits that Scotland keeps in paper drawers  
+Might rise and serve the men that pay for them.  
+The lands we hold, the fields our people till,  
+The hungry children on the northern road  
+Would all be worth the toil of governing.  
+But they are poor things to set against a nap.
+
+*She pushes the letter away, then pulls it back.*
+
+Why should I wait until another spouse  
+Doth bring to birth a prince and he a prince,  
+And so the thing proceed from year to year  
+With nothing done but changes in the hats?  
+The greatest wrongs are sometimes not the things  
+That men have done, but things they did not do;  
+And waiting hath a gentle countenance  
+That masks the very stubborn face of fear.
+
+*She takes up the account book.*
+
+What means have I? The gift of argument.  
+What means hath he? The privilege to hear,  
+And look upon me with his thoughtful eyes,  
+And say he must consider it at length.  
+O patient god of things that never move,  
+Make short the interval of his reflections!
+
+*Enter a MESSENGER.*
+
+**MESSENGER**
+
+Your husband rides from Forres, madam; hither  
+The King and all his company will come  
+To lodge beneath your roof this very night.
+
+**LADY MACBREATH**
+
+The King? What company?
+
+**MESSENGER**
+
+The two young princes,  
+The lords of Scotland, and the royal cat.  
+A lady of the household travels, too.
+
+**LADY MACBREATH**
+
+What lady?
+
+**MESSENGER**
+
+One whose voice is very clear  
+Though not so clear the lady's whereabouts.
+
+**LADY MACBREATH**
+
+What sort of appetite hath each of them?
+
+**MESSENGER**
+
+The King says anything; the rest follow suit.
+
+**LADY MACBREATH**
+
+Then anything shall be upon the board,  
+And if a dish be missing, they shall find  
+That it is everything which is not there.  
+Go tell the steward; I shall come anon.
+
+*Exit MESSENGER.*
+
+**LADY MACBREATH**
+
+The King shall sleep within these walls tonight.  
+The chance that walks in winter to our door  
+Will not be standing long outside the house.  
+What if a man should cease to be the King?  
+His royal office would not cease to be.  
+What if the office, like a vacant room,  
+Were held for one whose name was written there?  
+Why, round the realm the idle tale hath gone  
+That Desmond shall be king. And how can that  
+Be brought to pass while Robbert lives in peace?
+
+*She sits suddenly. A pause.*
+
+A dreadful thought. I shall not call it mine.  
+We scarcely know what things we may become  
+When once we grant a thought a proper chair  
+And bid it sit awhile beside our hearth.
+
+*Enter DESMOND, trailing his cloak and holding a helmet.*
+
+**DESMOND**
+
+My dear, forgive the lateness of my ride.  
+I came by woods that have no proper road,  
+For every proper road was full of lords.  
+I found some mushrooms, too.
+
+**LADY MACBREATH**
+
+My dearest life!  
+Thou art the thane of two great lands, and yet  
+There is a greater thing that lies ahead.
+
+**DESMOND**
+
+A supper? Yes.
+
+**LADY MACBREATH**
+
+A destiny, my dear.
+
+**DESMOND**
+
+Thy destinies are much too late to dine.  
+What say'st thou to a little bread and cheese?
+
+**LADY MACBREATH**
+
+The King's upon the road to visit us.
+
+**DESMOND**
+
+I know. I wish I'd stay'd upon the heath.
+
+**LADY MACBREATH**
+
+And thou hast written me that thou shalt reign.
+
+**DESMOND**
+
+I wrote that somebody had said I would.
+
+**LADY MACBREATH**
+
+The first advancement is already thine.
+
+**DESMOND**
+
+I wish it were the second that had fail'd.
+
+**LADY MACBREATH**
+
+And if the King should chance to leave the world?
+
+**DESMOND**
+
+We should be troubled most exceeding sore.  
+I am his friend. I honour him.
+
+**LADY MACBREATH**
+
+Indeed.  
+But must the whole of Scotland wait upon  
+The ordinary progress of his years?
+
+**DESMOND**
+
+The years are ordinary for us all.  
+It is the finest part of their design.
+
+**LADY MACBREATH**
+
+There may be room within thy heart for more  
+Than mushrooms, sleep, and one small plot of earth.
+
+**DESMOND**
+
+There's room for thee.
+
+*She is briefly disarmed.*
+
+**LADY MACBREATH**
+
+And is there room for me  
+To be the thing I might become, if thou  
+Wouldst but be something greater than thou art?
+
+**DESMOND**
+
+I would not have thee less for love of me.
+
+**LADY MACBREATH**
+
+Then be more great for love of me.
+
+**DESMOND**
+
+My dear,  
+A man cannot enlarge his soul because  
+His wife would have an extra room in it.
+
+**LADY MACBREATH**
+
+We'll speak again.
+
+**DESMOND**
+
+After the supper?
+
+**LADY MACBREATH**
+
+Ay.
+
+**DESMOND**
+
+O excellent! I shall prepare to dine.
+
+*He kisses her hand. She keeps it a moment.*
+
+**LADY MACBREATH**
+
+And when the King arrives, be thou at ease.  
+Speak kindly, as thou wilt; let me attend  
+Upon the guests. Have nothing on thy face  
+That shows thy inward heart is occupied.
+
+**DESMOND**
+
+My inward heart is occupied by hunger.
+
+**LADY MACBREATH**
+
+Then wear thy hunger like an honest man.
+
+*They exit opposite ways. A spoon drops offstage.*
+
+### Scene VI. The gate of the house.
+
+*The house is represented by a door, a stool, and a hanging lantern. Evening. Enter ROBBERT, MALCOLM, DONALBAIN, GERALD, FLEANCE, IGOR, LENNOX and attendants. CALLIE has a small travelling cushion. An attendant carries the royal apparatus.*
+
+**ROBBERT**
+
+How sweet this air! The city makes a noise  
+As if a beast were kept within a cage.  
+Here every beast appears to have a voice  
+And each has courtesy to use it once.
+
+*A loud and prolonged scrape from beneath the door.*
+
+**IGOR**
+
+There is a creature here of different manners.
+
+*GOPHER pushes a shovel through a gap, then follows it.*
+
+**GOPHER**
+
+Permission to pass, Your Majesty. The survey indicates a potential difference of level between the royal laboratory and this house.
+
+**ROBBERT**
+
+There should be, since they are two several houses.
+
+**GOPHER**
+
+That was my own conclusion, sire. We are awaiting confirmation.
+
+**MALCOLM**
+
+How far have you a tunnel made?
+
+**GOPHER**
+
+A considerable way from where I started. A considerably shorter way from where I am.
+
+**ROBBERT**
+
+Thou wilt make holes in all my kingdom, man!
+
+**GOPHER**
+
+Only those parts that have been scheduled for improvement.
+
+*He notices CALLIE and removes his cap.*
+
+**GOPHER**
+
+Your pardon, madam.
+
+*CALLIE inspects his cap. GOPHER leaves it and retreats.*
+
+*Enter LADY MACBREATH and DESMOND.*
+
+**LADY MACBREATH**
+
+The honour that you do our humble house  
+Shall put a warmth into its ancient stones.  
+And what the house cannot afford in breadth  
+We hope to make in welcome doubly large.
+
+**ROBBERT**
+
+Dear lady, we have burden'd thee with friends,  
+And thou hast burden'd us with gratitude.
+
+**DESMOND**
+
+I trust your Majesty has brought his coat;  
+The rooms upstairs grow cold when winds are high.
+
+**ROBBERT**
+
+Then put me where the wind will let me sleep.
+
+**LADY MACBREATH**
+
+You have the eastern chamber, good my lord.
+
+**ROBBERT**
+
+A pleasant thing, to wake with morning light.
+
+**IGOR**
+
+Provided it be morning when you wake.
+
+**GERALD**
+
+Fleance, remember to observe the dial  
+At which the shadows lengthen on the grass.  
+I have a theory of the western wall.
+
+**FLEANCE**
+
+Father, may I have supper first?
+
+**GERALD**
+
+Of course.  
+We shall record the time at which we eat.
+
+**FLEANCE**
+
+And afterwards?
+
+**GERALD**
+
+We shall record that too.
+
+**FLEANCE**
+
+I wish our fathers might be born without  
+The faculty to write upon a page.
+
+**DESMOND**
+
+Some little latitude, sweet Gerald; sleep  
+And children's meals do not demand a chart.
+
+**GERALD**
+
+Without a chart how shall we know the cause  
+Of all the little sleep that children lose?
+
+**FLEANCE**
+
+Fathers.
+
+*GERALD considers this; then makes a note.*
+
+**ROBBERT**
+
+Good Desmond, when the supper's duly done  
+We'll try our vessel with the cooler air.  
+I have it in a case, and shall be pleased  
+To hear the lady's views upon the valve.
+
+**LADY MACBREATH**
+
+Your Majesty shall have my best attention.
+
+**DESMOND**
+
+Have you some wish to stay a second night?
+
+**ROBBERT**
+
+I would not quite consume thy winter stores.  
+We ride tomorrow, after breakfast, home.
+
+*LADY MACBREATH is still for a beat.*
+
+**LADY MACBREATH**
+
+Then we have but one night to honour thee.
+
+**ROBBERT**
+
+One honest night may outlast many years  
+Of compliments. I hope there shall be cheese.
+
+**DESMOND**
+
+There is.
+
+**ROBBERT**
+
+And thus our kingdom is secure.
+
+*The party begins to enter. CALLIE blocks the door. One by one, in a considerable procession, all step around the cushion; the King last of all.*
+
+**LADY MACBREATH** *(to DESMOND, low)*
+
+Tomorrow he departs.
+
+**DESMOND**
+
+So he hath said.
+
+**LADY MACBREATH**
+
+Tonight is all the time we have.
+
+**DESMOND**
+
+For what?
+
+*She does not answer. The lantern goes out.*
+
+### Scene VII. A passage near the great chamber.
+
+*Music, made by three knocks upon a table, is heard within; no song. DESMOND enters slowly, bearing an empty plate. He pauses in the darker passage. A warm light comes from the chamber where the guests are eating.*
+
+**DESMOND**
+
+Were all the things a man could have his own  
+To be set out before him on a board,  
+Within his choice the sceptre and the crown,  
+The robes of state, the service of the realm,  
+And one plain chair beside a gentle fire,  
+I know which thing my hand would not mistake.  
+But I am wed to one whose stronger sight  
+Discerns the far beyond the fleeting near.  
+And when I turn away from things she loves,  
+I turn away a little from her face.  
+That is the point where all my troubles meet.
+
+*He listens to ROBBERT's laugh from the supper room.*
+
+This good old man hath sworn to do me good,  
+And if his good were different from my choice,  
+The fault was neither his nor mine entire.  
+Indeed, he is the friendliest of kings:  
+No widow hath come crying to his gate  
+But he hath asked what brought her to that place.  
+He doth not always put the matter right,  
+For often he hath asked for better facts;  
+But every man may try and fail at good,  
+And failing, not be reckon'd altogether  
+A subject fit to be removed from earth.
+
+*He sets the plate down on the stool.*
+
+Besides, the crown is heavy. I have seen  
+The King remove it at the close of day,  
+And rub the place where gold had worn his hair.  
+He said, the day when first he put it on,  
+That people thought the weight a thing of pride,  
+Nor saw the little scar beneath the band.  
+If he were glad to give it me himself,  
+I'd find some other head to give it to.  
+What shall I do if all are made to think  
+That I desire the thing I most would shun?  
+I'll make a public speech. No; public speech  
+Would have them think I wish to be the prince.  
+I'll make a private speech. They'll say I hide  
+The very wish I mean to disavow.  
+If silence speaks, a man is sadly placed  
+Who has no mind to say a single word.
+
+*Enter LADY MACBREATH.*
+
+**LADY MACBREATH**
+
+He hath well nigh supp'd. Why left you the board?
+
+**DESMOND**
+
+My thought upon a thing that vexes me.
+
+**LADY MACBREATH**
+
+We have but little while to talk alone.  
+This man possesses all that lies before  
+Our wish. There is no other road to it.
+
+**DESMOND**
+
+There is a road: the passage of the years.  
+If I should live until the year thou wish'st,  
+The Prince would reign; and then his son, or else  
+His younger brother, or some other man.  
+And God be thanked for all those other men.
+
+**LADY MACBREATH**
+
+Is that thy purpose? To withdraw thy name  
+From everything that matters in the state?
+
+**DESMOND**
+
+I give a man the service he requires.  
+I stood against a host of armed foes  
+And did not move until the host had fled.  
+I did not fight to see my name in gold,  
+But that my friends should sleep without alarm.  
+Is courage only courage if it earn  
+A better title than the title borne?
+
+**LADY MACBREATH**
+
+Thou shalt not have thy virtue for a shield  
+Against the good that virtue might achieve.
+
+**DESMOND**
+
+A shield is more convenient than a crown.  
+What wouldst thou have me do?
+
+**LADY MACBREATH**
+
+When all have slept,  
+There is a certain business to be done.
+
+**DESMOND**
+
+Is there a fire that needs our oversight?  
+A guest whose room is cold?
+
+**LADY MACBREATH**
+
+Not such a thing.  
+The King is but a mortal man, my dear.
+
+**DESMOND**
+
+As are we all, committing now and then  
+The error of forgetting it is so.
+
+**LADY MACBREATH**
+
+And should the King tomorrow fail to wake—
+
+*Silence.*
+
+**DESMOND**
+
+My dear!
+
+**LADY MACBREATH**
+
+There would be questions. There would be  
+A vacant chair.
+
+**DESMOND**
+
+There would be Malcolm there.
+
+**LADY MACBREATH**
+
+A prince hath not a crown upon his head  
+Until it is bestow'd, and men may change  
+Their thoughts in trying circumstances.
+
+**DESMOND**
+
+Nay.  
+What was that first suggestion, then? Speak plain.  
+The King must live! He is our guest and friend.  
+I'll have no act, no wish, no idle thought  
+That puts the life of such a man in doubt.
+
+**LADY MACBREATH**
+
+Then shall I see thee spend thy mortal years  
+In doing others' errands with a smile?
+
+**DESMOND**
+
+Thou shalt behold me do a decent thing  
+When such a thing is what the day demands.  
+If ever I should think I can do more,  
+I'll do it on the plain condition, wife,  
+That other people's lives are left their own.  
+Now come and let us eat some honest food.
+
+**LADY MACBREATH**
+
+Go in. I must see whether supper needs  
+A further dish.
+
+**DESMOND**
+
+It needs no further dish.
+
+*He hesitates at the door.*
+
+My dear, wilt promise me upon thy word  
+Thou hast no other business in thy mind?
+
+**LADY MACBREATH**
+
+I have the business of a household, sir.
+
+**DESMOND**
+
+I wish a household had a smaller mind.
+
+*He goes in. LADY MACBREATH remains alone.*
+
+**LADY MACBREATH**
+
+The man hath virtues I cannot deny,  
+Nor can I live upon his virtues only.  
+I spoke of murder, and he answer'd me  
+With love. It makes the proposition hard.  
+And yet the possibilities remain:  
+The promise of the crown, the certain hours  
+Through which the night doth lead us one by one,  
+And morning will have swept the chance away.  
+I shall not let a foolish prophecy  
+Dictate the future of a Scottish house.  
+I shall dictate it, rather, to the stars.
+
+*She strikes the bell. Enter the STEWARD.*
+
+**STEWARD**
+
+Madam?
+
+**LADY MACBREATH**
+
+Have all the chambers been prepared?
+
+**STEWARD**
+
+They have, my lady, save the western one.  
+The west is strangely colder than the east.  
+Gopher hath made a little circulation  
+Beneath the wall which was not there before.
+
+**LADY MACBREATH**
+
+The King is in the east?
+
+**STEWARD**
+
+As you directed.
+
+**LADY MACBREATH**
+
+Good. Has the gentleman who travels with  
+The King and all his odd equipment placed  
+The vessels in the proper room?
+
+**STEWARD**
+
+He says  
+There is no proper room for everything.
+
+**LADY MACBREATH**
+
+Tell him he shall not keep the King awake  
+With all his precious apparatus.
+
+**STEWARD**
+
+Yes.
+
+*The STEWARD goes.*
+
+*DESMOND slips out of the chamber, carrying a cushion. LADY MACBREATH has already withdrawn through the other door. He examines the cushion, then looks towards the royal chamber.*
+
+**DESMOND**
+
+If I must wear a title everywhere,  
+Tonight I'll be the Watchman of the King.  
+I'll sit before his chamber. If he wakes,  
+I'll wish him well. If anybody comes  
+To put a question to him, I shall ask  
+First what they want, and then what right they have.  
+If nothing comes, I'll spend the evening here  
+And find a peace among the total facts.
+
+*He sits on the stool. Almost immediately, CALLIE emerges and occupies his cushion. He rises. A quiet rattle from the floor. GOPHER's lantern rises.*
+
+**GOPHER**
+
+My lord, are you concerned with the security of the premises?
+
+**DESMOND**
+
+Intensely so.
+
+**GOPHER**
+
+Well, I thought you'd like to know there's a new route from the pantry to the royal chamber.
+
+**DESMOND**
+
+Why, under Heaven?
+
+**GOPHER**
+
+Not under Heaven, my lord. Under the pantry.
+
+*DESMOND looks towards the closed door, towards the floor, and then towards the audience.*
+
+**DESMOND**
+
+One door I thought to guard. There are now two.  
+A house with holes is not a house to me,  
+But a conspiracy in solid stone.  
+Dear Heaven, send a simpler night than this!  
+I only ask to go to bed in peace.
+
+*He retrieves the cushion. CALLIE sits upon the stool. The royal bell rings. From within, ROBBERT calls.*
+
+**ROBBERT** *(within)*
+
+Desmond! Bring me a candle, if thou wilt.  
+I think my apparatus hath a leak!
+
+*DESMOND closes his eyes.*
+
+**DESMOND**
+
+The night begins.
+
+*Blackout.*
+
+**END OF ACT I**
+
+---
+
+## Source note
+
+The seven scenes of Act I follow the general dramatic progression of Shakespeare's *The Tragedie of Macbeth*, Act I, Scenes 1–7, in the 1623 First Folio. See the [Bodleian Libraries' transcription of the First Folio](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). The opening six lines adapt the verse opening previously proposed in the collaborators' conversation; the recognisable first line echoes Shakespeare, with modern spelling. The ensuing dialogue, comic action, stage directions, and reimagined characters are original to this adaptation. There is no quotation from *Henry IV* in this act.

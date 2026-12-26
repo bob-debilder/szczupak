@@ -28,4 +28,16 @@ An ongoing dialogue about science, language, creativity, intelligence, and doubt
 [Read the foreword and first chapter](conversations.qmd){.press-link .book-preview-link}
 :::
 
+::: {.book-entry}
+### Macbreath
+
+*The Tragedy That Couldn't Be Bothered*
+
+Igor von Grindstein and Robbert de Bilder
+
+A comedy in five acts, after William Shakespeare. Scotland's reluctant hero finds that prophecy, ambition, and administration are all rather inconvenient.
+
+[Read Act I](macbreath.qmd){.press-link .book-preview-link}
+:::
+
 No publication dates have been announced.
