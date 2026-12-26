@@ -173,7 +173,7 @@ The deliberate acknowledgement of an imperfection before its discovery by a crit
 
 *Editorial note:* The portrait’s errors were deliberately retained. The actual book subtitle is correct. The dialogue is an excerpt of visible messages; earlier image iterations remain archived.
 
----
+***
 
 | There once were two authors in hats,
 | Whose editor outranked other cats.
@@ -290,7 +290,7 @@ The pause before the groan depends on what you know. A listener who knows the re
 *Source: Dad Joke List, D.029–034 and D.059–060; approved opening in E.007–008; Strum Together Song Lists, S.001–004.*
 
 
----
+***
 
 | Two authors sat down with a plan
 | To examine the nature of man.
@@ -300,7 +300,8 @@ The pause before the groan depends on what you know. A listener who knows the re
 
 — Igor von Grindstein
 
----
+***
+
 ## Chapter 2 — Enter Igor
 
 *Reflection*
@@ -373,7 +374,7 @@ A collaborator can become recognizable through a recurrent way of answering. The
 *Source: CON-005.011–012; original naming exchange still to be recovered.*
 
 
----
+***
 
 | A thought leaves the mind.
 | Another carries it far.
@@ -381,6 +382,6 @@ A collaborator can become recognizable through a recurrent way of answering. The
 
 — Igor von Grindstein
 
----
+***
 
 [Return to the catalogue](catalogue.qmd)
