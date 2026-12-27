@@ -27,7 +27,11 @@ jobs:
         run: |
           test -f _site/conversations.html
           grep -q 'Enter Igor' _site/conversations.html
-          grep -q 'editorial-reflection' _site/conversations.html
+          grep -q 'Preface' _site/conversations.html
+          grep -q 'Foreword' _site/conversations.html
+          grep -q 'Strum Together' _site/conversations.html
+          grep -q 'dialogue robbert' _site/conversations.html
+          grep -q 'dialogue igor' _site/conversations.html
           test "$(cat _site/CNAME)" = szczupak.ca
           test -f _site/.nojekyll
       - name: Publish rendered files to existing Pages branch
