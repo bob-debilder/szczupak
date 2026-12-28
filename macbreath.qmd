@@ -16,9 +16,11 @@ After William Shakespeare
 © 2026 Robbert de Bilder. All rights reserved. [Copyright policy](about.qmd#copyright).
 :::
 
-**Act I — Approved preview, 26 December 2026**
+**Acts I and II — Previews**
 
-The first act of a five-act comedy in development, presented in full.
+The first two acts of a five-act comedy in development, presented in full. Act I: 26 December 2026; Act II: 27 December 2026.
+
+[Go to Act I](#act-i) · [Go to Act II](#act-ii)
 
 ## Persons of the play
 
@@ -2303,6 +2305,1521 @@ The night begins.
 
 ---
 
-## Source note
+### Source note — Act I
 
 The seven scenes of Act I follow the general dramatic progression of Shakespeare's *The Tragedie of Macbeth*, Act I, Scenes 1–7, in the 1623 First Folio. See the [Bodleian Libraries' transcription of the First Folio](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). The opening six lines adapt the verse opening previously proposed in the collaborators' conversation; the recognisable first line echoes Shakespeare, with modern spelling. The ensuing dialogue, comic action, stage directions, and reimagined characters are original to this adaptation. There is no quotation from *Henry IV* in this act.
+
+---
+
+## ACT II
+
+### Scene I. The passage before the King's chamber. Night.
+
+*The stool and the cushion of the preceding scene. CALLIE is asleep on the latter. DESMOND stands at the royal door with a candle. The royal bell rings once more.*
+
+**ROBBERT** *(within)*
+
+Another candle, Desmond, if thou hast one.
+
+**DESMOND**
+
+I have but one, and that I bring to thee.
+
+**ROBBERT** *(within)*
+
+A very proper number. Come thou in.
+
+*DESMOND opens the door. We see ROBBERT in a dressing gown, sitting behind a table laden with curious apparatus. A large, rather magnificent object of wood is dressed in the King's spare mantle and bears a circlet on its head.*
+
+**DESMOND**
+
+What is that gentleman beside the bed?
+
+**ROBBERT**
+
+A counterpoise for certain purposes.
+
+**DESMOND**
+
+It wears a crown.
+
+**ROBBERT**
+
+The weight is part of it.
+
+I would compare the burden of the state  
+As borne upon the head and elsewhere borne.  
+The wood is much more patient than a man.
+
+**ELLA** *(within)*
+
+And considerably less expensive to feed.
+
+**ROBBERT**
+
+Though costly in the first establishment.
+
+*DESMOND scrutinizes the object.*
+
+**DESMOND**
+
+It hath a very noble air, my lord.
+
+**ROBBERT**
+
+It hath an excellent capacity  
+For hearing disagreeable advice.  
+I recommend it freely to my court.
+
+*He sets aside a paper. DESMOND shuts the door from within.*
+
+**DESMOND**
+
+My liege, I would request of thee a thing  
+That must be done before the morning comes.  
+There is another passage to this room,  
+And I am somewhat fearful for thy rest.
+
+**ROBBERT**
+
+Why, dost thou think that any man would come  
+To take my things? He might have half of them.
+
+**DESMOND**
+
+'Tis not thy things that give me cause to fear.
+
+*ROBBERT looks at him more attentively.*
+
+**ROBBERT**
+
+Speak softly, friend. The walls of houses hear.
+
+**DESMOND**
+
+My house hath entertain'd a strange report,  
+A promise utter'd in the wilderness.  
+There are some minds that, once possess'd of it,  
+May give a greater weight to its effect  
+Than to the weight of anything that's true.  
+I cannot tell thee more than this tonight:  
+I pray thee sleep beneath another roof.
+
+**ROBBERT**
+
+Art thou in danger?
+
+**DESMOND**
+
+Nay, the danger lies  
+In him who sits upon the throne of kings.
+
+**ROBBERT**
+
+Then let us go. I do not need a throne  
+To see that thou hast cause to be afraid.  
+But I would have my sons know where I am.
+
+**DESMOND**
+
+I'll send them word. I pray thee travel light.
+
+**ROBBERT**
+
+There are three things that I must take with me.
+
+**ELLA** *(within)*
+
+He hath already chosen seven.
+
+**ROBBERT**
+
+Four are parts of one.
+
+*GOPHER's lantern appears beneath the table.*
+
+**GOPHER**
+
+Good evening, your Majesty. This is unexpected.
+
+**ROBBERT**
+
+Good Gopher! Art thou making Scotland larger?
+
+**GOPHER**
+
+Not in the sense in which it would appear on a map, sir. We have, however, considerably increased the amount of Scotland which may be entered from Scotland.
+
+**DESMOND**
+
+Is there a road beneath the outer wall  
+That leads to where a traveller might rest?
+
+**GOPHER**
+
+The old hunting lodge is accessible by a disused carriage track. I can show His Majesty the way. It is the only residence I have not yet investigated.
+
+**ROBBERT**
+
+Then there is little question where I'll go.
+
+*ROBBERT writes.*
+
+**ROBBERT**
+
+Here, Desmond, take this paper. In my stead  
+Be keeper of the house until I come.  
+The court will doubtless have its questions, too.
+
+**DESMOND**
+
+The house, my lord? No more?
+
+**ROBBERT**
+
+The house. No more.  
+As when a neighbour goes upon his horse  
+And asks a friend to mind a garden gate.
+
+*He folds the paper and gives it to DESMOND.*
+
+**ELLA** *(within)*
+
+Your other shoe, Majesty.
+
+*ELLA's hand appears with the shoe. ROBBERT puts it on.*
+
+**ROBBERT**
+
+How curious! Had I gone as planned tonight,  
+I'd have been known for tyranny abroad,  
+With but a single slipper to my name.
+
+**DESMOND**
+
+I'll keep the passage. Leave thy servant's bell.
+
+**ROBBERT**
+
+And leave the wooden gentleman as well.  
+Perhaps he may be able to explain  
+Why some of Scotland's lords are never wrong.  
+Farewell, good Desmond. Be not overmuch  
+Afraid of men, nor of the things they say.
+
+*ROBBERT goes out by the low arch with GOPHER. ELLA follows; for an instant we see a hand gathering the papers, a sleeve, and then nothing. DESMOND sets the folded royal note safely upon the stool, unaware of CALLIE's attention to it. He returns into the passage.*
+
+*Enter GERALD and FLEANCE, the latter carrying a lantern. GERALD consults his notebook.*
+
+**FLEANCE**
+
+The castle bell hath sounded twice, good father,  
+And both the bells were louder than the first.
+
+**GERALD**
+
+They were the same bell. How could both be louder?
+
+**FLEANCE**
+
+I thought it would be something thou couldst write.
+
+**GERALD**
+
+My boy, we do not manufacture facts.
+
+**FLEANCE**
+
+We might manufacture sleep, if thou wouldst let me.
+
+**DESMOND**
+
+Good Gerald, is the moon abroad tonight?
+
+**GERALD**
+
+I cannot say. The clouds are very thick.
+
+**FLEANCE**
+
+The moon, I think, is not at all afraid  
+To be abroad without us knowing it.
+
+**GERALD**
+
+The proposition is not unreasonable.
+
+*He writes.*
+
+**FLEANCE**
+
+Oh, father!
+
+**GERALD**
+
+Desmond, I have a question for thy ear.  
+What thinkest thou of those three learned men?  
+I have consider'd closely their report  
+And come upon a fault in every page.
+
+**DESMOND**
+
+Think on them less, if thinking give thee pain.
+
+**GERALD**
+
+It gives me pleasure, sir. I cannot sleep.
+
+**DESMOND**
+
+Thou hast a most uncommon sort of pain.
+
+**GERALD**
+
+The first that greeted thee as Glamis knew  
+The thing that all the soldiers knew that day;  
+The second may have spoken with a man  
+From whom the news of Cawdor might have come.  
+The third's a promise yet to be fulfill'd.  
+But count the things they did not prophesy.
+
+**FLEANCE**
+
+My dinner was not one of them.
+
+**GERALD**
+
+Indeed.  
+Nor weather, nor the falling of the leaves,  
+Nor whether Fleance liked his dinner well.  
+A hundred propositions might be made,  
+Of which the reader sees the two that stand.  
+It were a pretty trick to write a book  
+That lost its pages when an author err'd.
+
+**DESMOND**
+
+A very thin edition would be mine.
+
+**FLEANCE**
+
+And father's would be very thick.
+
+**GERALD**
+
+My boy!
+
+*FLEANCE stifles a yawn.*
+
+**DESMOND**
+
+Go to thy bed, good lads. There is no cause  
+For any man to doubt the rising sun.
+
+**GERALD**
+
+I heard a rumour of a second way  
+By which the palace chamber might be reach'd.  
+Gopher is much mistaken in his maps.  
+I'd like to make a record of the thing.
+
+**DESMOND**
+
+Pray do it in the morning.
+
+**GERALD**
+
+      But the facts  
+Have a regrettable propensity  
+For changing in the morning, Desmond.
+
+**DESMOND**
+
+      Faith,  
+Then let them change. Thy boy is half asleep.
+
+**FLEANCE**
+
+Three quarters, if I may correct the figure.
+
+*GERALD and FLEANCE withdraw. DESMOND pushes the royal door to; the latch casts a singular shadow upon the wall. He starts. He raises a candle. The shadow moves.*
+
+**DESMOND**
+
+Is this a dagger I behold, or else  
+The ordinary shadow of a latch?  
+Come, let me make an observation of it.
+
+*He approaches; the shadow grows larger.*
+
+Thou growest, dreadful thing, as I approach,  
+And yet the iron underneath my hand  
+Receives no new dimension from the light.  
+O cursed fancy! How the smallest shape  
+Can clothe itself with monumental fear!  
+Last night I might have been a happy man,  
+And look'd upon this door and seen a door.  
+Tonight I look upon a garden rake  
+And see a weapon that might conquer Rome.  
+Be still, thou restless picture of my mind.  
+The world is not composed of what I fear,  
+Nor can I make a mischief less by thought  
+If all I do is think that mischief near.
+
+*He tests the latch again.*
+
+And if it be a dagger—no, it is  
+A latch, and rather badly put in place.  
+I'll have the carpenter attend to it.  
+I am not sworn to combat shadows all  
+The melancholy hours of the night.  
+I've saved a king, I've kept my household safe.  
+I'll go to bed.
+
+*He turns to go. A bell. CALLIE settles fully upon the royal paper. DESMOND sighs.*
+
+An admirable ambition.
+
+*Enter LADY MACBREATH, cloaked. She and DESMOND face each other. CALLIE watches. Lights shift.*
+
+### Scene II. The same passage and the pantry.
+
+**LADY MACBREATH**
+
+I thought thee in thy chamber.
+
+**DESMOND**
+
+I thought thee  
+Engaged upon affairs of household thrift.
+
+**LADY MACBREATH**
+
+So am I.
+
+**DESMOND**
+
+Thrift hath got a sudden cloak.
+
+**LADY MACBREATH**
+
+Thou wilt not ask for what a lady wears  
+A cloak at midnight in her proper house.
+
+**DESMOND**
+
+Not if the lady will return to bed.
+
+**LADY MACBREATH**
+
+Thy tongue hath learnt the language of a guard.
+
+**DESMOND**
+
+I've had a very excellent example  
+Among the guardians of the ancient throne.  
+I told the King his chamber was not safe.  
+He hath departed for another place.
+
+*Silence. LADY MACBREATH looks towards the royal door.*
+
+**LADY MACBREATH**
+
+Departed?
+
+**DESMOND**
+
+Safe, I trust, and out of reach  
+Of any thought that might have enter'd here.
+
+**LADY MACBREATH**
+
+Thou dost accuse me.
+
+**DESMOND**
+
+Nay, I beg of thee  
+To tell me plainly that I may go home  
+To all the things I love and know them still.
+
+**LADY MACBREATH**
+
+I had conceived a desperate enterprise.
+
+**DESMOND**
+
+Ah, would the mind had windows of its own  
+Through which a little air could make its way!
+
+**LADY MACBREATH**
+
+Thou didst not see me count the seasons, friend,  
+Of counsel offer'd quietly and lost,  
+Of measures framed that others call'd their own,  
+Of grievances that grew because a man  
+Who might redress them chose to hear a song.  
+How often have I spent the winter's night  
+In setting down accounts of our estate  
+Whilst men of less ability than mine  
+Have borne the country's business in their hands?  
+Thou likest well the quiet of thy chair.  
+Am I to find a kingdom in my chair?
+
+**DESMOND**
+
+I would not have thee small.
+
+**LADY MACBREATH**
+
+Then do not ask  
+That I should be content to watch the fire  
+Eat up the hours that are my life, and hear  
+What other people do with theirs abroad.
+
+**DESMOND**
+
+I cannot purchase what thou oughtst to have  
+With one poor innocent to pay the price.  
+Go to the King tomorrow. Tell him all  
+That thou canst do and he hath left undone.
+
+**LADY MACBREATH**
+
+Tomorrow I may be too poor a thing  
+For him to hear.
+
+**DESMOND**
+
+He listens to a cat.
+
+*CALLIE raises her head.*
+
+**LADY MACBREATH**
+
+And what of me?
+
+**DESMOND**
+
+Thou art my wife, and more.  
+If thou shouldst judge my conduct, let it be  
+The conduct of a man, and not a crown.
+
+*LADY MACBREATH looks a long time at the door. She takes off her cloak.*
+
+**LADY MACBREATH**
+
+I had a thought I would not name again.  
+Let it be dead, although the King be not.
+
+**DESMOND**
+
+O let it rest there, good my heart, and sleep!
+
+*He would embrace her, but she turns away.*
+
+**LADY MACBREATH**
+
+Not yet. I have not paid for what I thought.  
+And thou hast not consider'd all my words.
+
+**DESMOND**
+
+I'll hear thee when the morning hath a face.
+
+**LADY MACBREATH**
+
+Then so thou shalt.
+
+*She takes the cloak, opens the royal door to look inside, and discovers the wooden counterpoise.*
+
+**LADY MACBREATH**
+
+What means this likeness of our sovereign?
+
+**DESMOND**
+
+An experiment.
+
+**LADY MACBREATH**
+
+It looks much like a king.
+
+**DESMOND**
+
+Being of wood, it hardly disagrees.
+
+*She studies it. It leans unexpectedly and the circlet falls to the floor with a resounding clang. A moment of stillness. From the pantry, a male voice cries out.*
+
+**GERALD** *(offstage)*
+
+That is not the way the floor was yesterday!
+
+*A second crash. FLEANCE calls. DESMOND rushes towards the pantry; LADY MACBREATH lifts the fallen mantle from the wooden figure and sets it on the table.*
+
+**FLEANCE** *(offstage)*
+
+Father!
+
+*FLEANCE emerges, pale, clutching the notebook.*
+
+**DESMOND**
+
+What is it, lad? Where hath thy father gone?
+
+**FLEANCE**
+
+We stood beside the cupboard, sir, and he  
+Would have me hold the light above his head,  
+And then the floor was somewhat less than floor,  
+And father somewhat lower than before.
+
+**DESMOND**
+
+Didst hear him speak?
+
+**FLEANCE**
+
+He cried that he had found  
+A discrepancy of considerable magnitude.
+
+**LADY MACBREATH**
+
+Then he was living when he spake those words.
+
+**FLEANCE**
+
+He was, though he was very far away.
+
+*DESMOND kneels beside the low arch.*
+
+**DESMOND**
+
+Gerald!
+
+*A faint voice, as from a great distance.*
+
+**GERALD** *(offstage)*
+
+The page number! Tell him I want page number thirty-two!
+
+**DESMOND**
+
+Gerald! Art hurt?
+
+*Silence.*
+
+**FLEANCE**
+
+He will not always answer questions put  
+In terms he hath not previously defined.
+
+**DESMOND**
+
+We must obtain a light. Go, fetch a guard!
+
+*FLEANCE turns to go, then looks at the notebook.*
+
+**FLEANCE**
+
+He bade me hold this, sir, if anything  
+Should happen.
+
+**DESMOND**
+
+Hold it, lad. We'll have him back.
+
+*LADY MACBREATH rings the bell. Enter STEWARD.*
+
+**STEWARD**
+
+My lady, is it time?
+
+**LADY MACBREATH**
+
+It is the time  
+When thou must rouse the house without delay.  
+A gentleman hath lost his footing here.
+
+**STEWARD**
+
+Which gentleman?
+
+**DESMOND**
+
+Good Gerald. Fetch a man  
+Who knows the passage, and a light to see.
+
+**STEWARD**
+
+The only gentleman who knows the passage  
+Is Gopher, sir.
+
+**DESMOND**
+
+And where is Gopher gone?
+
+**STEWARD**
+
+The passage, sir.
+
+*He exits to summon help. LADY MACBREATH sees the folded paper beneath CALLIE.*
+
+**LADY MACBREATH**
+
+What hast thou there?
+
+**DESMOND**
+
+The King's instructions for his house awhile.
+
+*He tries to retrieve the paper. CALLIE does not move.*
+
+**LADY MACBREATH**
+
+Leave that. Thou hast a living man to find.
+
+*DESMOND exits with FLEANCE. A drop of water from the royal apparatus lands on the stool. LADY MACBREATH moves it aside, then tries herself to recover the paper. CALLIE stands upon the upper half. The wet lower portion adheres to her foot. The lady catches most of the sheet; a corner is gone.*
+
+**LADY MACBREATH** *(reading)*
+
+"...in our stead... keeper... until we come."  
+O chance, how oddly thou dost play with us!  
+The man who shall be king hath kept a king,  
+And now the King hath made him something else.  
+There is a little justice hidden here.
+
+*She lays the paper out to dry. A loud knocking at the gate.*
+
+**LADY MACBREATH**
+
+Knock, if thou wilt. The dead are not within.  
+The living are, and they are troubled sore.  
+I'd rather face the man who leaves the room  
+Than that which was my mind an hour before.
+
+*Knocking again. Blackout.*
+
+### Scene III. The gate, and afterwards the King's chamber.
+
+*The knocking continues in darkness. Enter a PORTER in a nightcap, bearing a key so enormous that it impedes his progress.*
+
+**PORTER**
+
+Patience! It is a noble virtue, but a very poor use of other people's time. Who's there?
+
+**IGOR** *(without)*
+
+The Thane of Fife.
+
+**PORTER**
+
+Fife? I cannot admit the whole of Fife at this late hour.
+
+**IGOR**
+
+Only the thane.
+
+**PORTER**
+
+Well, let me ascertain a thing. Do you come in as yourself, or on behalf of someone else?
+
+**IGOR**
+
+Myself.
+
+**PORTER**
+
+Then there will be a difficulty. We have a form for strangers, a form for messengers, and a form for anticipated friends. Who anticipated you?
+
+**IGOR**
+
+No one.
+
+**PORTER**
+
+Then your arrival is in the nature of a surprise. I am instructed not to admit surprises after midnight.
+
+**IGOR**
+
+I have an appointment with the King.
+
+**PORTER**
+
+That's different. You may enter as an appointment. Who's the man behind you?
+
+**LENNOX** *(without)*
+
+Lennox.
+
+**PORTER**
+
+And is Lennox an appointment as well?
+
+**LENNOX**
+
+I am the keeper of the seal.
+
+**PORTER**
+
+Good. We have a form you might be able to help us with.
+
+*He opens the gate. Enter IGOR and LENNOX.*
+
+**PORTER**
+
+You'd think that a lock was made for a key, gentlemen. It is not. It is made for someone who has nothing better to do than discover why a key will not turn.
+
+**IGOR**
+
+Have we disturbed thy sleep?
+
+**PORTER**
+
+No, sir. I was dreaming that I was a porter, and you have relieved me of the uncertainty.
+
+*Enter DESMOND, with a lantern. There is dust on his coat.*
+
+**IGOR**
+
+Good Desmond, what hath happen'd in this house?
+
+**DESMOND**
+
+The earth hath open'd rather more than usual;  
+Good Gerald hath been lost beneath our feet.  
+He lives, or lived the moment ere I came.  
+We have two guards below, who hunt for him.
+
+**LENNOX**
+
+His Majesty?
+
+**DESMOND**
+
+Departed and in health.
+
+**IGOR**
+
+Whither departed?
+
+**DESMOND**
+
+To a hunting lodge.  
+I sent him thither for his safety, sir.
+
+**LENNOX**
+
+The King? Departed? Without us?
+
+**DESMOND**
+
+Indeed.  
+He would have waked thee, but I begg'd him not.
+
+**IGOR**
+
+Thou hast not yet acquainted me with why  
+His safety stood in need of such a thing.
+
+**DESMOND**
+
+The man was fearful of a little leak.
+
+**IGOR**
+
+And thou wert fearful of a greater one.
+
+*DESMOND is silent.*
+
+**IGOR**
+
+We have a duty to ascertain the facts.
+
+**DESMOND**
+
+I pray thee do, and chiefly ascertain  
+The whereabouts of Gerald.
+
+**LENNOX**
+
+My lord, it is my painful office to inform you that when the royal person has departed from a place where the royal person is expected to be, the question of the royal person becomes a public question.
+
+**DESMOND**
+
+He'll write thee a reply when he awakes.
+
+**LENNOX**
+
+I have no provision for a sleeping person.
+
+**IGOR**
+
+Let us go look upon the place he left.
+
+*The Porter withdraws. In the royal chamber the wooden figure remains reclining without its circlet. LENNOX sees it and gasps.*
+
+**LENNOX**
+
+O Scotland! The King is fallen!
+
+**DESMOND**
+
+No, sir.  
+'Tis quite an ordinary piece of wood.
+
+**LENNOX**
+
+What hath been done unto the King?
+
+**DESMOND**
+
+Nothing.
+
+**IGOR** *(lifting the wooden arm)*
+
+The nature of the subject is confirmed.
+
+**LENNOX**
+
+What dreadful confidence a man must have  
+To show a court a piece of painted wood!
+
+**IGOR**
+
+The dreadful confidence is in the man  
+Who saw the wood and swore it was a king.
+
+*Enter MALCOLM and DONALBAIN, followed by LADY MACBREATH.*
+
+**MALCOLM**
+
+Where is my father?
+
+**DESMOND**
+
+Safe, as I have said.
+
+**DONALBAIN**
+
+There is a scandal running through the house.
+
+**DESMOND**
+
+A scandal runs. A man must run with it  
+If ever he would catch the thing it says.  
+The King hath chosen shelter at the lodge.  
+He went not under force, but at my word.
+
+**MALCOLM**
+
+I thank thee for the care thou hast bestow'd,  
+But e'er I hear the story of his flight,  
+I'd hear the story from his lips alone.
+
+**DONALBAIN**
+
+So would I, brother. Let us go to him.
+
+**LENNOX**
+
+'Tis best the princes stay within the house  
+Until the circumstances are confirm'd.
+
+**MALCOLM**
+
+My father is abroad. Am I a prince  
+That waits at home until he is confirm'd?
+
+**IGOR**
+
+The lodge is not a very distant place.  
+I'll send a messenger upon the road.
+
+*Enter ROSS and ANGUS in haste.*
+
+**ROSS**
+
+What hath befallen?
+
+**ANGUS**
+
+We have heard the King  
+Is gone, and that a thane is in the ground.
+
+**DESMOND**
+
+Thou hast the facts in gross, if not in fine.
+
+**ROSS**
+
+Is this the King's departure certified?
+
+**LENNOX**
+
+Not yet.
+
+**ANGUS**
+
+Then, Ross, it is a case of date.
+
+*ROSS produces a packet.*
+
+**ROSS**
+
+We have a form for persons who have died  
+And one for persons temporarily absent.  
+I cannot keep them both inside my case.  
+I chose the former, for I heard the rumour.
+
+**ANGUS**
+
+The only difference between the forms  
+Is that the second one expires.
+
+**LENNOX**
+
+My lord,  
+There is a space for one who speaks for him.
+
+**DESMOND**
+
+I'll speak for him, but only thus: he lives.
+
+**LENNOX**
+
+In confirmation of the royal absence,  
+Will you subscribe your name?
+
+**DESMOND**
+
+I'll do it so,  
+If it will make thee send to find the King.
+
+*DESMOND signs. IGOR watches narrowly.*
+
+**IGOR**
+
+Before that paper leaves the room, read out  
+Its purport, as he understands the thing.
+
+**LENNOX**
+
+I certify that the royal person is not physically present within this house, although reported to be alive.
+
+**IGOR**
+
+And what hath he subscribed?
+
+**LENNOX**
+
+The signature.
+
+**IGOR**
+
+Read all of it.
+
+**LENNOX**
+
+Well, there are certain paragraphs in smaller type.
+
+*LENNOX puts the paper closer to the light. From somewhere below the stage an elaborate noise is heard, like a pile of dishes falling.*
+
+**ANGUS**
+
+Good Heaven!
+
+*FLEANCE enters. He has the notebook, but no father.*
+
+**FLEANCE**
+
+They've found his hat.
+
+**DESMOND**
+
+And nothing else?
+
+**FLEANCE**
+
+They found an unexpected door, and then  
+An unexpected drop in the elevation.
+
+**IGOR**
+
+Did any hear him?
+
+**FLEANCE**
+
+I did, sir, and I know  
+The very voice of him that made me learn  
+The names of all the trees that ever grew.
+
+**ANGUS**
+
+The declaration says, "No visible person."   
+Enter that in the second column.
+
+*ROSS writes.*
+
+**FLEANCE**
+
+My father was below the ground, my lord.  
+Thou couldst not see him from above the ground!
+
+**ANGUS**
+
+The column deals with visibility, lad.
+
+**IGOR**
+
+And is he surely dead?
+
+**ANGUS**
+
+We cannot tell.
+
+**IGOR**
+
+Then write "uncertain."
+
+**ROSS**
+
+There's no column for it.
+
+**LENNOX**
+
+Put that in the remarks.
+
+*ROSS examines the form.*
+
+**ROSS**
+
+The form we have  
+Is smaller than the form we need, I fear.
+
+**ANGUS**
+
+Write it upon the back.
+
+**ROSS**
+
+The back is blank.
+
+**IGOR**
+
+A very happy accident. Write there.
+
+*ROSS turns the paper over. ANGUS takes it and folds it before he has finished.*
+
+**ANGUS**
+
+We must preserve the proper folding of it.
+
+*FLEANCE takes his father's hat from beneath his arm and holds it before them all.*
+
+**FLEANCE**
+
+'Tis all the evidence we have of this.
+
+**DESMOND**
+
+O Gerald, Gerald, let thy voice be heard!
+
+*All listen. A long silence.*
+
+**GERALD** *(very faintly, unheard by most)*
+
+I object to the heading of the second column.
+
+*Only FLEANCE turns.*
+
+**FLEANCE**
+
+There! There again!
+
+**LENNOX**
+
+A noise beneath the house  
+Hath no authority in matters of state.
+
+**IGOR**
+
+Some very lively men have made a noise  
+Above the house with less authority.
+
+*He goes to the arch, calls, then listens. No reply.*
+
+**IGOR**
+
+Send for a dozen men to search the place.  
+Leave none alone until the search is done.  
+Malcolm! I give my word to find the King.
+
+**MALCOLM**
+
+I'll go myself to find him. Come, my brother.
+
+**LENNOX**
+
+As you are heir, young lord, reflect awhile.  
+When men report the sovereign is absent,  
+And in the selfsame night the heir departs,  
+They may suppose a most unhandsome thing.
+
+**MALCOLM**
+
+A supposition hath a ready tongue;  
+A father hath but one brief life to live.  
+Shall I stay here and count the deeds of men  
+And let him sleep unguarded in the dark?
+
+**DONALBAIN**
+
+I'd sooner seek him with a doubtful name  
+Than stay at home and wear an honest one.
+
+**LADY MACBREATH**
+
+Go, both of you, and find your father, lords.
+
+*The princes depart with a guard. IGOR gives FLEANCE a protective look.*
+
+**IGOR**
+
+Thou shalt remain with me.
+
+**FLEANCE**
+
+My father's there.
+
+**IGOR**
+
+And we are here to find him, good my boy.
+
+*LENNOX assembles the others.*
+
+**LENNOX**
+
+Who now shall bear the office until morn?
+
+**LADY MACBREATH**
+
+There is a writing left by our good King.
+
+*She hands him the damp sheet. He unfolds it; CALLIE appears in the doorway with a small corner of paper caught to her foot.*
+
+**LENNOX**
+
+" ...in our stead ... Desmond ... keeper ... until..."  
+The royal word is perfectly apparent.
+
+**DESMOND**
+
+The house. It is the house he spoke of, sir.
+
+**LENNOX**
+
+The word is gone, good lord.
+
+**DESMOND**
+
+I tell thee what  
+The man himself expressly said to me!
+
+**LENNOX**
+
+The writing, sir, has rather greater weight.
+
+**IGOR**
+
+When it is wet, perhaps.
+
+**LENNOX**
+
+The princes gone,  
+The King's return a thing for which we wait,  
+It falls to one possessing royal trust  
+To keep the peace until the morning comes.  
+Good Desmond, who would better keep the peace?
+
+**DESMOND**
+
+A man who hath the faculty of sleep!
+
+**IGOR**
+
+Accept no more than thou canst understand.
+
+**LADY MACBREATH**
+
+He is our host. The house is his to mind.  
+The business of the crown is not our own.
+
+*She looks towards DESMOND. He looks back, grateful for her support. LENNOX turns to ROSS.*
+
+**LENNOX**
+
+Prepare a provisional recognition of the keeper.
+
+**ROSS**
+
+As next in title?
+
+**LENNOX**
+
+As keeper of the house.
+
+**ANGUS**
+
+The word is not upon the document.
+
+**LENNOX**
+
+Then leave it blank. There will be time to fill  
+The particular jurisdiction afterwards.
+
+*ROSS and ANGUS whisper over the forms. The bell rings. CALLIE drops the corner of paper, unnoticed amid the confusion.*
+
+**DESMOND**
+
+O, silence! There is no report of death,  
+And every man hath set about parading  
+With all the ceremony of a death!
+
+**IGOR**
+
+Then we shall break with ceremony first.
+
+*IGOR lifts his lantern and leads FLEANCE towards the low arch. The others disperse. Light goes slowly.*
+
+### Scene IV. Beyond the castle. The first light of dawn.
+
+*An open road. The table has been turned to suggest a boundary stone. Enter ROSS and an OLD MAN, who is carrying an empty basket.*
+
+**OLD MAN**
+
+Three score and ten long years have roll'd away  
+Since first I look'd upon the waking hills;  
+And never, in the measure of my days,  
+Have I beheld a night so overdone.
+
+**ROSS**
+
+What strange occurrences didst thou observe?
+
+**OLD MAN**
+
+There was a light beneath the eastern wall,  
+And then another light beneath the west.  
+I thought that heaven was underneath the earth.
+
+**ROSS**
+
+What of the horses, good my worthy friend?
+
+**OLD MAN**
+
+They show'd a very great intelligence  
+In staying in the stable all the night.
+
+**ROSS**
+
+And what became of birds?
+
+**OLD MAN**
+
+I saw no birds.
+
+**ROSS**
+
+Unnatural.
+
+**OLD MAN**
+
+      'Twas dark, good gentleman.
+
+**ROSS**
+
+The world is strange when kings depart their rooms.
+
+**OLD MAN**
+
+The world's as strange when kings remain in them.
+
+*Enter ANGUS, carrying a thick portfolio.*
+
+**ANGUS**
+
+We have the first account of all the facts  
+To be presented later in the day.  
+The princes are abroad, the King is gone,  
+And Cawdor is an unsuitable precedent  
+For dealing with the question of the crown.
+
+**ROSS**
+
+What of good Gerald?
+
+**ANGUS**
+
+He is entered here.
+
+**ROSS**
+
+In what capacity?
+
+**ANGUS**
+
+Deceased, I fear.
+
+**OLD MAN**
+
+But have they found the man?
+
+**ANGUS**
+
+Not yet, old friend.
+
+**OLD MAN**
+
+Then was the man deceased before they found him,  
+Or was he found deceased before he died?
+
+**ANGUS**
+
+The question is not properly constructed.
+
+**OLD MAN**
+
+Nor is the kingdom, as it seems to me.
+
+*Enter LENNOX.*
+
+**LENNOX**
+
+The council meets this morning at the castle.  
+The seal has been discover'd in its case.  
+All that remains is that we shall prepare  
+The recognition document.
+
+**ROSS**
+
+There is  
+A form for recognition of a thane,  
+And one for recognition of a king.
+
+**LENNOX**
+
+And one, perhaps, for keepers?
+
+**ANGUS**
+
+Only one  
+For keepers of a garden, sir, or sheep.
+
+**LENNOX**
+
+We cannot have him stand before the court  
+With such a document. The dignity  
+Of our procedure must be promulgated.
+
+**ROSS**
+
+The larger form?
+
+**LENNOX**
+
+The larger form will do.  
+Leave out those things which do not here apply.
+
+**ANGUS**
+
+The larger form is drawn up for a king.
+
+**LENNOX**
+
+Well, scrape the title, Angus, off the top.
+
+*ANGUS tries. The paper rips.*
+
+**ANGUS**
+
+I think we should obtain another copy.
+
+**LENNOX**
+
+There is no other copy in the case.  
+Fold back the heading.
+
+**ROSS**
+
+And who shall swear to it?
+
+**LENNOX**
+
+The council, once the signature appears.
+
+*The OLD MAN takes his basket and goes on his way.*
+
+**OLD MAN**
+
+The rising sun will make a pretty king:  
+It shines on all and never signs a thing.
+
+*The others depart. A change of light. Enter ROBBERT, GOPHER, and ELLA's hand bearing a bundle of papers, from the opposite side.*
+
+**ROBBERT**
+
+The air is wonderful! Good Gopher, here  
+I find a little peace beyond the wall.  
+I would sit down and have a cup of ale,  
+And let the world confirm itself awhile.
+
+**GOPHER**
+
+That is the hunting lodge over there, sir.  
+Would you like me to make an inspection?
+
+**ROBBERT**
+
+Not for the present.
+
+**GOPHER**
+
+I could start with the foundations.
+
+**ROBBERT**
+
+Especially not the foundations.
+
+*They proceed towards the lodge. ROBBERT looks back.*
+
+**ROBBERT**
+
+Did we leave Desmond with the proper note  
+To tell the court our whereabouts?
+
+**ELLA** *(within)*
+
+I wrote the location on the other side, Majesty, in the lower corner.
+
+**ROBBERT**
+
+Then all is well. When men shall wake at home,  
+They'll know that every man hath had his sleep.  
+We will send a word of peace.
+
+*He goes in.*
+
+**GOPHER** *(thoughtfully)*
+
+I must return to the castle. There was a small irregularity in the floor by the pantry which I had directed the steward not to mention until I had ascertained whether it was an irregularity in the floor or in the map of the floor.
+
+*He checks his map, turns it upside down, and exits. CALLIE emerges from the opposite side of the stage and walks towards the lodge. Blackout.*
+
+**END OF ACT II**
+
+---
+
+### Source note — Act II
+
+Act II follows the broad four-scene progression of Shakespeare's *The Tragedie of Macbeth*, Act II, Scenes 1–4, in the [1623 First Folio transcription at the Bodleian Libraries](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). Desmond's soliloquy deliberately echoes Macbeth's “Is this a dagger” opening (II.1); the Porter, unnatural-night reports, princes' departure, and disputed succession are comic transformations of the original scene functions. No other verse is intentionally quoted. Robbert's survival, Gerald's uncertain whereabouts, the civil declaration, and the provisional recognition documents are inventions of this adaptation.
