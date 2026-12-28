@@ -9,6 +9,7 @@ project:
     - conversations.qmd
     - macbreath.qmd
   resources:
+    - favicon.ico
     - CNAME
     - .nojekyll
 
@@ -16,7 +17,7 @@ website:
   title: "Szczupak Press"
   description: "The publishing imprint of The Menagerie."
   site-url: https://szczupak.ca
-  favicon: images/szczupak-device.png
+  favicon: favicon.png
   search: false
   navbar:
     left:
