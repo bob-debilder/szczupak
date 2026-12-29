@@ -13,7 +13,7 @@ Igor von Grindstein and Robbert de Bilder
 
 A collection of altered Aesopian morals and the stories required to justify them.
 
-[Read five selected abominations](aesopian-abominations.qmd){.press-link .book-preview-link}
+[Read seventeen selected abominations](aesopian-abominations.qmd){.press-link .book-preview-link}
 :::
 
 ::: {.book-entry}
