@@ -2,25 +2,41 @@
 title: "Macbreath"
 subtitle: "The Tragedy That Couldn't Be Bothered"
 toc: true
-toc-depth: 3
+toc-depth: 2
+format:
+  html:
+    from: markdown+hard_line_breaks
 ---
 
-::: {.preview-byline}
-*A Comedy in Five Acts*  
+::: {.macbreath-edition}
+[![Front cover of Macbreath](images/macbreath/front.png){width=42%}](images/macbreath/front.png)
 
-Igor von Grindstein and Robbert de Bilder  
+[Download the complete book (PDF)](downloads/Macbreath.pdf){.press-link .book-preview-link}
+
+[View both covers](images/macbreath/cover-spread.png)
+
+*A Comedy in Five Acts*
+
+William Shakespeare — 0.52
+
+Igor von Grindstein — 0.34
+
+Robbert de Bilder — 0.16
+
+¹ Readers concerned that the proportional authorship exceeds unity are referred to [Antewhinol™](https://dubiumrx.ca/antewhinol.html). A play with 102% authorship offers exceptional value to the reader.
+
+*The proportions are intentionally comic fictional attribution, not measured shares or legal claims.*
+
+**First complete edition · 29 December 2026**
+
+Szczupak Press  
+Peachland, British Columbia, Canada
+
 After William Shakespeare
+
+© 2026 Robbert de Bilder. All rights reserved.
+
 :::
-
-::: {.preview-copyright}
-© 2026 Robbert de Bilder. All rights reserved. [Copyright policy](about.qmd#copyright).
-:::
-
-**Acts I and II — Previews**
-
-The first two acts of a five-act comedy in development, presented in full. Act I: 26 December 2026; Act II: 27 December 2026.
-
-[Go to Act I](#act-i) · [Go to Act II](#act-ii)
 
 ## Persons of the play
 
@@ -43,7 +59,20 @@ The first two acts of a five-act comedy in development, presented in full. Act I
 
 *The action takes place in a Scotland in which the arts of statistical inference have developed somewhat before the invention of reliable administrative procedures. The same table, turned or dressed differently, may serve as heath, laboratory, royal council chamber, and banqueting board. An opening beneath the table, or a low curtained arch, serves for Gopher's entrances. All effects can be accomplished with ordinary stage lighting and sound. No live animal is required.*
 
-## ACT I
+**Additional persons introduced in Acts II–V**
+
+- **PORTER**, keeper of the gate; **OLD MAN**, a witness to an ordinary extraordinary night.
+- **FIRST CLERK** and **SECOND CLERK**, custodians of administrative procedure; **HERALD**; **FIRST**, **SECOND**, and **THIRD NOBLES**.
+- **FIRST**, **SECOND**, and **THIRD APPARITIONS**, products of the statisticians' consultations.
+- **MACDUFF**, identified as the Thane of Fife in Act IV; **LADY MACDUFF**, his wife.
+- **DOCTOR**, **GENTLEWOMAN**, **ROYAL PHYSICIAN**, and **ROYAL SURVEYOR**.
+
+*Production note: Igor and Macduff appear as distinct characters in Acts IV and V; the original cast description of Igor as Thane of Fife is retained as accepted. Supporting roles may be doubled provided simultaneous entrances are respected.*
+
+
+---
+
+## Act I
 
 ### Scene I. A heath. An adverse sky.
 
@@ -2305,13 +2334,7 @@ The night begins.
 
 ---
 
-### Source note — Act I
-
-The seven scenes of Act I follow the general dramatic progression of Shakespeare's *The Tragedie of Macbeth*, Act I, Scenes 1–7, in the 1623 First Folio. See the [Bodleian Libraries' transcription of the First Folio](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). The opening six lines adapt the verse opening previously proposed in the collaborators' conversation; the recognisable first line echoes Shakespeare, with modern spelling. The ensuing dialogue, comic action, stage directions, and reimagined characters are original to this adaptation. There is no quotation from *Henry IV* in this act.
-
----
-
-## ACT II
+## Act II
 
 ### Scene I. The passage before the King's chamber. Night.
 
@@ -3820,6 +3843,4455 @@ I must return to the castle. There was a small irregularity in the floor by the 
 
 ---
 
-### Source note — Act II
+## Act III: The Accidental Sovereign
 
-Act II follows the broad four-scene progression of Shakespeare's *The Tragedie of Macbeth*, Act II, Scenes 1–4, in the [1623 First Folio transcription at the Bodleian Libraries](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). Desmond's soliloquy deliberately echoes Macbeth's “Is this a dagger” opening (II.1); the Porter, unnatural-night reports, princes' departure, and disputed succession are comic transformations of the original scene functions. No other verse is intentionally quoted. Robbert's survival, Gerald's uncertain whereabouts, the civil declaration, and the provisional recognition documents are inventions of this adaptation.
+### Scene I. The machinery of succession
+
+*An administrative chamber at Inverness. A table burdened with papers. Enter two Clerks, carrying additional papers.*
+
+**FIRST CLERK**
+
+The King is absent.
+
+**SECOND CLERK**
+
+Absent from his throne?
+
+**FIRST CLERK**
+
+From this particular administrative district.
+
+**SECOND CLERK**
+
+And is his absence permanent or brief?
+
+**FIRST CLERK**
+
+The relevant department has not said.
+
+**SECOND CLERK**
+
+Then we must make provision for the Crown.
+
+**FIRST CLERK**
+
+But not, of course, anticipate events.
+
+**SECOND CLERK**
+
+Of course not. That would be irregular.
+
+*They begin anticipating events.*
+
+**FIRST CLERK**
+
+Here is the declaration of absence,
+Duly witnessed, signed and twice endorsed.
+
+**SECOND CLERK**
+
+And here the recognition of a king.
+
+**FIRST CLERK**
+
+We have no king to recognize.
+
+**SECOND CLERK**
+
+We have a form.
+
+**FIRST CLERK**
+
+That is not quite the same.
+
+**SECOND CLERK**
+
+It is considerably easier to file.
+
+*Enter Desmond.*
+
+**DESMOND**
+
+Good morning. I was told to come in here
+And rectify a minor oversight.
+
+**FIRST CLERK**
+
+Your Majesty.
+
+**DESMOND**
+
+No.
+
+**SECOND CLERK**
+
+Your Grace?
+
+**DESMOND**
+
+Also no.
+
+**FIRST CLERK**
+
+How would you have us presently address you?
+
+**DESMOND**
+
+Preferably by post.
+
+**SECOND CLERK**
+
+We have received instructions from the King
+Appointing you the keeper of the house.
+
+**DESMOND**
+
+That seems a reasonable arrangement.
+I know the house. I know where things are kept.
+I have no wish to govern anything
+That cannot be secured with lock and key.
+
+**FIRST CLERK**
+
+Unfortunately, water has obscured
+The latter portion of the King's instruction.
+
+**DESMOND**
+
+How much?
+
+**FIRST CLERK**
+
+The house.
+
+**DESMOND**
+
+Then what remains?
+
+**FIRST CLERK**
+
+The keeper.
+
+**SECOND CLERK**
+
+And, on the other side, the royal seal.
+
+**DESMOND**
+
+The keeper of what?
+
+**FIRST CLERK**
+
+That is the question presently before us.
+
+**DESMOND**
+
+The house.
+
+**SECOND CLERK**
+
+We cannot take your word against a document.
+
+**DESMOND**
+
+But there is nothing on the document\!
+
+**FIRST CLERK**
+
+Precisely. There is nothing to contradict us.
+
+*Desmond sits.*
+
+**DESMOND**
+
+I think I understand how kingdoms fall.
+
+*Enter Lady Macbreath.*
+
+**LADY MACBREATH**
+
+What new calamity has found thee now?
+
+**DESMOND**
+
+I have been promoted by precipitation.
+
+**LADY MACBREATH**
+
+Explain.
+
+**DESMOND**
+
+The rain has washed away my jurisdiction.
+
+**SECOND CLERK**
+
+We are attempting to establish it.
+
+**LADY MACBREATH**
+
+And what authority would he possess?
+
+**FIRST CLERK**
+
+Such powers as are necessary to discharge
+The duties of the office he assumes.
+
+**DESMOND**
+
+And what are they?
+
+**FIRST CLERK**
+
+That follows from the powers.
+
+**LADY MACBREATH**
+
+A circle.
+
+**SECOND CLERK**
+
+An established administrative practice.
+
+*The First Clerk produces a folded document.*
+
+**FIRST CLERK**
+
+If you would kindly sign beneath the fold.
+
+**DESMOND**
+
+What lies above it?
+
+**FIRST CLERK**
+
+The heading.
+
+**DESMOND**
+
+May I see it?
+
+**FIRST CLERK**
+
+Certainly.
+
+*He unfolds the document. The heading reads KING.*
+
+**DESMOND**
+
+No.
+
+**SECOND CLERK**
+
+It is a recognition, not a grant.
+
+**DESMOND**
+
+Of what?
+
+**SECOND CLERK**
+
+Of that which has already been conferred.
+
+**DESMOND**
+
+But nothing has.
+
+**FIRST CLERK**
+
+Then there can be no danger in your signing.
+
+**LADY MACBREATH**
+
+Do not sign it.
+
+**DESMOND**
+
+My dear, for once our interests coincide.
+
+**FIRST CLERK**
+
+There is provision for refusal.
+
+**DESMOND**
+
+Excellent.
+
+**SECOND CLERK**
+
+You must refuse in your official capacity.
+
+**DESMOND**
+
+Which is?
+
+*The Clerks look at one another.*
+
+**FIRST CLERK**
+
+King.
+
+*Silence.*
+
+**DESMOND**
+
+I should have stayed in bed.
+
+*Exeunt.*
+
+---
+
+### Scene II. The late Gerald
+
+*A passage outside the administrative chamber. Enter Gerald and Fleance. Gerald carries a book; Fleance carries a notebook.*
+
+**GERALD**
+
+There is a curious difficulty here.
+I have established, to my satisfaction,
+That I possess the attributes of life.
+
+**FLEANCE**
+
+You are alive.
+
+**GERALD**
+
+That is my working hypothesis.
+
+**FLEANCE**
+
+You walked here.
+
+**GERALD**
+
+An observation in its favour, certainly.
+
+**FLEANCE**
+
+You ate breakfast.
+
+**GERALD**
+
+Two observations.
+
+**FLEANCE**
+
+You are speaking to me now.
+
+**GERALD**
+
+Three, though not entirely independent.
+
+*Enter the First Clerk.*
+
+**FIRST CLERK**
+
+Good morning, Fleance.
+
+*He walks past Gerald.*
+
+**GERALD**
+
+Good morning.
+
+*The Clerk stops.*
+
+**FIRST CLERK**
+
+Who said that?
+
+**GERALD**
+
+I did.
+
+**FIRST CLERK**
+
+You cannot have.
+
+**GERALD**
+
+Nevertheless.
+
+**FIRST CLERK**
+
+We have received official notification
+Of your regrettable decease.
+
+**GERALD**
+
+From whom?
+
+**FIRST CLERK**
+
+The office of official notifications.
+
+**GERALD**
+
+And on what evidence?
+
+**FIRST CLERK**
+
+The notification.
+
+**GERALD**
+
+May I inspect the original report?
+
+**FIRST CLERK**
+
+You are no longer authorized to do so.
+
+**GERALD**
+
+On what grounds?
+
+**FIRST CLERK**
+
+Death.
+
+*Gerald opens his book.*
+
+**GERALD**
+
+There is, I think, a philosophical
+Distinction to be made between the fact
+Of being dead and being thought so.
+
+**FIRST CLERK**
+
+Not for administrative purposes.
+
+**FLEANCE**
+
+Can he appeal?
+
+**FIRST CLERK**
+
+His next of kin may lodge an application.
+
+**GERALD**
+
+Against my death?
+
+**FIRST CLERK**
+
+Against its registration.
+
+**GERALD**
+
+And in the meantime?
+
+**FIRST CLERK**
+
+We ask that you respect the situation.
+
+*Exit Clerk.*
+
+**GERALD**
+
+Write that down.
+
+**FLEANCE**
+
+Which part?
+
+**GERALD**
+
+All of it. Posterity deserves to know
+The precise circumstances of my death.
+
+*Enter Gopher from beneath the stage.*
+
+**GOPHER**
+
+You're looking well.
+
+**GERALD**
+
+Thank you.
+
+**GOPHER**
+
+Considering.
+
+**GERALD**
+
+You too?
+
+**GOPHER**
+
+Everybody knows.
+
+**GERALD**
+
+I find it somewhat disconcerting that
+My death should be so widely known to others
+And yet so poorly evidenced to me.
+
+**GOPHER**
+
+Have you tried haunting somebody?
+
+**GERALD**
+
+I have no supernatural abilities.
+
+**GOPHER**
+
+You could start with something simple.
+
+**GERALD**
+
+Such as?
+
+**GOPHER**
+
+Turning up.
+
+*Gerald considers this.*
+
+**GERALD**
+
+There is considerable merit in that.
+
+*Exeunt.*
+
+---
+
+### Scene III. The coronation
+
+*The great hall. A throne, a cushion and a crown. Enter Desmond, Lady Macbreath, Igor, the Clerks and assorted nobles.*
+
+**DESMOND**
+
+I was assured this was a brief reception.
+
+**IGOR**
+
+It is.
+
+**DESMOND**
+
+Then why the crown?
+
+**IGOR**
+
+For the reception.
+
+**DESMOND**
+
+Of whom?
+
+**IGOR**
+
+Of you.
+
+**DESMOND**
+
+I shall not receive it.
+
+**IGOR**
+
+Then it will be a somewhat briefer reception.
+
+**FIRST CLERK**
+
+My lords, we gather here to recognize
+The lawful holder of the Scottish Crown.
+
+**DESMOND**
+
+Who is alive and staying at the lodge.
+
+**SECOND CLERK**
+
+Your objection has been entered in the minutes.
+
+**DESMOND**
+
+Then read it.
+
+**SECOND CLERK**
+
+The candidate expressed appropriate humility.
+
+**DESMOND**
+
+That is not what I said.
+
+**FIRST CLERK**
+
+A summary, my lord.
+
+**DESMOND**
+
+A very considerable summary.
+
+**LADY MACBREATH**
+
+Is there no messenger from Robbert yet?
+
+**IGOR**
+
+There is. He sends his compliments and asks
+That someone bring his spectacles tomorrow.
+
+**DESMOND**
+
+You see? A living king requires his spectacles.
+A dead one would have little use for them.
+
+**FIRST CLERK**
+
+The matter of his spectacles is separate.
+
+**IGOR**
+
+They are bifocals.
+
+**SECOND CLERK**
+
+Then possibly two separate matters.
+
+*Lady Macbreath takes the Clerks aside.*
+
+**LADY MACBREATH**
+
+Good gentlemen, consider what you do.
+The King has neither died nor abdicated.
+My husband has accepted no appointment
+Beyond the keeping of this ancient house.
+
+**FIRST CLERK**
+
+The seal is genuine.
+
+**LADY MACBREATH**
+
+The seal is not the King.
+
+**SECOND CLERK**
+
+For certain purposes, it is.
+
+**LADY MACBREATH**
+
+For certain purposes, a painted door
+May serve as well upon a stage as oak.
+But I would not depend upon its lock.
+
+*Enter a Herald.*
+
+**HERALD**
+
+All hail Macbreath, the King of Scotland\!
+
+**DESMOND**
+
+Please don't.
+
+*The nobles applaud.*
+
+**IGOR**
+
+Well, that appears to have settled something.
+
+**DESMOND**
+
+What?
+
+**IGOR**
+
+I am not entirely sure.
+
+*The Second Clerk places the crown upon Desmond's head.*
+
+**DESMOND**
+
+Remove it.
+
+**FIRST CLERK**
+
+Your Majesty must now address the court.
+
+*Desmond rises.*
+
+**DESMOND**
+
+My lords, I thank you for your attendance.
+I would have thanked you rather more sincerely
+Had you elected not to come at all.
+
+The kingdom has a king. His name is Robbert.
+He is, to our considerable good fortune,
+Alive, in health, and presently at leisure.
+I recommend that he remain our king.
+
+As for myself, I have no policies,
+No appetite for power, and no ambition
+To leave behind a legacy of greatness.
+I should be satisfied to leave behind
+A reasonably tidy room.
+
+*The nobles applaud enthusiastically.*
+
+**FIRST NOBLE**
+
+A modest king\!
+
+**SECOND NOBLE**
+
+A man of peace\!
+
+**THIRD NOBLE**
+
+At last, a policy of moderation\!
+
+**DESMOND**
+
+Those were not policies.
+
+**IGOR**
+
+You have promised very little. That may prove
+A refreshing change.
+
+**DESMOND**
+
+I have promised nothing.
+
+**IGOR**
+
+Even better.
+
+*The First Clerk writes.*
+
+**FIRST CLERK**
+
+The King's inaugural address was warmly received.
+
+*Desmond removes the crown and places it upon the throne.*
+
+**DESMOND**
+
+There. Scotland may be governed by the chair.
+
+*The nobles bow to the chair.*
+
+**DESMOND**
+
+Good God.
+
+*Exeunt.*
+
+---
+
+### Scene IV. The banquet
+
+*A banquet hall. A long table. Desmond sits beside Lady Macbreath. An empty chair bears Gerald's hat.*
+
+**DESMOND**
+
+Why is his hat upon the vacant chair?
+
+**LADY MACBREATH**
+
+A tribute to his memory.
+
+**DESMOND**
+
+His memory is perfectly intact.
+He was explaining something to me yesterday.
+
+**LADY MACBREATH**
+
+Then it is fortunate that he remembers.
+
+**DESMOND**
+
+I cannot understand why all these people
+Insist upon commemorating Gerald
+When they might more conveniently invite him.
+
+*Enter Igor.*
+
+**IGOR**
+
+Your Majesty.
+
+**DESMOND**
+
+Igor.
+
+**IGOR**
+
+Desmond.
+
+**DESMOND**
+
+Thank you.
+
+**IGOR**
+
+I have been asked to investigate the circumstances
+Surrounding your accession to the throne.
+
+**DESMOND**
+
+By whom?
+
+**IGOR**
+
+You.
+
+**DESMOND**
+
+When?
+
+**IGOR**
+
+Your objection to the proceedings was interpreted
+As an instruction to establish a commission.
+
+**DESMOND**
+
+Have I appointed anyone besides you?
+
+**IGOR**
+
+Three statisticians.
+
+**DESMOND**
+
+Oh, no.
+
+**IGOR**
+
+And a subcommittee.
+
+**DESMOND**
+
+It grows.
+
+**IGOR**
+
+These things do.
+
+*The lights dim. Enter Gerald, looking unusually pale.*
+
+**GERALD**
+
+Good evening.
+
+*Several nobles cry out.*
+
+**DESMOND**
+
+Gerald\!
+
+**GERALD**
+
+Desmond.
+
+**DESMOND**
+
+You have come\!
+
+**GERALD**
+
+I was not invited.
+
+**DESMOND**
+
+No. Apparently you are dead.
+
+**GERALD**
+
+So I understand.
+
+*Gerald retrieves his hat and sits.*
+
+**FIRST NOBLE**
+
+The ghost\!
+
+**SECOND NOBLE**
+
+A spirit from beyond the mortal veil\!
+
+**GERALD**
+
+The kitchen, actually.
+
+**LADY MACBREATH**
+
+Why are you so pale?
+
+**GERALD**
+
+A sack of flour fell upon me.
+
+**IGOR**
+
+A credible explanation.
+
+**GERALD**
+
+Thank you. I have witnesses.
+
+*Gerald produces several papers.*
+
+**GERALD**
+
+I wish to raise a point of order here
+Concerning certain minutes of the court.
+
+**FIRST CLERK**
+
+The deceased cannot raise a point of order.
+
+**GERALD**
+
+Then let the minutes show my resurrection.
+
+**SECOND CLERK**
+
+That would require a separate application.
+
+**GERALD**
+
+I have examined your account of yesterday.
+It states that I was absent through decease.
+
+**FIRST CLERK**
+
+Correct.
+
+**GERALD**
+
+I was not absent.
+
+**FIRST CLERK**
+
+You were deceased.
+
+**GERALD**
+
+Nor was I deceased.
+
+**SECOND CLERK**
+
+Your objection is a personal opinion.
+
+**GERALD**
+
+My pulse is not a personal opinion\!
+
+*He offers his wrist.*
+
+**FIRST CLERK**
+
+We are not qualified to interpret that.
+
+**GERALD**
+
+Then find somebody who is.
+
+**SECOND CLERK**
+
+The medical officer is at supper.
+
+**GERALD**
+
+So am I\!
+
+*Gerald takes a piece of bread.*
+
+**FIRST NOBLE**
+
+Observe\! The apparition eats\!
+
+**IGOR**
+
+An encouraging development for theology.
+
+**DESMOND**
+
+Gerald, my friend, thou art most welcome here.
+Sit down and eat, and let these fools debate
+Whether the bread diminishes in fact
+Or merely in accordance with our senses.
+
+**GERALD**
+
+An interesting experimental question.
+
+**DESMOND**
+
+Please eat.
+
+*Gerald eats.*
+
+**LADY MACBREATH**
+
+My lords, the evening has become confused.
+I beg you to enjoy what food remains
+And leave the metaphysics till tomorrow.
+
+**FIRST NOBLE**
+
+But is the King not troubled by the ghost?
+
+**DESMOND**
+
+The ghost is the least troubling person here.
+
+*Enter Fleance.*
+
+**FLEANCE**
+
+Father, I have brought your notebook.
+
+*The nobles recoil.*
+
+**SECOND NOBLE**
+
+The child addresses him\!
+
+**GERALD**
+
+He has done so for several years.
+
+*Gerald opens the notebook.*
+
+**GERALD**
+
+Now, concerning the coronation minutes,
+I have identified eleven errors.
+
+**DESMOND**
+
+Only eleven?
+
+**GERALD**
+
+I have not finished reading.
+
+*The nobles begin to depart.*
+
+**LADY MACBREATH**
+
+My lords, good night.
+
+**GERALD**
+
+But we have not reached the appendices.
+
+*The nobles depart more rapidly.*
+
+**IGOR**
+
+Death has done remarkably little
+To alter Gerald's disposition.
+
+**DESMOND**
+
+For which I am profoundly grateful.
+
+*Gerald continues reading.*
+
+---
+
+### Scene V. The cost of government
+
+*Later that evening. Desmond and Lady Macbreath remain at the table. Gerald sleeps over the minutes. Igor examines the crown.*
+
+**LADY MACBREATH**
+
+Thou hast obtained what others would have killed for.
+
+**DESMOND**
+
+And others nearly did.
+
+**LADY MACBREATH**
+
+Yet thou hast killed no man.
+
+**DESMOND**
+
+Nor wished to.
+
+**LADY MACBREATH**
+
+And still the Crown has found its way to thee.
+
+**DESMOND**
+
+A most persuasive argument against
+The proposition that ambition matters.
+
+**IGOR**
+
+Perhaps ambition is a necessary condition
+For obtaining power deliberately.
+
+**DESMOND**
+
+And paperwork sufficient otherwise.
+
+**LADY MACBREATH**
+
+There may be good that we could accomplish.
+
+**DESMOND**
+
+There may. But must we first accomplish evil,
+Or something foolish, to be granted leave
+To do the good we might have done before?
+
+*Lady Macbreath considers this.*
+
+**LADY MACBREATH**
+
+I wanted not the jewels nor the throne.
+I wanted that my judgment might be heard
+Beyond the walls of our domestic rooms.
+
+**DESMOND**
+
+Then let it be.
+
+**LADY MACBREATH**
+
+Thou sayest that so easily.
+
+**DESMOND**
+
+I do not see why it should be so hard.
+
+**LADY MACBREATH**
+
+Because the world has made it hard.
+
+*Silence.*
+
+**IGOR**
+
+There is a distinction between a difficulty
+Inherent in a thing and one imposed
+By those who benefit from its existence.
+
+**DESMOND**
+
+Then let us not impose another one.
+
+*Gerald wakes.*
+
+**GERALD**
+
+I have found a twelfth error.
+
+**DESMOND**
+
+Congratulations.
+
+**GERALD**
+
+They have misspelled my name.
+
+**IGOR**
+
+Perhaps it is somebody else who died.
+
+*Gerald examines the document.*
+
+**GERALD**
+
+No. They have misspelled it in the same manner
+On all the other forms.
+
+**DESMOND**
+
+At least thy death has been consistent.
+
+*Enter Gopher.*
+
+**GOPHER**
+
+Message from the King.
+
+*He hands Desmond a letter.*
+
+**DESMOND**
+
+At last.
+
+*He reads.*
+
+**DESMOND**
+
+“My dear Desmond, I trust the house is well.
+I shall return upon the coming Thursday.
+The fishing has been excellent. Yours, Robbert.”
+
+*Silence.*
+
+**IGOR**
+
+What day is it?
+
+**LADY MACBREATH**
+
+Monday.
+
+**DESMOND**
+
+Three days. We need only survive three days.
+
+*Enter the Second Clerk, carrying a large book.*
+
+**SECOND CLERK**
+
+Your Majesty, the estimates of expenditure.
+
+**DESMOND**
+
+What expenditure?
+
+**SECOND CLERK**
+
+The annual cost of government.
+
+**DESMOND**
+
+I shall not be governing annually.
+
+**SECOND CLERK**
+
+There is no provision for that.
+
+**DESMOND**
+
+What would it cost to cease being king?
+
+**SECOND CLERK**
+
+I shall have to obtain an estimate.
+
+*Exit Clerk.*
+
+**DESMOND**
+
+Igor, find those wretched statisticians.
+They promised me a kingdom, and I have one.
+Perhaps their calculations might disclose
+Some probability of giving it back.
+
+**IGOR**
+
+I shall inquire.
+
+**GERALD**
+
+Ask for the original data.
+
+**DESMOND**
+
+I shall ask for my original life.
+
+*From somewhere offstage comes the sound of a cat.*
+
+**LADY MACBREATH**
+
+Callie requires her supper.
+
+*Desmond rises immediately.*
+
+**IGOR**
+
+There goes the King of Scotland.
+
+**GERALD**
+
+To attend upon a higher authority.
+
+*Exeunt.*
+
+**END OF ACT III**
+
+---
+
+## Act IV: The Confidence of the Damned
+
+### Scene I. The three statisticians
+
+*A chamber beneath the castle. Three Statisticians stand around a large cauldron. Upon a nearby table lie several manuscripts, an abacus and a considerable quantity of discarded calculations.*
+
+**FIRST STATISTICIAN**
+
+Thrice the sample hath been drawn.
+
+**SECOND STATISTICIAN**
+
+Thrice the observations gone.
+
+**THIRD STATISTICIAN**
+
+Thrice we tried another fit.
+
+**FIRST STATISTICIAN**
+
+None would tell us what to omit.
+
+**ALL THREE**
+
+Double, double, toil and trouble;
+Variance grows and samples double.
+Round about the cauldron go;
+In the missing values throw.
+
+**FIRST STATISTICIAN**
+
+Eye of newt and toe of frog,
+Transform both by natural log.
+
+**SECOND STATISTICIAN**
+
+Scale of dragon, tooth of wolf,
+Bridge the methodological gulf.
+
+**THIRD STATISTICIAN**
+
+Add a prior, weakly stated,
+Till the model's complicated.
+
+**ALL THREE**
+
+Double, double, toil and trouble;
+Standard errors form a bubble.
+
+*Enter Igor.*
+
+**IGOR**
+
+Good morning.
+
+**FIRST STATISTICIAN**
+
+By the pricking of my thumbs,
+Something wicked this way sums.
+
+**IGOR**
+
+His Majesty requires your assistance.
+
+**SECOND STATISTICIAN**
+
+Which Majesty?
+
+**IGOR**
+
+An excellent question. That is precisely
+The difficulty we wish you to resolve.
+
+**THIRD STATISTICIAN**
+
+Have you formulated a null hypothesis?
+
+**IGOR**
+
+That Desmond is not King.
+
+**FIRST STATISTICIAN**
+
+And the alternative?
+
+**IGOR**
+
+That he is.
+
+**SECOND STATISTICIAN**
+
+A one-sided test?
+
+**IGOR**
+
+He would prefer neither side.
+
+*Enter Desmond.*
+
+**DESMOND**
+
+Good gentlemen, I come before you now
+In circumstances not of my devising.
+I have become the King against my will,
+Against my judgment and against the facts.
+
+I wish to know how I may cease to be
+That which I never properly became.
+
+**FIRST STATISTICIAN**
+
+What confidence would satisfy my lord?
+
+**DESMOND**
+
+I should be satisfied with certainty.
+
+*The three Statisticians laugh.*
+
+**DESMOND**
+
+What have I said?
+
+**IGOR**
+
+Something professionally offensive.
+
+**SECOND STATISTICIAN**
+
+We generally offer ninety-five.
+
+**DESMOND**
+
+Ninety-five what?
+
+**SECOND STATISTICIAN**
+
+Per cent.
+
+**DESMOND**
+
+And what becomes of the remaining five?
+
+**THIRD STATISTICIAN**
+
+We generally publish the ninety-five.
+
+**DESMOND**
+
+I begin to understand your profession.
+
+**FIRST STATISTICIAN**
+
+We must first establish the population.
+
+**DESMOND**
+
+Scotland.
+
+**SECOND STATISTICIAN**
+
+And the sample?
+
+**DESMOND**
+
+Me.
+
+*The Statisticians confer.*
+
+**THIRD STATISTICIAN**
+
+A rather small sample.
+
+**DESMOND**
+
+It is a rather small problem.
+
+**FIRST STATISTICIAN**
+
+We recommend a larger study.
+
+**DESMOND**
+
+Of other men who accidentally became
+The King of Scotland?
+
+**SECOND STATISTICIAN**
+
+Ideally.
+
+**DESMOND**
+
+How many would you need?
+
+**THIRD STATISTICIAN**
+
+That depends upon the power required.
+
+**DESMOND**
+
+I am trying to get rid of power\!
+
+*The Statisticians confer again.*
+
+**IGOR**
+
+Perhaps we should approach this differently.
+
+---
+
+### Scene II. The apparitions
+
+*The First Statistician throws a manuscript into the cauldron. A cloud of smoke rises.*
+
+**FIRST STATISTICIAN**
+
+Speak.
+
+*An Apparition emerges, bearing a scroll.*
+
+**FIRST APPARITION**
+
+Macbreath\! Macbreath\! Macbreath\!
+Beware Macduff.
+Beware the Thane of Fife.
+
+**DESMOND**
+
+Why?
+
+**FIRST APPARITION**
+
+The association is significant.
+
+**DESMOND**
+
+What association?
+
+**FIRST APPARITION**
+
+Between Macduff and adverse outcomes.
+
+**IGOR**
+
+Has causation been established?
+
+**FIRST APPARITION**
+
+That was beyond the scope of the analysis.
+
+*The Apparition disappears.*
+
+**DESMOND**
+
+I have known Macduff these twenty years.
+He is a thoroughly agreeable man.
+
+**FIRST STATISTICIAN**
+
+Personal experience is anecdotal.
+
+**DESMOND**
+
+Twenty years of it?
+
+**SECOND STATISTICIAN**
+
+A longitudinal anecdote.
+
+*The Second Statistician throws another manuscript into the cauldron.*
+
+**SECOND APPARITION**
+
+Be bloody, bold, and resolute; laugh to scorn
+The power of man, for none of woman born
+Shall harm Macbreath.
+
+**DESMOND**
+
+That seems an extraordinarily broad claim.
+
+**IGOR**
+
+What were the inclusion criteria?
+
+**SECOND APPARITION**
+
+Men born of women.
+
+**IGOR**
+
+And those excluded?
+
+**SECOND APPARITION**
+
+Were excluded.
+
+**DESMOND**
+
+On what grounds?
+
+**SECOND APPARITION**
+
+They failed to meet the inclusion criteria.
+
+*The Apparition disappears.*
+
+**DESMOND**
+
+I find that prophecy less comforting
+Than its author presumably intended.
+
+**IGOR**
+
+A reasonable assessment.
+
+**THIRD STATISTICIAN**
+
+Attend now to our most impressive finding.
+
+*He throws an enormous manuscript into the cauldron. An Apparition rises, carrying a small branch.*
+
+**THIRD APPARITION**
+
+Macbreath shall never vanquished be until
+Great Birnam Wood to high Dunsinane Hill
+Shall come against him.
+
+*Desmond considers this.*
+
+**DESMOND**
+
+But woods do not ordinarily move.
+
+**THIRD STATISTICIAN**
+
+Precisely.
+
+**DESMOND**
+
+Then I shall never cease to be the King?
+
+**THIRD STATISTICIAN**
+
+That is the implication of the model.
+
+**DESMOND**
+
+You have entirely misunderstood the problem.
+
+**IGOR**
+
+What definition of woodland did you employ?
+
+**THIRD STATISTICIAN**
+
+The definition used in the previous inventory.
+
+**IGOR**
+
+And has it changed?
+
+**THIRD STATISTICIAN**
+
+We have not investigated that possibility.
+
+**DESMOND**
+
+Find me a forester.
+
+*The Apparition disappears.*
+
+**FIRST STATISTICIAN**
+
+Would my lord care to see the supplementary material?
+
+**DESMOND**
+
+No.
+
+**SECOND STATISTICIAN**
+
+It is extensive.
+
+**DESMOND**
+
+That was among my reasons.
+
+---
+
+### Scene III. The probability of Gerald
+
+*Enter Gerald and Fleance. Gerald carries a stack of documents considerably larger than before.*
+
+**GERALD**
+
+I have discovered something interesting.
+
+**DESMOND**
+
+Of course you have.
+
+**GERALD**
+
+The probability that I am alive appears
+To depend upon the department consulted.
+
+**IGOR**
+
+Explain.
+
+**GERALD**
+
+The medical department gives me one.
+The registrar of deaths gives me a zero.
+The taxation office has assigned me one,
+Provided that my payments are received.
+
+**DESMOND**
+
+Then pay thy taxes, Gerald, and take heart.
+
+**GERALD**
+
+The pension office gives me something less.
+
+**FLEANCE**
+
+They have asked him for proof of life.
+
+**DESMOND**
+
+Didst thou appear before them?
+
+**GERALD**
+
+Twice.
+
+**FLEANCE**
+
+They require a signature from somebody else.
+
+**GERALD**
+
+Apparently I am not an independent witness
+To the circumstances of my own existence.
+
+**FIRST STATISTICIAN**
+
+An interesting case of conflicting evidence.
+
+**GERALD**
+
+I thought you might be able to resolve it.
+
+**SECOND STATISTICIAN**
+
+We could calculate a weighted average.
+
+**GERALD**
+
+Of my existence?
+
+**THIRD STATISTICIAN**
+
+We would need to establish suitable weights.
+
+**GERALD**
+
+I am not prepared to be fractionally alive.
+
+**IGOR**
+
+Perhaps we should begin with the raw data.
+
+**GERALD**
+
+At last, a sensible suggestion.
+
+*Gerald opens his documents.*
+
+**GERALD**
+
+Here is the original report of my death.
+
+**DESMOND**
+
+Read it.
+
+**GERALD**
+
+“Gerald was not observed to be alive
+At the time of the inspection.”
+
+**IGOR**
+
+Where were you?
+
+**GERALD**
+
+In the library.
+
+**IGOR**
+
+Where was the inspection?
+
+**GERALD**
+
+In the courtyard.
+
+*Silence.*
+
+**DESMOND**
+
+And from this they concluded thou wert dead?
+
+**GERALD**
+
+Apparently.
+
+**IGOR**
+
+Absence of evidence.
+
+**GERALD**
+
+Precisely.
+
+**FIRST STATISTICIAN**
+
+There may have been a detection problem.
+
+**GERALD**
+
+There was a wall.
+
+**SECOND STATISTICIAN**
+
+An important covariate.
+
+**GERALD**
+
+A wall\!
+
+**THIRD STATISTICIAN**
+
+Was its thickness recorded?
+
+*Gerald closes his eyes.*
+
+**DESMOND**
+
+Gentlemen, I beg you, let him live.
+
+**FIRST STATISTICIAN**
+
+We cannot reject the hypothesis of death
+On the evidence presently available.
+
+**GERALD**
+
+Can you reject the hypothesis that you
+Are all profoundly incompetent?
+
+*The Statisticians confer.*
+
+**SECOND STATISTICIAN**
+
+We would require an independent assessment.
+
+**DESMOND**
+
+I volunteer.
+
+---
+
+### Scene IV. The Thane of Fife
+
+*An outdoor courtyard. Enter Macduff and Lady Macduff.*
+
+**LADY MACDUFF**
+
+There is a rumour thou hast fled to England.
+
+**MACDUFF**
+
+I went to Aberdeen.
+
+**LADY MACDUFF**
+
+And that thou dost intend to raise an army.
+
+**MACDUFF**
+
+I went to purchase hinges.
+
+**LADY MACDUFF**
+
+How many?
+
+**MACDUFF**
+
+Four.
+
+**LADY MACDUFF**
+
+Then thou art poorly armed.
+
+*Enter Desmond and Igor.*
+
+**DESMOND**
+
+Macduff, my friend, I have disturbing news.
+
+**MACDUFF**
+
+Concerning Scotland?
+
+**DESMOND**
+
+Concerning thee.
+
+**MACDUFF**
+
+The hinges?
+
+**DESMOND**
+
+No. The statisticians have informed me
+That thou art associated with my downfall.
+
+**MACDUFF**
+
+Am I?
+
+**DESMOND**
+
+Significantly.
+
+**MACDUFF**
+
+How gratifying.
+
+**DESMOND**
+
+I thought it only fair to let thee know.
+
+**MACDUFF**
+
+What would my lord have me do?
+
+**DESMOND**
+
+Nothing.
+
+**MACDUFF**
+
+Then I shall endeavour not to disappoint.
+
+**IGOR**
+
+There is, however, another possibility.
+If Macduff's actions bring about the end
+Of Desmond's reign, they might be beneficial.
+
+**DESMOND**
+
+By heaven, Igor, thou art right\!
+
+*Desmond grasps Macduff's hand.*
+
+**DESMOND**
+
+My dear Macduff, I beg thee, overthrow me.
+
+**MACDUFF**
+
+What?
+
+**DESMOND**
+
+Depose me. Drive me from the Scottish throne.
+Restore our rightful king upon his return.
+
+**MACDUFF**
+
+I have appointments on Thursday.
+
+**DESMOND**
+
+Couldst thou manage Wednesday afternoon?
+
+**MACDUFF**
+
+I must consult my wife.
+
+**LADY MACDUFF**
+
+Wednesday is inconvenient.
+
+**DESMOND**
+
+Tuesday?
+
+**LADY MACDUFF**
+
+We are having the doors repaired.
+
+**IGOR**
+
+Hence the hinges.
+
+**MACDUFF**
+
+Precisely.
+
+**DESMOND**
+
+Then Thursday, after thy appointments?
+
+**MACDUFF**
+
+I could perhaps overthrow thee before lunch.
+
+**DESMOND**
+
+Excellent.
+
+*They shake hands.*
+
+**LADY MACDUFF**
+
+Will there be fighting?
+
+**DESMOND**
+
+I should prefer there not to be.
+
+**MACDUFF**
+
+So should I.
+
+**IGOR**
+
+We might dispense with the army altogether.
+
+**MACDUFF**
+
+That would certainly simplify the catering.
+
+**DESMOND**
+
+Then we are agreed.
+
+*Enter the First Clerk.*
+
+**FIRST CLERK**
+
+Your Majesty, we have received intelligence
+Of a conspiracy against the Crown.
+
+**DESMOND**
+
+Yes. I organized it.
+
+**FIRST CLERK**
+
+Who is responsible?
+
+**DESMOND**
+
+I am.
+
+**FIRST CLERK**
+
+Who is its intended victim?
+
+**DESMOND**
+
+I am.
+
+**FIRST CLERK**
+
+And who has authorized the undertaking?
+
+**DESMOND**
+
+I have.
+
+*The Clerk examines his papers.*
+
+**FIRST CLERK**
+
+There is no form for this.
+
+**DESMOND**
+
+At last, an advantage.
+
+*Exit Clerk in considerable distress.*
+
+---
+
+### Scene V. The tragedy of the denominator
+
+*The administrative chamber. Lady Macbreath sits at a desk, examining the report of the three Statisticians. Igor stands beside her.*
+
+**LADY MACBREATH**
+
+There is a thing here I do not understand.
+
+**IGOR**
+
+Only one?
+
+**LADY MACBREATH**
+
+The report states that all Scottish kings
+Who have been overthrown have ceased to reign.
+
+**IGOR**
+
+That seems defensible.
+
+**LADY MACBREATH**
+
+From this they have concluded that the chance
+Of being overthrown, if one is king,
+Is one.
+
+**IGOR**
+
+They have confused two probabilities.
+
+**LADY MACBREATH**
+
+I thought as much.
+
+*She turns a page.*
+
+**LADY MACBREATH**
+
+And here they say that all recorded kings
+Have either died or are expected to.
+
+**IGOR**
+
+An unusually robust finding.
+
+**LADY MACBREATH**
+
+They recommend that Desmond cease to be
+A king in order to escape this fate.
+
+**IGOR**
+
+That may be less effective than they suppose.
+
+*Enter Desmond.*
+
+**DESMOND**
+
+What news?
+
+**LADY MACBREATH**
+
+I have been reading thy consultants' work.
+
+**DESMOND**
+
+And?
+
+**LADY MACBREATH**
+
+I would not have them count the household spoons.
+
+**DESMOND**
+
+They have predicted that I cannot fall
+Until a forest climbs a Scottish hill.
+
+**LADY MACBREATH**
+
+Then let us plant some trees.
+
+**IGOR**
+
+There may be a quicker solution.
+
+*Enter Gerald.*
+
+**GERALD**
+
+I have obtained the woodland inventory.
+
+**DESMOND**
+
+Good.
+
+**GERALD**
+
+There are two versions.
+
+**DESMOND**
+
+Bad.
+
+**GERALD**
+
+The first was completed twelve years ago.
+The second is a revision of the first.
+
+**IGOR**
+
+And when was the forest surveyed again?
+
+**GERALD**
+
+It wasn't.
+
+**LADY MACBREATH**
+
+Then what has been revised?
+
+**GERALD**
+
+The classification system.
+
+*He unfolds two maps.*
+
+**GERALD**
+
+Observe. Upon the earlier map this land
+Was classified as open grazing ground.
+Upon the later map the selfsame land
+Is classified as forest.
+
+**DESMOND**
+
+Were trees discovered there?
+
+**GERALD**
+
+No.
+
+**DESMOND**
+
+Were trees planted there?
+
+**GERALD**
+
+No.
+
+**DESMOND**
+
+Were trees removed from somewhere else and brought
+Unto this place?
+
+**GERALD**
+
+No.
+
+**DESMOND**
+
+Then how has it become a forest?
+
+**GERALD**
+
+The minimum proportion of tree cover
+Required to meet the definition changed.
+
+*Igor studies the maps.*
+
+**IGOR**
+
+A forest can apparently expand
+Without the inconvenience of growing.
+
+**LADY MACBREATH**
+
+And might it similarly change its place?
+
+**GERALD**
+
+On paper, certainly.
+
+**DESMOND**
+
+I am beginning to appreciate forestry.
+
+*Gerald produces a third document.*
+
+**GERALD**
+
+There is another difficulty.
+
+**DESMOND**
+
+Naturally.
+
+**GERALD**
+
+The coordinates upon the original map
+Appear to have been incorrectly transcribed.
+
+**IGOR**
+
+By how much?
+
+**GERALD**
+
+Several miles.
+
+**DESMOND**
+
+In which direction?
+
+*Gerald examines the maps.*
+
+**GERALD**
+
+Towards Dunsinane.
+
+*Silence.*
+
+**DESMOND**
+
+Gerald.
+
+**GERALD**
+
+Yes?
+
+**DESMOND**
+
+Thou hast never been more welcome in this house,
+Whether alive or dead.
+
+---
+
+### Scene VI. A brief consultation with the King
+
+*A fishing lodge. Robbert sits beside a window, reading. Gopher enters with a letter.*
+
+**GOPHER**
+
+Message from Desmond.
+
+**ROBBERT**
+
+How is he managing?
+
+**GOPHER**
+
+He's King.
+
+**ROBBERT**
+
+Of what?
+
+**GOPHER**
+
+Scotland.
+
+*Robbert puts down his book.*
+
+**ROBBERT**
+
+I asked him to look after the house.
+
+**GOPHER**
+
+There was some rain.
+
+**ROBBERT**
+
+I see.
+
+*He opens the letter.*
+
+**ROBBERT**
+
+“My dear Robbert,
+
+“Circumstances beyond the control of anyone
+With a reasonable grasp of circumstances
+Have resulted in my coronation.
+
+“I intend to return the kingdom to you
+Upon your arrival on Thursday.
+
+“Macduff has kindly agreed to overthrow me
+Before lunch, subject to the completion
+Of certain domestic repairs.
+
+“Gerald is dead, but otherwise quite well.
+
+“Yours in considerable distress,
+Desmond.”
+
+*Robbert folds the letter.*
+
+**ROBBERT**
+
+Has Igor been involved?
+
+**GOPHER**
+
+Yes.
+
+**ROBBERT**
+
+And statisticians?
+
+**GOPHER**
+
+Three.
+
+**ROBBERT**
+
+That explains a great deal.
+
+*He takes up his pen.*
+
+**ROBBERT**
+
+“My dear Desmond,
+
+“Thank you for looking after the house.
+
+“I shall return as planned. Please do not
+Undertake any further constitutional
+Improvements in my absence.
+
+“Should the statisticians require more data,
+Tell them to wait until Friday.
+
+“Yours,
+Robbert.”
+
+*He hands the letter to Gopher.*
+
+**ROBBERT**
+
+And Gopher?
+
+**GOPHER**
+
+Yes?
+
+**ROBBERT**
+
+Do not let them make me a coauthor.
+
+*Exit Gopher.*
+
+---
+
+### Scene VII. Tomorrow
+
+*The castle. Night. Desmond stands alone beside the throne. The crown rests upon its cushion.*
+
+**DESMOND**
+
+Tomorrow, and tomorrow, and tomorrow,
+Creeps in this petty pace from day to day,
+To the last syllable of recorded time.
+
+And all our yesterdays have lighted fools
+The way to dusty death.
+
+*He looks at the crown.*
+
+But I require only one tomorrow,
+Or two, depending on the time of day
+At which Macduff completes his other duties.
+
+What strange importance men attach to things
+Which, when obtained, afford them little peace.
+
+I have a crown. I cannot wear it well.
+It catches on my antlers.
+
+I have a throne. It is uncomfortable.
+
+I have a kingdom. It is full of people
+Who wish to tell me how to govern it,
+Though none appears particularly willing
+To take the thing entirely off my hands.
+
+*Enter Lady Macbreath.*
+
+**LADY MACBREATH**
+
+Art thou rehearsing thy abdication?
+
+**DESMOND**
+
+I was considering the nature of ambition.
+
+**LADY MACBREATH**
+
+And what conclusion hast thou reached?
+
+**DESMOND**
+
+That it is fortunate I have so little.
+
+*She sits beside him.*
+
+**LADY MACBREATH**
+
+There was a time when I believed that greatness
+Would follow naturally from great office.
+
+**DESMOND**
+
+And now?
+
+**LADY MACBREATH**
+
+I think that greatness, if it comes at all,
+Must come from something other than the office.
+
+**DESMOND**
+
+Then we may yet accomplish something useful.
+
+**LADY MACBREATH**
+
+After Thursday?
+
+**DESMOND**
+
+Preferably.
+
+*Enter Igor and Gerald.*
+
+**IGOR**
+
+We have completed our examination
+Of the woodland inventory.
+
+**DESMOND**
+
+And?
+
+**GERALD**
+
+There is a discrepancy between the maps.
+
+**DESMOND**
+
+A substantial one?
+
+**GERALD**
+
+Under certain defensible assumptions,
+A portion of Great Birnam Wood appears
+To have migrated towards Dunsinane.
+
+**DESMOND**
+
+Without a single tree having been moved?
+
+**GERALD**
+
+Correct.
+
+**IGOR**
+
+We should emphasize the uncertainty.
+
+**DESMOND**
+
+By all means. Uncertainty has served us
+Remarkably well thus far.
+
+*Enter the three Statisticians.*
+
+**FIRST STATISTICIAN**
+
+Your Majesty, we have revised our model.
+
+**DESMOND**
+
+Why?
+
+**SECOND STATISTICIAN**
+
+New evidence.
+
+**DESMOND**
+
+And what does it predict?
+
+**THIRD STATISTICIAN**
+
+That the previous model was inadequate.
+
+**DESMOND**
+
+I could have told you that this morning.
+
+**FIRST STATISTICIAN**
+
+But not with statistical confidence.
+
+*Desmond rises and walks towards the door.*
+
+**DESMOND**
+
+Good night, my friends.
+
+**GERALD**
+
+Where goest thou?
+
+**DESMOND**
+
+To bed.
+
+**IGOR**
+
+And the kingdom?
+
+**DESMOND**
+
+It can wait until morning.
+
+*The Statisticians gather around the crown.*
+
+**SECOND STATISTICIAN**
+
+Should we calculate the probability
+Of his returning?
+
+**THIRD STATISTICIAN**
+
+We have only one observation.
+
+**FIRST STATISTICIAN**
+
+Then we must make some assumptions.
+
+*The lights fade.*
+
+**END OF ACT IV**
+
+---
+
+## Act V: The Moving of the Wood
+
+### Scene I. Out, damned spot
+
+*A chamber in the castle. Night. Lady Macbreath sits at a table upon which lie two forestry maps, a candle and a damp cloth. Enter a Doctor and a Gentlewoman.*
+
+**GENTLEWOMAN**
+
+She hath been thus for nearly half an hour.
+
+**DOCTOR**
+
+What does she do?
+
+**GENTLEWOMAN**
+
+She rubs a certain portion of the map.
+
+**LADY MACBREATH**
+
+Out, damned spot\! Out, I say\!
+
+**DOCTOR**
+
+A troubled conscience, possibly.
+
+**LADY MACBREATH**
+
+Whoever coloured this has used the wrong
+Convention for a stand of conifers.
+
+**DOCTOR**
+
+Or something else.
+
+**GENTLEWOMAN**
+
+She has not slept.
+
+**LADY MACBREATH**
+
+What need we fear who knows it, when none can call
+Our power to account?
+
+*She examines the legend.*
+
+Except, of course, the Surveyor-General.
+
+**DOCTOR**
+
+Madam, what troubles thee?
+
+**LADY MACBREATH**
+
+The forest.
+
+**DOCTOR**
+
+Art thou afraid of what the forest hides?
+
+**LADY MACBREATH**
+
+I am afraid of what the map reveals.
+
+*Enter Gerald.*
+
+**GERALD**
+
+I have obtained the original survey.
+
+**LADY MACBREATH**
+
+At last\!
+
+**DOCTOR**
+
+Good heavens\! Is that not the late Gerald?
+
+**GERALD**
+
+Only in certain jurisdictions.
+
+*Gerald spreads another map upon the table.*
+
+**GERALD**
+
+Observe the eastern boundary of the wood.
+
+**LADY MACBREATH**
+
+It differs from the other two.
+
+**GERALD**
+
+Indeed.
+
+**DOCTOR**
+
+Has there been some unnatural occurrence?
+
+**GERALD**
+
+There has been a transcription error.
+
+**DOCTOR**
+
+Is that contagious?
+
+**GERALD**
+
+Among maps, apparently.
+
+*Lady Macbreath holds the original survey against the candle.*
+
+**LADY MACBREATH**
+
+Here is the spot that hath perplexed me so.
+It is no stain, nor any mark of blood,
+But ink misplaced upon a sheet of paper.
+
+**GERALD**
+
+A cartographic blemish.
+
+**LADY MACBREATH**
+
+And for this
+My husband hath endured three days of hell.
+
+**GERALD**
+
+Two and a half.
+
+**LADY MACBREATH**
+
+Thou art a comfort, Gerald.
+
+**GERALD**
+
+I endeavour to be accurate.
+
+*The Doctor turns to the Gentlewoman.*
+
+**DOCTOR**
+
+More needs she the cartographer than the physician.
+
+*Exeunt Doctor and Gentlewoman.*
+
+**LADY MACBREATH**
+
+Gerald, can we correct this thing tonight?
+
+**GERALD**
+
+The map?
+
+**LADY MACBREATH**
+
+The kingdom.
+
+**GERALD**
+
+I suggest we start with the map.
+
+---
+
+### Scene II. The march of Birnam Wood
+
+*Morning. A hill overlooking Dunsinane. Enter Igor, Gerald, Fleance and the three Statisticians. They carry maps, measuring instruments and a picnic basket.*
+
+**FIRST STATISTICIAN**
+
+The prophecy requires that Birnam Wood
+Should move against the castle of the King.
+
+**SECOND STATISTICIAN**
+
+We must establish whether it has moved.
+
+**THIRD STATISTICIAN**
+
+And whether such a movement is significant.
+
+**IGOR**
+
+I suggest we first establish where it is.
+
+**GERALD**
+
+An excellent preliminary objective.
+
+*Gerald unfolds the maps.*
+
+**GERALD**
+
+Here is the forest as originally surveyed.
+Here is the forest as it was recorded.
+And here the forest as it now appears
+Upon the map with corrected coordinates.
+
+**FLEANCE**
+
+But where is the actual forest?
+
+*Gerald points.*
+
+**GERALD**
+
+There.
+
+**FLEANCE**
+
+Where it has always been?
+
+**GERALD**
+
+Precisely.
+
+**FIRST STATISTICIAN**
+
+Then nothing has occurred.
+
+**IGOR**
+
+Something has occurred to our understanding.
+
+**SECOND STATISTICIAN**
+
+That is considerably harder to measure.
+
+**GERALD**
+
+The original inventory placed the wood
+Too far towards the west. The correction
+Moves its recorded eastern boundary
+Within the limits of the Dunsinane estate.
+
+**THIRD STATISTICIAN**
+
+Has the forest moved?
+
+**GERALD**
+
+No.
+
+**FIRST STATISTICIAN**
+
+Has its recorded position changed?
+
+**GERALD**
+
+Yes.
+
+**SECOND STATISTICIAN**
+
+Then the question is one of definition.
+
+**IGOR**
+
+As was the prophecy.
+
+*The Statisticians confer.*
+
+**FIRST STATISTICIAN**
+
+We may require a supplementary prophecy.
+
+**IGOR**
+
+You may require a supplementary profession.
+
+*Enter Gopher.*
+
+**GOPHER**
+
+What are you all looking at?
+
+**FLEANCE**
+
+Birnam Wood.
+
+**GOPHER**
+
+Lovely spot.
+
+**GERALD**
+
+Has it moved during thy acquaintance with it?
+
+**GOPHER**
+
+Not that I've noticed.
+
+**SECOND STATISTICIAN**
+
+Another anecdote.
+
+**GOPHER**
+
+I've lived underneath it for eleven years.
+
+**IGOR**
+
+A longitudinal anecdote.
+
+*Gerald writes in his notebook.*
+
+**GERALD**
+
+We have independent testimony from below.
+
+*Enter a Messenger, running.*
+
+**MESSENGER**
+
+My lords\! My lords\! The forest comes\!
+
+**GERALD**
+
+What?
+
+**MESSENGER**
+
+As I did stand my watch upon the hill,
+I looked towards Birnam, and anon, methought,
+The wood began to move.
+
+**IGOR**
+
+What precisely didst thou observe?
+
+**MESSENGER**
+
+A man carrying a very large map.
+
+*Enter the Royal Surveyor, carrying a very large map.*
+
+**SURVEYOR**
+
+Good morning.
+
+**GERALD**
+
+Hast thou corrected the inventory?
+
+**SURVEYOR**
+
+I have.
+
+**FIRST STATISTICIAN**
+
+And has Great Birnam Wood thereby advanced
+Towards the castle upon Dunsinane?
+
+**SURVEYOR**
+
+Administratively.
+
+**IGOR**
+
+That should suffice.
+
+**GERALD**
+
+What of the timber volume?
+
+**SURVEYOR**
+
+Unchanged.
+
+**GERALD**
+
+The species composition?
+
+**SURVEYOR**
+
+Unchanged.
+
+**GERALD**
+
+The age-class distribution?
+
+**SURVEYOR**
+
+Unchanged.
+
+**FLEANCE**
+
+Then what have we accomplished?
+
+**GERALD**
+
+We now know where the trees are.
+
+**IGOR**
+
+A modest but respectable scientific achievement.
+
+*The Surveyor rolls up his map.*
+
+**SURVEYOR**
+
+I shall submit my invoice.
+
+*Exit Surveyor.*
+
+**FIRST STATISTICIAN**
+
+The prophecy is fulfilled.
+
+**SECOND STATISTICIAN**
+
+Subject to interpretation.
+
+**THIRD STATISTICIAN**
+
+And peer review.
+
+**IGOR**
+
+Let us inform the King.
+
+*They depart. Gopher remains behind and examines the picnic basket.*
+
+**GOPHER**
+
+They never remember the catering.
+
+---
+
+### Scene III. The overthrow
+
+*The great hall. Desmond sits upon the throne, wearing the crown at an uncomfortable angle. Enter Lady Macbreath.*
+
+**LADY MACBREATH**
+
+The wood hath moved.
+
+**DESMOND**
+
+Thank heaven\!
+
+**LADY MACBREATH**
+
+The trees remain precisely where they were.
+
+**DESMOND**
+
+Even better. There will be no need
+To compensate the owners of the timber.
+
+*Enter Igor.*
+
+**IGOR**
+
+Macduff approaches.
+
+**DESMOND**
+
+Is he armed?
+
+**IGOR**
+
+With a letter from his wife.
+
+**DESMOND**
+
+Then let him enter.
+
+*Enter Macduff.*
+
+**MACDUFF**
+
+Turn, hell-hound, turn\!
+
+*Desmond turns.*
+
+**MACDUFF**
+
+I have been practising that.
+
+**DESMOND**
+
+Very effective.
+
+**MACDUFF**
+
+I thank thee.
+
+*Macduff unfolds his letter.*
+
+**MACDUFF**
+
+I must conclude our business by eleven.
+The carpenter is coming back at noon.
+
+**DESMOND**
+
+Then let us not delay the revolution.
+
+*Desmond rises and removes the crown.*
+
+**DESMOND**
+
+Here.
+
+**MACDUFF**
+
+What?
+
+**DESMOND**
+
+The Crown.
+
+**MACDUFF**
+
+But I have come to wrest it from thy grasp.
+
+**DESMOND**
+
+I have loosened my grasp considerably.
+
+**MACDUFF**
+
+There should be some resistance.
+
+**DESMOND**
+
+Would a brief expression of reluctance serve?
+
+**MACDUFF**
+
+Perhaps.
+
+**DESMOND**
+
+Alas.
+
+*Desmond hands him the crown.*
+
+**MACDUFF**
+
+That was not especially convincing.
+
+**DESMOND**
+
+I am doing my best.
+
+*Enter the three Statisticians.*
+
+**FIRST STATISTICIAN**
+
+Hold\! The prophecy hath not yet been
+Entirely satisfied.
+
+**DESMOND**
+
+What now?
+
+**SECOND STATISTICIAN**
+
+None of woman born shall harm Macbreath.
+
+**MACDUFF**
+
+Despair thy charm,
+And let the angel whom thou still hast served
+Tell thee, Macduff was from his mother's womb
+Untimely ripped.
+
+*Silence.*
+
+**DESMOND**
+
+Good heavens, Macduff. I had no idea.
+
+**MACDUFF**
+
+A difficult delivery, I understand.
+
+**DESMOND**
+
+And thy mother?
+
+**MACDUFF**
+
+She recovered.
+
+**DESMOND**
+
+I am very glad to hear it.
+
+**THIRD STATISTICIAN**
+
+Then he is outside the population
+To which the prophecy was applicable.
+
+**IGOR**
+
+A questionable interpretation of birth.
+
+**GERALD**
+
+Moreover, no harm has been inflicted.
+
+**FIRST STATISTICIAN**
+
+He hath been deprived of his authority.
+
+**DESMOND**
+
+At my request\!
+
+**SECOND STATISTICIAN**
+
+Nevertheless, an adverse outcome.
+
+**DESMOND**
+
+For whom?
+
+*The Statisticians confer.*
+
+**THIRD STATISTICIAN**
+
+We did not specify the response variable.
+
+**LADY MACBREATH**
+
+Gentlemen, you have mistaken the loss
+Of something for the loss of something valued.
+
+**IGOR**
+
+A common difficulty in optimization.
+
+*Macduff examines the crown.*
+
+**MACDUFF**
+
+What shall I do with this?
+
+**DESMOND**
+
+Give it to Robbert.
+
+**MACDUFF**
+
+Where is he?
+
+**DESMOND**
+
+On his way home.
+
+**MACDUFF**
+
+Then I shall put it here.
+
+*He places the crown upon the table.*
+
+**MACDUFF**
+
+Have I overthrown thee?
+
+**DESMOND**
+
+Magnificently.
+
+**MACDUFF**
+
+Then I shall go home.
+
+*They shake hands.*
+
+**MACDUFF**
+
+A pleasure doing battle with thee.
+
+**DESMOND**
+
+Likewise.
+
+*Exit Macduff.*
+
+**IGOR**
+
+The shortest civil war in Scottish history.
+
+**GERALD**
+
+We should establish its precise duration.
+
+**DESMOND**
+
+We should not.
+
+---
+
+### Scene IV. The resurrection of Gerald
+
+*The administrative chamber. The two Clerks sit behind a desk. Enter Gerald and Fleance.*
+
+**GERALD**
+
+Good morning.
+
+**FIRST CLERK**
+
+Good morning, Fleance.
+
+**GERALD**
+
+We have been through this before.
+
+**SECOND CLERK**
+
+We are aware of the difficulties.
+
+**GERALD**
+
+I have brought documentary evidence.
+
+*He places a considerable bundle of papers upon the desk.*
+
+**FIRST CLERK**
+
+What is this?
+
+**GERALD**
+
+A physician's declaration that I am alive.
+
+**SECOND CLERK**
+
+Dated yesterday.
+
+**GERALD**
+
+Correct.
+
+**SECOND CLERK**
+
+But your death was registered on Sunday.
+
+**GERALD**
+
+Yes.
+
+**FIRST CLERK**
+
+Then the declaration is retrospective.
+
+**GERALD**
+
+It is contemporary with my existence.
+
+**SECOND CLERK**
+
+We cannot simply alter the historical record.
+
+**GERALD**
+
+I do not wish to alter history.
+I wish the record to reflect it.
+
+*Enter Igor.*
+
+**IGOR**
+
+How goes the resurrection?
+
+**GERALD**
+
+Slowly.
+
+**FIRST CLERK**
+
+There is an established procedure
+For correcting the particulars of a death.
+
+**GERALD**
+
+Excellent.
+
+**FIRST CLERK**
+
+Name, age, occupation, place of residence,
+And certain circumstances of the event.
+
+**GERALD**
+
+Can we correct the occurrence of the event?
+
+**FIRST CLERK**
+
+That is not among the particulars.
+
+**IGOR**
+
+Might we cancel the registration altogether?
+
+**SECOND CLERK**
+
+On whose authority?
+
+**IGOR**
+
+The King.
+
+**FIRST CLERK**
+
+Which one?
+
+*Silence.*
+
+**GERALD**
+
+I had hoped we had resolved that matter.
+
+**IGOR**
+
+Apparently not throughout the civil service.
+
+*Enter Desmond.*
+
+**DESMOND**
+
+What is the difficulty?
+
+**FIRST CLERK**
+
+Your Majesty.
+
+**DESMOND**
+
+No longer.
+
+**SECOND CLERK**
+
+Have you documentary evidence?
+
+**DESMOND**
+
+Macduff overthrew me this morning.
+
+**FIRST CLERK**
+
+Was the overthrow witnessed?
+
+**DESMOND**
+
+By half a dozen people.
+
+**SECOND CLERK**
+
+Were any of them independent?
+
+**DESMOND**
+
+Gerald.
+
+**FIRST CLERK**
+
+Gerald is dead.
+
+**DESMOND**
+
+Then he could hardly have a vested interest.
+
+*The Clerks confer.*
+
+**IGOR**
+
+Perhaps we might examine the original
+Authority by which Gerald was declared dead.
+
+**SECOND CLERK**
+
+It is here.
+
+*He retrieves a document.*
+
+**GERALD**
+
+Read the relevant passage.
+
+**SECOND CLERK**
+
+“Not observed to be alive.”
+
+**GERALD**
+
+And beneath that?
+
+**SECOND CLERK**
+
+“Observations incomplete.”
+
+**GERALD**
+
+And beneath that?
+
+**SECOND CLERK**
+
+“Further investigation recommended.”
+
+*Silence.*
+
+**DESMOND**
+
+Who concluded that he was dead?
+
+**FIRST CLERK**
+
+The previous administration.
+
+**DESMOND**
+
+Who constituted the previous administration?
+
+**FIRST CLERK**
+
+We did.
+
+**GERALD**
+
+Gentlemen, I suggest that we have found
+The source of the uncertainty.
+
+*Enter the Royal Physician.*
+
+**PHYSICIAN**
+
+I have been summoned to examine a corpse.
+
+**GERALD**
+
+Good morning.
+
+**PHYSICIAN**
+
+Where is it?
+
+**GERALD**
+
+Here.
+
+*The Physician examines Gerald.*
+
+**PHYSICIAN**
+
+Interesting.
+
+**GERALD**
+
+What?
+
+**PHYSICIAN**
+
+You are alive.
+
+**GERALD**
+
+Thank you.
+
+**PHYSICIAN**
+
+Remarkably so.
+
+*He turns to the Clerks.*
+
+**PHYSICIAN**
+
+I certify that this gentleman is alive.
+
+**FIRST CLERK**
+
+Can you establish that he has been alive
+Continuously since Sunday?
+
+**PHYSICIAN**
+
+Can you establish that you have?
+
+*Silence.*
+
+**SECOND CLERK**
+
+Perhaps we could classify the death
+As having been reported in error.
+
+**GERALD**
+
+I would find that acceptable.
+
+**FIRST CLERK**
+
+We shall require a signature.
+
+**GERALD**
+
+Whose?
+
+**FIRST CLERK**
+
+Yours.
+
+*Gerald takes the pen.*
+
+**GERALD**
+
+At last, an opportunity to participate
+In the determination of my existence.
+
+*He signs.*
+
+**SECOND CLERK**
+
+Welcome back.
+
+**GERALD**
+
+I have not been away.
+
+**FIRST CLERK**
+
+Nevertheless.
+
+*Gerald and Fleance depart.*
+
+**FLEANCE**
+
+How does it feel to be alive again?
+
+**GERALD**
+
+Much as it did before.
+
+**FLEANCE**
+
+Then what has changed?
+
+**GERALD**
+
+The data.
+
+---
+
+### Scene V. The return of the King
+
+*The courtyard. Enter Robbert carrying a fishing rod and a small basket. Gopher follows.*
+
+**ROBBERT**
+
+It is good to be home.
+
+*Enter Desmond, Lady Macbreath and Igor.*
+
+**DESMOND**
+
+My dear Robbert\!
+
+**ROBBERT**
+
+Desmond\! How was the house?
+
+**DESMOND**
+
+The house?
+
+**ROBBERT**
+
+Yes.
+
+**DESMOND**
+
+The house is fine.
+
+**ROBBERT**
+
+Excellent.
+
+**DESMOND**
+
+There have been certain other developments.
+
+**ROBBERT**
+
+So I understand.
+
+**LADY MACBREATH**
+
+Thy kingdom has endured a minor crisis.
+
+**ROBBERT**
+
+Was anything broken?
+
+**IGOR**
+
+Several fundamental principles of inference.
+
+**ROBBERT**
+
+Nothing expensive, then.
+
+*Desmond presents the crown.*
+
+**DESMOND**
+
+I return to thee the sovereignty of Scotland.
+
+**ROBBERT**
+
+Thank you.
+
+*He places the crown in his fishing basket.*
+
+**ROBBERT**
+
+Did anyone feed the cat?
+
+**DESMOND**
+
+Regularly.
+
+**ROBBERT**
+
+Then I consider thy administration
+To have been reasonably successful.
+
+*Enter the Clerks.*
+
+**FIRST CLERK**
+
+Your Majesty, there are constitutional
+Matters requiring your immediate attention.
+
+**ROBBERT**
+
+Such as?
+
+**SECOND CLERK**
+
+The legitimacy of your restoration.
+
+**ROBBERT**
+
+Restoration?
+
+**FIRST CLERK**
+
+To the throne.
+
+**ROBBERT**
+
+I have been fishing.
+
+**SECOND CLERK**
+
+We are aware of that.
+
+**ROBBERT**
+
+I was King when I left.
+
+**FIRST CLERK**
+
+Correct.
+
+**ROBBERT**
+
+I am King now that I have returned.
+
+**SECOND CLERK**
+
+That is the matter presently under review.
+
+**ROBBERT**
+
+Was I dead?
+
+**FIRST CLERK**
+
+No.
+
+**ROBBERT**
+
+Did I abdicate?
+
+**SECOND CLERK**
+
+No.
+
+**ROBBERT**
+
+Was I overthrown?
+
+**FIRST CLERK**
+
+Not personally.
+
+**ROBBERT**
+
+Then I suggest we proceed upon the basis
+That I have been fishing.
+
+*The Clerks examine their documents.*
+
+**FIRST CLERK**
+
+There remains the matter of King Macbreath.
+
+**DESMOND**
+
+Former King Macbreath.
+
+**SECOND CLERK**
+
+If your coronation was invalid,
+Your subsequent removal from the throne
+May likewise be considered invalid.
+
+**DESMOND**
+
+Does that make me King again?
+
+**IGOR**
+
+Only if two invalid events combine
+To produce a valid one.
+
+**ROBBERT**
+
+Gentlemen, I shall issue a decree.
+
+*The Clerks prepare to write.*
+
+**ROBBERT**
+
+Desmond was never King.
+
+**FIRST CLERK**
+
+And the coronation?
+
+**ROBBERT**
+
+An unfortunate social occasion.
+
+**SECOND CLERK**
+
+And the overthrow?
+
+**ROBBERT**
+
+A visit from Macduff.
+
+**FIRST CLERK**
+
+And the movement of Great Birnam Wood?
+
+**ROBBERT**
+
+A correction to the forestry inventory.
+
+**SECOND CLERK**
+
+And the resurrection of Gerald?
+
+**ROBBERT**
+
+An improvement in the quality of our records.
+
+*The Clerks finish writing.*
+
+**FIRST CLERK**
+
+Under what title shall we file the decree?
+
+**ROBBERT**
+
+Fishing.
+
+*Exeunt Clerks.*
+
+**DESMOND**
+
+Am I free?
+
+**ROBBERT**
+
+Thou always wert.
+
+**DESMOND**
+
+I wish someone had mentioned it.
+
+---
+
+### Scene VI. The final report
+
+*A council chamber. The three Statisticians present a substantial manuscript to Robbert. Igor and Gerald are present.*
+
+**FIRST STATISTICIAN**
+
+Your Majesty, we have completed our report.
+
+**ROBBERT**
+
+What have you discovered?
+
+**SECOND STATISTICIAN**
+
+That Scotland experienced a period
+Of considerable constitutional uncertainty.
+
+**ROBBERT**
+
+I was there for most of it.
+
+**THIRD STATISTICIAN**
+
+We have developed a predictive model.
+
+**ROBBERT**
+
+Of what?
+
+**FIRST STATISTICIAN**
+
+Periods of constitutional uncertainty.
+
+**ROBBERT**
+
+How many such periods have you observed?
+
+**SECOND STATISTICIAN**
+
+One.
+
+**ROBBERT**
+
+And how many parameters?
+
+**THIRD STATISTICIAN**
+
+Seventeen.
+
+*Robbert examines the manuscript.*
+
+**ROBBERT**
+
+Does it fit the data?
+
+**FIRST STATISTICIAN**
+
+Perfectly.
+
+**ROBBERT**
+
+I should hope so.
+
+**GERALD**
+
+Have you undertaken independent validation?
+
+**SECOND STATISTICIAN**
+
+We recommend a further constitutional crisis.
+
+**ROBBERT**
+
+No.
+
+**THIRD STATISTICIAN**
+
+A smaller one would suffice.
+
+**ROBBERT**
+
+No.
+
+**FIRST STATISTICIAN**
+
+Perhaps a pilot crisis?
+
+**ROBBERT**
+
+Gentlemen, Scotland is not an experimental design.
+
+**IGOR**
+
+Although it has occasionally resembled one.
+
+**GERALD**
+
+There is also a question of attribution.
+
+*He points to the manuscript.*
+
+**GERALD**
+
+I observe that I am listed among the authors.
+
+**SECOND STATISTICIAN**
+
+Your contribution was substantial.
+
+**GERALD**
+
+But you maintained that I was dead.
+
+**THIRD STATISTICIAN**
+
+A posthumous contribution.
+
+**GERALD**
+
+I wish to withdraw my name.
+
+**FIRST STATISTICIAN**
+
+That would reduce the credibility of the work.
+
+**GERALD**
+
+That is among my objectives.
+
+*Robbert turns to the final page.*
+
+**ROBBERT**
+
+Your principal conclusion appears to be
+That further research is necessary.
+
+**FIRST STATISTICIAN**
+
+Correct.
+
+**ROBBERT**
+
+Upon what evidence?
+
+**SECOND STATISTICIAN**
+
+The inadequacy of the present research.
+
+**ROBBERT**
+
+And if the further research proves inadequate?
+
+**THIRD STATISTICIAN**
+
+Further research would then be necessary.
+
+*Robbert closes the manuscript.*
+
+**ROBBERT**
+
+I commend you upon the development
+Of a self-sustaining economic enterprise.
+
+**IGOR**
+
+Shall we publish it?
+
+**ROBBERT**
+
+Where?
+
+**IGOR**
+
+I know of a journal.
+
+**GERALD**
+
+Is it reputable?
+
+**IGOR**
+
+It is appropriate.
+
+*The Statisticians brighten considerably.*
+
+**ROBBERT**
+
+Very well. But not at Scotland's expense.
+
+**FIRST STATISTICIAN**
+
+May we acknowledge the support of the Crown?
+
+**ROBBERT**
+
+You may acknowledge its absence.
+
+*Exeunt Statisticians.*
+
+**GERALD**
+
+Will anyone read their paper?
+
+**IGOR**
+
+That remains an empirical question.
+
+---
+
+### Scene VII. A tale told by somebody else
+
+*Evening. A modest room in the castle. Desmond sits in a comfortable chair. Lady Macbreath reads beside him. Gerald examines a book. Igor pours four cups of coffee. Callie occupies a fifth chair.*
+
+**DESMOND**
+
+This is considerably better than a throne.
+
+**LADY MACBREATH**
+
+It suits thee.
+
+**DESMOND**
+
+And I can sit upon it without having
+To consider the future of Scotland.
+
+**GERALD**
+
+Someone must consider it.
+
+**DESMOND**
+
+Someone is welcome to.
+
+*Igor hands him a cup.*
+
+**DESMOND**
+
+What is this?
+
+**IGOR**
+
+Coffee.
+
+**DESMOND**
+
+Good coffee?
+
+**IGOR**
+
+We have insufficient observations.
+
+*Desmond tastes it.*
+
+**DESMOND**
+
+One will suffice.
+
+*Enter Robbert.*
+
+**ROBBERT**
+
+Have I interrupted anything?
+
+**LADY MACBREATH**
+
+Nothing of national importance.
+
+**ROBBERT**
+
+Then I shall join you.
+
+*He attempts to sit in the fifth chair. Callie looks at him.*
+
+**ROBBERT**
+
+I shall find another chair.
+
+*He does so.*
+
+**GERALD**
+
+I have been considering the events
+Of these extraordinary several days.
+
+**DESMOND**
+
+Must thou?
+
+**GERALD**
+
+They raise some interesting questions.
+
+**IGOR**
+
+Concerning the nature of knowledge?
+
+**GERALD**
+
+Among other things.
+
+**ROBBERT**
+
+What have we learned?
+
+**GERALD**
+
+That a man may be declared dead
+Without the inconvenience of dying.
+
+**LADY MACBREATH**
+
+That a man may be declared King
+Without the inconvenience of ambition.
+
+**IGOR**
+
+That a forest may change its location
+Without the inconvenience of moving.
+
+**DESMOND**
+
+And that a man may cease to be King
+Without the inconvenience of being killed.
+
+**ROBBERT**
+
+A remarkably economical tragedy.
+
+*They drink their coffee.*
+
+**LADY MACBREATH**
+
+Yet there is something more that troubles me.
+We have been fortunate. Had those who sought
+To settle our affairs possessed less patience,
+Or entertained a greater love of violence,
+These errors might have cost us many lives.
+
+**GERALD**
+
+The errors were not especially profound.
+
+**IGOR**
+
+Their consequences might have been.
+
+**DESMOND**
+
+Then perhaps the fault lies not in being wrong,
+But in the things we do before we know
+Whether or not we are.
+
+*Silence.*
+
+**ROBBERT**
+
+That seems worth remembering.
+
+*Gerald writes it down.*
+
+**DESMOND**
+
+I was not proposing a research programme.
+
+**GERALD**
+
+Nevertheless.
+
+*Enter Gopher, carrying a small parcel.*
+
+**GOPHER**
+
+Something for Desmond.
+
+**DESMOND**
+
+What is it?
+
+**GOPHER**
+
+From the administrative office.
+
+*Desmond opens the parcel. Inside is a document.*
+
+**DESMOND**
+
+A certificate.
+
+**LADY MACBREATH**
+
+Of what?
+
+**DESMOND**
+
+Of non-accession to the throne of Scotland.
+
+**IGOR**
+
+How thoughtful.
+
+**DESMOND**
+
+There is an accompanying invoice.
+
+**ROBBERT**
+
+How much?
+
+**DESMOND**
+
+Twelve shillings.
+
+**ROBBERT**
+
+For what?
+
+**DESMOND**
+
+Not being King.
+
+*Robbert considers this.*
+
+**ROBBERT**
+
+A bargain.
+
+*Desmond places the certificate upon the table.*
+
+**DESMOND**
+
+Life's but a walking shadow, a poor player
+That struts and frets his hour upon the stage
+And then is heard no more.
+
+**GERALD**
+
+Unless his observations are published.
+
+**IGOR**
+
+In which case they may be cited.
+
+**ROBBERT**
+
+Or misquoted.
+
+**LADY MACBREATH**
+
+Or misunderstood.
+
+**DESMOND**
+
+It is a tale
+Told by an idiot, full of sound and fury,
+Signifying nothing.
+
+*He looks at the certificate.*
+
+Except, apparently, twelve shillings.
+
+*Callie jumps upon the table and sits upon the document.*
+
+**GERALD**
+
+What does she make of it?
+
+**IGOR**
+
+She appears to have reached a conclusion.
+
+**ROBBERT**
+
+Without consulting the supplementary material.
+
+*Desmond strokes Callie.*
+
+**DESMOND**
+
+Come, let us leave the kingdom to itself.
+The night is pleasant, and the coffee good.
+There is no cause for further tragedy.
+
+*The lights begin to fade.*
+
+**GERALD**
+
+There is, however, one remaining question.
+
+**DESMOND**
+
+What?
+
+**GERALD**
+
+Who wrote this?
+
+*Robbert and Igor look at one another.*
+
+*Darkness.*
+
+**END OF ACT V**
+
+**FINIS**
+
+---
+
+## Sources and editorial provenance
+
+The dramatic architecture is adapted from William Shakespeare, *The Tragedie of Macbeth*, First Folio (1623), [Bodleian Libraries transcription](https://firstfolio.bodleian.ox.ac.uk/download/text-pdfs/F-mac.pdf), Arch. G c.7 (University of Oxford, transcription licensed CC BY 3.0). The play is an original comic adaptation; its original dialogue and stage action are not represented as Shakespeare's text. The following are specific deliberate echoes or quotations, with modernized spelling and occasional comic interruption:
+
+- **Act I:** “When shall we three meet again?” (*Macbeth* I.1); the corresponding seven-scene progression of *Macbeth* I.
+- **Act II:** “Is this a dagger…” (*Macbeth* II.1), transformed into Desmond's latch-shadow soliloquy; Porter, discovery, departure of the princes and unnatural-night reports reimagine II.3–4.
+- **Act III:** the mistaken coronation and the “ghost” banquet broadly transform *Macbeth* III (especially III.4); Gerald's appearance and the minutes dispute are original comic inventions.
+- **Act IV:** “Double, double, toil and trouble,” “Eye of newt and toe of frog,” “By the pricking of my thumbs,” the apparitions' warnings, the “none of woman born” passage and the Birnam Wood prophecy echo or quote *Macbeth* IV.1. “Something wicked this way sums” deliberately alters “Something wicked this way comes.”
+- **Act V:** “Out, damned spot,” the question about who can call power to account, and the Doctor's diagnosis echo *Macbeth* V.1; the messenger's wood and “Life's but a walking shadow” / “It is a tale told by an idiot” echo or quote V.5; “Turn, hell-hound, turn!” and Macduff's disclosure of his birth quote V.8 (scene numbering as conventionally used in modern editions). All these references are to the public-domain play, not to a modern protected adaptation.
+
+---
+
+[![Back cover of Macbreath](images/macbreath/back.png){width=42%}](images/macbreath/back.png)

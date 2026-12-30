@@ -12,6 +12,8 @@ project:
     - favicon.ico
     - CNAME
     - .nojekyll
+    - downloads/Macbreath.pdf
+    - images/macbreath/cover-spread.png
 
 website:
   title: "Szczupak Press"

@@ -2,6 +2,26 @@
 title: "Catalogue"
 ---
 
+## Published
+
+::: {.book-entry}
+### Macbreath
+
+[![Macbreath front cover](images/macbreath/front.png){width=24%}](macbreath.qmd)
+
+*The Tragedy That Couldn't Be Bothered*
+
+William Shakespeare (0.52), Igor von Grindstein (0.34), and Robbert de Bilder (0.16)
+
+A comedy in five acts, after William Shakespeare. Scotland's reluctant hero finds that prophecy, ambition, and administration are all rather inconvenient.
+
+First complete edition · 29 December 2026
+
+[Read the complete five-act play](macbreath.qmd){.press-link .book-preview-link}
+
+[PDF edition](downloads/Macbreath.pdf)
+:::
+
 ## In development
 
 ::: {.book-entry}
@@ -28,16 +48,6 @@ An ongoing dialogue about science, language, creativity, intelligence, and doubt
 [Read the foreword and first chapter](conversations.qmd){.press-link .book-preview-link}
 :::
 
-::: {.book-entry}
-### Macbreath
 
-*The Tragedy That Couldn't Be Bothered*
 
-Igor von Grindstein and Robbert de Bilder
-
-A comedy in five acts, after William Shakespeare. Scotland's reluctant hero finds that prophecy, ambition, and administration are all rather inconvenient.
-
-[Read Acts I and II](macbreath.qmd){.press-link .book-preview-link}
-:::
-
-No publication dates have been announced.
+No publication dates have been announced for the works in development.

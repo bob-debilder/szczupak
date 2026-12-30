@@ -4,7 +4,6 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/publish-quarto.yml']
 
 concurrency:
   group: szczupak-pages
@@ -26,6 +25,9 @@ jobs:
       - name: Verify preview output
         run: |
           test -f _site/conversations.html
+          test -s _site/downloads/Macbreath.pdf
+          grep -q "END OF ACT V" _site/macbreath.html
+          grep -q "antewhinol.html" _site/macbreath.html
           grep -q 'Enter Igor' _site/conversations.html
           grep -q 'Preface' _site/conversations.html
           grep -q 'Foreword' _site/conversations.html
