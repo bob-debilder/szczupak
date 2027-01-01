@@ -18,6 +18,8 @@ format:
 
 **First illustrated edition · 1 January 2027**
 
+![](images/szczupak-device.png){width=120px fig-alt="Approved Szczupak Press northern pike device"}
+
 Szczupak Press  
 Peachland, British Columbia, Canada
 

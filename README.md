@@ -41,4 +41,9 @@ deployment may already have succeeded.
 The approved pike device and publisher's logo are in `images/`. They are
 cropped directly from the approved design proof.
 
-The catalogue contains works in development, not a list of published books.
+The catalogue distinguishes published editions from works in development.
+
+Every newly published Szczupak Press book should carry the approved northern
+pike publisher’s device (`images/szczupak-device.png`) on its title page or
+imprint, with the device also incorporated into the covers where practical.
+Use the approved artwork without substituting a new logo or redrawing it.
