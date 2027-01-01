@@ -5,6 +5,22 @@ title: "Catalogue"
 ## Published
 
 ::: {.book-entry}
+### The Unrecorded Adventures of Elizabeth Blackwater
+
+[![Elizabeth Blackwater front cover](images/blackwater/front.jpg){width=24%}](blackwater.qmd)
+
+Eleanor Macraven
+
+Historical fiction, magical realism, and humour in the age of sail. Follow Elizabeth Blackwater from her youth to the storied Tipsy Tentacle, with twenty chapters and twenty-two engravings.
+
+First illustrated edition · 1 January 2027
+
+[Read the complete illustrated novel](blackwater.qmd){.press-link .book-preview-link}
+
+[PDF edition](downloads/Blackwater.pdf)
+:::
+
+::: {.book-entry}
 ### Macbreath
 
 [![Macbreath front cover](images/macbreath/front.png){width=24%}](macbreath.qmd)

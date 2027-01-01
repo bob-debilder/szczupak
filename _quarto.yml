@@ -8,11 +8,14 @@ project:
     - aesopian-abominations.qmd
     - conversations.qmd
     - macbreath.qmd
+    - blackwater.qmd
   resources:
     - favicon.ico
     - CNAME
     - .nojekyll
     - downloads/Macbreath.pdf
+    - downloads/Blackwater.pdf
+    - images/blackwater/**
     - images/macbreath/cover-spread.png
 
 website:

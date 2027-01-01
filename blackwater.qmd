@@ -1,0 +1,4965 @@
+---
+title: "The Unrecorded Adventures of Elizabeth Blackwater"
+author: "Eleanor Macraven"
+subtitle: "First illustrated edition · 1 January 2027"
+toc: true
+toc-depth: 1
+format:
+  html:
+    css: [styles.css, blackwater.css]
+---
+
+::: {.blackwater-edition}
+[![Front cover of The Unrecorded Adventures of Elizabeth Blackwater](images/blackwater/front.jpg){width=50%}](images/blackwater/front.jpg)
+
+[Download the complete illustrated book (PDF)](downloads/Blackwater.pdf){.press-link .book-preview-link}
+
+[View back cover](images/blackwater/back.jpg)
+
+**First illustrated edition · 1 January 2027**
+
+Szczupak Press  
+Peachland, British Columbia, Canada
+
+© 2027 Robbert de Bilder. All rights reserved.
+
+Historical fiction with magical realism and humour. Historical figures appear in invented encounters; see the historical endnotes after the epilogue.
+:::
+
+![Elizabeth Blackwater](images/blackwater/plates/00-Frontispiece.jpg){.frontispiece}
+
+# Prologue — The Woman Behind the Bar
+
+*Falmouth, 1820*
+
+![The Broken Compass](images/blackwater/plates/01-Prologue-The-Broken-Compass.jpg){.plate}
+
+Captain Barnacle was halfway through describing the most remarkable naval engagement in which he had never participated when a frigate appeared in the harbour.
+
+Bess Blackwater did not look up from the glass she was polishing.
+
+“Portuguese,” she said.
+
+The captain glanced through the window of the Tipsy Tentacle.
+
+“How d'you know?”
+
+“Because the flag is Portuguese.”
+
+“Ah.”
+
+There was a pause.
+
+“And because I know the ship,” she added.
+
+The captain considered this second piece of information rather more interesting than the first.
+
+“You've sailed aboard her?”
+
+“No.”
+
+“Against her?”
+
+“Not exactly.”
+
+He waited for an explanation. It did not arrive.
+
+A boat from the frigate came ashore a little before dusk. Its officer, accompanied by two sailors, entered the tavern and enquired after a provision merchant in a language unfamiliar to the captain.
+
+Bess answered him. The ensuing conversation lasted several minutes and included a considerable amount of laughter. At the end of it the officer bowed to her, collected his men, and departed without buying anything.
+
+“Portuguese, was it?” said Barnacle.
+
+“Yes.”
+
+“You speak Portuguese?”
+
+“When necessary.”
+
+“Anything else you speak when necessary?”
+
+“Silence.”
+
+She resumed polishing the glass.
+
+Professor Arrr, who had been calculating the probable displacement of the frigate on the back of a discarded bill, asked whether she knew the number of her guns.
+
+“Thirty-six when she was commissioned,” Bess answered. “She has had several changes of armament since.”
+
+The professor looked at his bill, and then at Bess.
+
+“Perhaps I ought to have asked you first.”
+
+“Perhaps.”
+
+The captain had known Elizabeth Blackwater for a considerable portion of his adult life. He had nevertheless arrived at the conclusion that his knowledge of her resembled his knowledge of the Atlantic: it was sufficient for a confident expression of opinion, but not sufficient for navigation.
+
+She wore a little silver seabird in her hair. It was not, as strangers occasionally supposed, an ornament. The captain had once seen her remove the bird and discover beneath it a knife of exquisite workmanship.
+
+She carried a silver pocket watch with a royal crest upon the case. She was able to repair an ailing sextant, read a chart which had been copied badly, and estimate the height of the tide from an examination of the stones beside the quay.
+
+There were, moreover, accounts in her ledger maintained in a currency which none of the regular customers could identify.
+
+Once, during an illness, she had reluctantly permitted an elderly woman to dress a wound beneath her left shoulder blade. The woman had noticed a much older scar there. She made no enquiry concerning it. She had lived in Falmouth long enough to understand that the harbour contained more histories than its parish registers.
+
+The captain had asked Bess, on one unfortunate occasion, how old she was.
+
+She had replied that she was old enough to know better than to answer him.
+
+* * *
+
+By eleven o'clock the Professor had departed, the Quartermaster had been put to bed, and Barnacle had gone home with a bill which Bess knew would return in the morning accompanied by an argument.
+
+She locked the door.
+
+The tide was rising. Somewhere on the water a sailor called to another, and a chain rattled against the stone of the quay.
+
+Bess opened a drawer beneath the counter and took out a small wooden box.
+
+It contained an assortment of objects which, if valued according to their condition, would have fetched remarkably little. There was a scrap of ribbon, a folded paper, a letter which had grown soft along its creases, and a brass compass in a case too worn to close properly.
+
+She removed the compass.
+
+Its glass was cracked. The needle, having been subjected to an inconvenience of which she seldom spoke, pointed persistently in a direction which had no obvious relationship to north.
+
+She had been offered several excellent instruments to replace it.
+
+She had accepted none.
+
+The shutters moved in the breeze. Beyond the open window an enormous eye appeared at the level of the sill.
+
+“Still awake?” asked the Kraken.
+
+“Apparently.”
+
+He had learnt not to ask her what she was thinking. Many years earlier she had removed a fishing hook from one of his tentacles, an operation during which both had discovered considerable reserves of patience in the other.
+
+He rested a tentacle on the stone outside.
+
+For a little while they listened to the sea.
+
+“I could tell you a story,” Bess said at last.
+
+“Is it a true one?”
+
+“Parts of it.”
+
+“Which parts?”
+
+“I haven't decided.”
+
+The Kraken appeared satisfied with this arrangement.
+
+She turned the compass over in her hand.
+
+There were places to which even he could not accompany her.
+
+The tide came in. The Portuguese frigate's light moved slowly with the turning of her anchor chain. The lamp in the tavern burned low.
+
+Neither of them spoke again before morning.
+
+This is her story.
+
+# Chapter I — The Education of Elizabeth Blackwater
+
+*Scotland, in the 1780s*
+
+![The Dagger](images/blackwater/plates/02-Chapter-I-The-Dagger.jpg){.plate}
+
+### A Lesson in Commerce
+
+Elizabeth Blackwater received an education of a sort seldom contemplated by those gentlemen who wrote books on the education of young women.
+
+Her father taught her arithmetic. Her mother taught her the circumstances under which arithmetic ought not to be shown to an officer of the Crown.
+
+Archibald Blackwater was an accountant of considerable reputation, though the greater part of his reputation existed among people who preferred not to be mentioned in public. He possessed a beautiful hand, a profound distrust of round numbers, and a peculiar affection for the halfpenny. In his opinion, a man who neglected a halfpenny would eventually neglect a kingdom.
+
+Margaret Blackwater was in commerce.
+
+The difference between her profession and her husband's was chiefly that Archibald conducted his business during daylight.
+
+Their house stood on the Scottish coast, within sight of a narrow bay in which vessels sometimes arrived without displaying any particular enthusiasm for being noticed.
+
+On stormy evenings Elizabeth would sit at the kitchen table, listening to the wind and entering imaginary purchases and sales in a small green notebook. Her father had ruled the first four pages for her.
+
+One night she presented him with a rather satisfactory account of a cargo of tea.
+
+He examined it.
+
+“Where is your profit?”
+
+Elizabeth pointed to the bottom of the page.
+
+“And the cost of delivering it?”
+
+She pointed to another figure.
+
+“And the cost of the vessel?”
+
+“It belongs to Mother.”
+
+“Your mother is entitled to be paid for the use of her vessel.”
+
+“But then the profit is smaller.”
+
+“Precisely.”
+
+Elizabeth looked at him with some irritation.
+
+“Could I not simply leave it out?”
+
+“You could. But you would then have an excellent account of an imaginary business.”
+
+She considered this for a moment and made the correction.
+
+Margaret, who had been sewing a pocket into the lining of her coat, looked up.
+
+“Your father is quite right, Lizzie. The only people entitled to an imaginary account of my business are the excise officers.”
+
+Her father sighed.
+
+It was a household in which many excellent principles were taught, and remarkably few were applied uniformly.
+
+* * *
+
+The first voyage on which Margaret permitted her daughter to accompany her was not particularly adventurous, although Elizabeth was disappointed to discover this only afterwards.
+
+They left in darkness, in a little boat with an elderly man named Duncan, who had served with Margaret for so long that he was permitted to disagree with her once or twice a year.
+
+A vessel lay offshore. There was no moon, and the sea was unpleasantly capable of entering the boat in small quantities.
+
+Elizabeth had imagined that smuggling would involve pistols, cutlasses, mysterious passwords, and perhaps a considerable sum in gold. It appeared instead to consist principally of wet clothing, heavy parcels, and waiting.
+
+“Is this all there is to it?” she whispered.
+
+“God willing,” said Margaret.
+
+They made two journeys to the vessel. On the second, the current carried them farther east than intended, and Margaret was obliged to alter course. Elizabeth watched the shore lights disappear behind a headland and felt a sensation for which she knew no word.
+
+There was nothing between herself and the rest of the world except darkness, water, and her mother's judgement.
+
+She liked it.
+
+On their return, Margaret made her help carry the parcels uphill to a shed. It was nearly morning. Elizabeth's hands were numb, her shoes were full of water, and she had acquired a bruise which she intended to describe later as a wound.
+
+Duncan settled himself on an overturned basket.
+
+“Your first cargo, lass.”
+
+Elizabeth smiled.
+
+Then Margaret handed her a tally of the goods.
+
+“Count them.”
+
+“There are twelve.”
+
+“Count them.”
+
+There were eleven.
+
+One parcel had disappeared in the confusion of unloading.
+
+Elizabeth was astonished.
+
+Margaret was not.
+
+“Never confuse what you expect to find with what is actually there,” she said.
+
+The missing parcel was subsequently discovered beneath Duncan's coat, where he had put it to keep the spray from reaching it. He remained indignant for several days that anyone should have considered his coat sufficiently capacious to conceal an entire parcel of tea.
+
+Elizabeth entered twelve in her notebook only after all twelve had been placed before her.
+
+### The Matter of the Dagger
+
+Archibald entertained a hope that his daughter might eventually settle into some orderly profession. He was sufficiently familiar with Margaret to recognise the futility of suggesting marriage as an occupation.
+
+Nevertheless, he thought that a talent for figures might lead Elizabeth to a respectable position in a merchant's counting-house.
+
+Margaret thought otherwise.
+
+“A ship's captain must know how to reckon,” she observed one evening.
+
+“So must a schoolmaster.”
+
+“Then let us hope she is spared the schoolmaster.”
+
+Elizabeth listened to the discussion without joining it. She had already decided that neither parent was to be consulted upon the precise nature of her future.
+
+Not long afterwards Margaret called her to the kitchen.
+
+On the table lay a chart, a candle, and a small object wrapped in a piece of linen.
+
+“Come here, Lizzie.”
+
+Elizabeth sat down.
+
+Her mother unfolded the linen.
+
+Within it was a dagger in a dark sheath. The workmanship was finer than anything Elizabeth had seen in the house. At the end of its hilt was a silver seabird, its wings slightly raised, its head turned towards the open sea.
+
+She reached for it.
+
+Margaret did not immediately release it.
+
+“This was given to me by a woman who understood the world rather better than most men who claimed to govern it.”
+
+“Who was she?”
+
+“A friend.”
+
+Something in Margaret's expression discouraged further inquiry.
+
+Elizabeth examined the bird.
+
+“Is it a gull?”
+
+“It has never troubled to tell me.”
+
+Margaret turned the dagger over in her hands.
+
+“Now listen. There are some men who believe that a woman travelling alone is an invitation. Some who believe that a woman carrying money is an opportunity. And some who will be offended by nothing more than your refusal to agree with them.”
+
+Elizabeth waited.
+
+“You are not obliged to correct all the errors in the world. Learn which ones you can safely leave alone.”
+
+“Is the knife intended to correct the others?”
+
+“It is intended to remind you that you have a choice.”
+
+She placed it in Elizabeth's hands.
+
+“The happiest use of it would be to cut a piece of cheese.”
+
+Elizabeth smiled.
+
+There were things she wanted to ask her mother about the dagger, and about the woman who had owned it before her. Instead, she traced the little bird with her thumb.
+
+Margaret drew the linen towards herself and began folding it into a square, with more care than the object required.
+
+“Your father needn't know everything I have given you.”
+
+Elizabeth glanced at the open ledger lying between them.
+
+“I thought everything had to be accounted for.”
+
+“Not everything belongs in a ledger.”
+
+That evening Elizabeth added a small drawing of a seabird to the last page of her notebook. There was no entry against it.
+
+### The Departure
+
+By the time Elizabeth announced her intention of going to sea, neither of her parents was in a position to express surprise convincingly.
+
+Archibald tried, nevertheless.
+
+“Have you made arrangements?”
+
+“Yes.”
+
+“With whom?”
+
+“A merchant captain.”
+
+“Do you know him?”
+
+“I have spoken to his quartermaster.”
+
+“Do you know *him*?”
+
+“Not especially well.”
+
+Her father closed his eyes.
+
+Margaret asked a different question.
+
+“How much has he offered you?”
+
+Elizabeth told her.
+
+“Ask for another shilling.”
+
+“Do you think he will pay it?”
+
+“I think you will discover whether he needs you.”
+
+The additional shilling was obtained.
+
+Archibald spent the following days making small and increasingly unnecessary adjustments to a set of tables intended to assist his daughter with calculations at sea. He included examples of exchange rates, the division of a cargo into shares, and the calculation of interest.
+
+When Elizabeth suggested that she might one day become wealthy, he told her not to confuse money with wealth.
+
+When she asked him to explain the distinction, he told her not to confuse a good question with one to which he possessed a satisfactory answer.
+
+On the morning of her departure, he appeared beside her little travelling chest.
+
+“I have something for you.”
+
+He gave her a brass compass in a leather case. It had belonged to him for many years. Elizabeth had often handled it, though she had never seen him go sufficiently far from home to require its assistance.
+
+She opened it.
+
+The needle hesitated briefly and then settled.
+
+“Your mother knows a great deal more of the sea than I do,” he said. “But I have found that one may travel quite a distance in the wrong direction without noticing it.”
+
+Elizabeth looked at him.
+
+“Does a compass tell you which direction is wrong?”
+
+“No. That is the difficulty.”
+
+He showed her how to fasten the case so that it could not accidentally fall open.
+
+“I cannot give you a destination, Lizzie.”
+
+She kissed him.
+
+“I wouldn't thank you for one.”
+
+Margaret accompanied her as far as the harbour. They stood together while Elizabeth's chest was lowered into a boat waiting to carry passengers and provisions to the vessel.
+
+There was a considerable amount of shouting. A horse had taken exception to a barrel. Two men were quarrelling over the ownership of a rope.
+
+It was a splendidly ordinary morning on which to begin an extraordinary life.
+
+Margaret straightened the collar of her daughter's coat.
+
+“Write when you can.”
+
+“I shall.”
+
+“And when you cannot, remember what you would have written.”
+
+She pressed a sealed letter into Elizabeth's hand.
+
+“Keep this until you need it.”
+
+“How will I know?”
+
+“You will know.”
+
+Elizabeth put the letter beside her father's compass.
+
+Then she embraced her mother, climbed into the boat, and took a place among the bundles.
+
+There was still time to change her mind. The boat was scarcely beyond the end of the quay. She could call to the oarsman, return to the house, and resume a life whose dimensions she understood.
+
+Instead, she took out her green notebook.
+
+At the top of a fresh page she wrote the date and the name of the vessel.
+
+Beneath these she wrote:
+
+*Departure.*
+
+She considered adding a destination, but decided to leave a little space.
+
+The coast receded behind her.
+
+# Chapter II — The Poet and the Haggis
+
+*Scotland, 1787*
+
+![The Poet and the Haggis](images/blackwater/plates/03-Chapter-II-The-Poet-and-the-Haggis.jpg){.plate}
+
+Elizabeth first encountered the poet in the company of a dead sheep.
+
+Strictly speaking, only certain portions of the sheep were present, and these had been considerably rearranged. Nevertheless, the poet was addressing them with a sincerity ordinarily reserved for a congregation, a prospective lover, or a creditor whose patience had been exhausted.
+
+Elizabeth watched from the opposite end of the table.
+
+“Do you always recite poetry to your supper?”
+
+“Only when I find it more agreeable than the company.”
+
+Elizabeth considered the haggis.
+
+“Does it ever offer criticism?”
+
+“Not yet.”
+
+“Then you have chosen your audience wisely.”
+
+The young man laughed and invited her to sit beside him.
+
+“I'm Robbie,” he said.
+
+“Elizabeth Blackwater.”
+
+“Pleased tae meet ye, Miss Blackwater.”
+
+It was a cold evening, and the windows of the inn had become opaque with condensation. Outside, a horse expressed its dissatisfaction with the weather. Inside, several gentlemen were engaged in a vigorous discussion concerning the future of Scotland, although none appeared particularly well equipped to manage its present.
+
+Robbie poured Elizabeth a small whisky.
+
+“Are ye a reader, Miss Blackwater?”
+
+“Whenever I can afford to be.”
+
+“And what do ye read?”
+
+“Whatever I cannot afford to believe without examination.”
+
+The poet put down his glass.
+
+“That,” he said, “is a dangerous habit.”
+
+“So my mother tells me.”
+
+“And your father?”
+
+“He encourages it, provided the examination is properly documented.”
+
+He laughed again.
+
+Elizabeth decided that she liked him.
+
+***
+
+Their conversation began with poetry but soon wandered into economics, a subject upon which Robbie possessed strong opinions and Elizabeth possessed rather better information.
+
+She had recently finished reading Adam Smith's great work on the wealth of nations and had been troubled by several passages.
+
+“Mr Smith,” she explained, “appears to believe that men pursuing their own interests may inadvertently advance the interests of society.”
+
+“Aye.”
+
+“My mother's experience suggests that they may also inadvertently advance the interests of the French.”
+
+Robbie looked puzzled.
+
+“She's in commerce,” Elizabeth explained.
+
+“What sort of commerce?”
+
+“The sort in which the government takes an excessive interest.”
+
+He raised his glass.
+
+“To your mother's prosperity.”
+
+“And to the government's ignorance.”
+
+They drank.
+
+A gentleman seated nearby, who had been listening with increasing discomfort, announced that young women ought not to concern themselves with political economy.
+
+Elizabeth turned towards him.
+
+“Why not?”
+
+“Because it is a subject of considerable complexity.”
+
+“Then I should have thought it particularly unsuitable for you.”
+
+The gentleman departed shortly afterwards, having remembered an urgent engagement elsewhere.
+
+The poet regarded Elizabeth with undisguised admiration.
+
+“Ye have a sharp tongue, lass.”
+
+“My mother gave me a sharper knife.”
+
+She showed him the silver seabird that formed the pommel of her dagger.
+
+He examined it carefully.
+
+“Do ye expect trouble?”
+
+“No. But I have noticed that trouble seldom announces its expectations.”
+
+***
+
+Later in the evening, when the haggis had been reduced to a condition beyond the reach of poetry, Robbie asked Elizabeth what she intended to do with her life.
+
+“Make my living at sea.”
+
+“As a passenger?”
+
+“No. I've kept accounts aboard a merchant vessel on the coast.”
+
+“As somebody's wife?”
+
+“Certainly not.”
+
+“As what, then?”
+
+“I should like to do rather more than keep somebody else's books. Eventually, I should like to own a ship.”
+
+He studied her face.
+
+There was nothing in her expression to suggest that she considered this ambition remarkable.
+
+“And where would ye sail?”
+
+“Everywhere.”
+
+“The world's a cruel place, Elizabeth.”
+
+“So is Scotland, if one happens to be a sheep.”
+
+He smiled, but his expression remained thoughtful.
+
+“There's a price tae freedom.”
+
+“There's a price to everything, Robbie. My father taught me arithmetic.”
+
+“And can ye calculate that particular price?”
+
+“Not yet.”
+
+For the first time that evening, neither of them had anything further to say.
+
+The fire settled in the grate.
+
+Elizabeth looked towards the darkened windows and thought of the sea beyond them. Her first employment had taken her along the coast and brought her home again. She had never crossed an ocean. She knew the Atlantic principally through maps, accounts of voyages, and her mother's acquaintances, whose descriptions of foreign ports varied considerably according to the amount they had drunk.
+
+Yet she felt an extraordinary longing for places she had never seen.
+
+The poet understood something of that longing.
+
+He had, not so very long before, contemplated leaving Scotland himself. Jamaica had been a possibility. Poetry, unexpectedly, had altered the course of his life.
+
+“Perhaps,” he said, “we're both trying tae escape something.”
+
+Elizabeth shook her head.
+
+“I don't think I'm escaping.”
+
+“What, then?”
+
+“I'm investigating.”
+
+***
+
+Near midnight, the innkeeper brought the reckoning.
+
+Robbie examined it with the expression of a man encountering an unfavourable review.
+
+Elizabeth borrowed a pencil and inspected the figures.
+
+“You have been charged twice for the whisky.”
+
+The innkeeper protested.
+
+“And once,” she continued, “for a candle which was already burning when we arrived.”
+
+The innkeeper protested more vigorously.
+
+Elizabeth turned the paper towards him.
+
+“Would you prefer to discuss the matter with my father?”
+
+The reckoning was amended.
+
+The poet watched the transaction with fascination.
+
+“Ye should have been a lawyer.”
+
+“I should rather earn an honest living.”
+
+He nearly overturned his chair.
+
+When he had recovered, he took a small sheet of paper from his coat and began to write.
+
+Elizabeth tried to look over his shoulder.
+
+“Patience, lass.”
+
+“I have never found patience especially useful.”
+
+“Then consider it an experiment.”
+
+Presently, he folded the paper and handed it to her.
+
+“Something for your voyage.”
+
+She opened it.
+
+*The gull may flee the winter shore,*  
+*The wind may rend the tree;*  
+*But hearts that hunger aye for more*  
+*Were never meant tae bide wi' me.*
+
+*Then tak' the tide, an' fear nae king,*  
+*Nor heed what fools may say;*  
+*The caged bird has a song tae sing,*  
+*But yours lies far away.*
+
+Beneath the verses were two initials.
+
+*R. B.*
+
+Elizabeth read the poem twice.
+
+“Thank you,” she said quietly.
+
+It was one of the few occasions in her life upon which she could think of nothing clever to add.
+
+***
+
+Thirty-three years later, Captain Barnacle discovered the folded paper between the pages of a book in the Tipsy Tentacle.
+
+“Who's R. B.?” he asked.
+
+“A poet.”
+
+“Any good?”
+
+“Passable.”
+
+“Did ye know him?”
+
+“We shared a haggis.”
+
+Barnacle examined the verses.
+
+“Never understood poetry myself.”
+
+“Poetry has survived the disappointment.”
+
+He returned the paper to her.
+
+Elizabeth folded it along its ancient creases and placed it in the little wooden box beneath the counter, beside a broken brass compass and a letter bearing her mother's handwriting.
+
+The Kraken, who had been sitting quietly at the far end of the bar, raised his head.
+
+“Did he write anything about the sea?”
+
+“A little.”
+
+“About creatures in the sea?”
+
+“Not that I recall.”
+
+The Kraken appeared disappointed.
+
+“He wrote a poem about a mouse,” Elizabeth offered.
+
+The Kraken considered this information.
+
+“Small fellow?”
+
+“Very.”
+
+“Good poem?”
+
+“Very.”
+
+The Kraken nodded and returned to his drink, evidently satisfied that the poet's sympathies extended beyond humanity.
+
+Elizabeth closed the box.
+
+Outside, the tide was coming in.
+
+For a moment she could almost hear the laughter of a young man in a Scottish inn, and the voice of a girl who had not yet discovered what freedom would cost her.
+
+She poured herself a whisky.
+
+“To Rabbie,” she whispered.
+
+And drank.
+
+# Chapter III — A Woman on the Manifest
+
+*Leith, September 1789*
+
+![A Coastal Chart](images/blackwater/plates/plate-Chapter-III-The-Chart-in-Newcastle.jpg){.plate}
+
+The first occasion upon which Elizabeth Blackwater was officially a man lasted six weeks and put thirteen shillings in dispute.
+
+The thirteen shillings were the difference between the wages agreed upon by the captain and the wages allowed by his owners. The six weeks were the time occupied by the voyage, during which the owners remained comfortably in Leith and Elizabeth did the work.
+
+She was not aware of the arrangement until she returned.
+
+“Mr Blackwater?”
+
+The clerk looked over her shoulder.
+
+“No,” she said.
+
+“Is he coming?”
+
+“Here is the man you want.”
+
+He contemplated her for a moment, and then consulted his paper.
+
+“I beg your pardon?”
+
+“Blackwater. The account is mine.”
+
+The clerk turned the page back. He turned it forward. He gave a little cough.
+
+“There is a mistake in the manifest.”
+
+“Apparently.”
+
+“You are entered as a man.”
+
+“I was entered as a person who could keep the accounts of a ship.”
+
+He pushed the wages towards her. She counted them twice.
+
+“Thirteen shillings short.”
+
+He explained the regulations. Elizabeth listened as his explanation became more interesting than his conduct.
+
+“Then you are paying the man who doesn't exist thirteen shillings less than you promised the woman who does?”
+
+“The agreement is in the name of Mr Blackwater. The owners cannot pay you at that rate.”
+
+“Why not?”
+
+He consulted a second piece of paper, which contained an instruction from the managing partner to make a deduction if a claimant did not correspond to the description in the agreement.
+
+“An irregularity.”
+
+“Your irregularity, or mine?”
+
+“I see. May I have a receipt for the irregularity?”
+
+He declined.
+
+* * *
+
+For three afternoons Elizabeth occupied a chair in the owners' office. On the first she read a book, on the second she repaired a stocking, and on the third she helped a young clerk to identify an error in a freight account which would otherwise have cost the owners nearly five pounds.
+
+The managing partner summoned her.
+
+“I understand that you have a complaint.”
+
+“I had one on Monday.”
+
+“Yes. Well. I have spoken with the captain.”
+
+“And?”
+
+“He speaks very highly of you.”
+
+“That will make the deficiency particularly agreeable.”
+
+The partner smiled without amusement.
+
+“Miss Blackwater, you must understand that a commercial enterprise has obligations to more than one individual.”
+
+“Of course.”
+
+“Among other things, there is the reputation of our establishment.”
+
+She glanced towards the chair from which she had been summoned. Through the open door she could see the young clerk busy with his corrected figures.
+
+“Does your reputation generally improve when you decline to pay somebody?”
+
+He offered her six shillings.
+
+She declined them.
+
+He offered ten.
+
+She picked up her book.
+
+They settled at thirteen, less a penny for the receipt, which Elizabeth insisted upon paying herself. She took the money to a little shop near the harbour and purchased a good pair of gloves. In the evening she wore them to dinner, although it was perfectly warm.
+
+There would have been something very satisfactory in concluding the affair at this point. Unfortunately, she had neglected to obtain another voyage.
+
+On Friday she went down to the quayside with her small travelling chest, her father's compass, and a letter of recommendation in which the captain referred to her capabilities without once employing a pronoun.
+
+No one required a clerk.
+
+One captain explained that his brother-in-law did the accounts. A second told her that a woman at sea was a dreadful omen. A third read the letter, looked at her, and asked whether she would object to sharing his cabin.
+
+She thanked him for the clarity of his intentions.
+
+By Saturday afternoon she had begun to calculate how many days she could remain in Leith without selling her new gloves.
+
+It was then that she noticed a small woman with a large parcel standing beside a vessel preparing to depart for Newcastle. The woman had paid for her passage, but the mate would not permit the parcel aboard unless she paid for its carriage.
+
+“Is it heavy?” Elizabeth asked.
+
+“Not very.”
+
+“Then why don't you open it?”
+
+The woman tightened her grip on the parcel.
+
+“I promised.”
+
+Elizabeth looked at the parcel, at the vessel, and at the mate.
+
+“How much?”
+
+“Two shillings.”
+
+She paid him.
+
+The woman began to thank her. Elizabeth asked instead what the parcel contained.
+
+“Something of my husband's.”
+
+The woman looked towards the gangplank. Her husband, it transpired, was dead. He had owned a small business in Newcastle, and she was taking the remaining stock to a sister who had promised to help her dispose of it.
+
+“What's the business?”
+
+“Charts.”
+
+Elizabeth was silent for a moment.
+
+Together they carried the parcel aboard. Among the charts was a handsome unfinished survey of the coast, which the widow showed her after supper, and upon which several soundings had been entered in the wrong places.
+
+Elizabeth explained the error. The widow listened.
+
+“Would you know how to finish it?”
+
+“Perhaps.”
+
+The passage money for Elizabeth was found in the proceeds of two charts which the widow sold before the ship left the harbour. They spent the voyage arguing amiably about the conventions by which shoals should be represented. In Newcastle, they discovered a purchaser who was more interested in the accuracy of the survey than in the circumstances under which it had been completed.
+
+For a little while Elizabeth was in business ashore. She slept in the widow's spare room and worked by a window whose sill was full of geraniums. She became acquainted with several widows, a number of merchants, and one man who had lost a vessel because a chart was wrong.
+
+She made rather more than thirteen shillings.
+
+At the end of the autumn she was offered a place aboard another ship. The owner wished to know what she had previously earned.
+
+She told him.
+
+He looked doubtful.
+
+“That's rather more than we pay our clerks.”
+
+“Then I had better not be your clerk.”
+
+He offered her a share in the venture instead, which suited her very well.
+
+Before leaving Newcastle she purchased a second copy of the finished chart. She wrote the widow's husband's name in the lower corner, then handed the pen to the widow.
+
+“Your name too.”
+
+“Oh, I didn't draw it.”
+
+“You sold it, kept it dry, and brought it here.”
+
+The widow looked from the chart to Elizabeth. Then she wrote her name.
+
+It was a small thing. Elizabeth had been obliged to insist upon smaller things in her time.
+
+The ship departed at dawn. Her gloves had worn through at the tips, and she had given them to the widow's niece to mend.
+
+She did not remember the name of the managing partner in Leith. She remembered the widow's.
+
+# Chapter IV — The Price of a Leaky Ship
+
+*Falmouth, June 1790*
+
+![The Leaky Ship](images/blackwater/plates/plate-Chapter-IV-The-Leaky-Ship.jpg){.plate}
+
+An accountant, a shipwright, and a man in a magnificent hat stood on the quay examining a vessel.
+
+“An exceptionally fine ship,” said the man in the hat.
+
+The shipwright spat into the harbour.
+
+Elizabeth Blackwater consulted the papers in her hand.
+
+“Exceptionally fine in what respect?”
+
+“In every respect essential to seafaring.”
+
+“Does she float?”
+
+The shipwright considered the question.
+
+“Most of her.”
+
+The vessel was for sale. Elizabeth had arrived in Falmouth with the intention of purchasing a small interest in a merchant voyage, and found that she might purchase a considerably larger interest in a ship which no prudent merchant would employ.
+
+Her companions were a carpenter called Seamus O'Plank and the prospective captain, a gentleman whose resemblance to the figurehead of an old warship was enhanced by a broad blue coat and the hat.
+
+His name, he had informed her, was Barnacle.
+
+“Have a look below,” said Seamus.
+
+The captain accompanied them as far as the ladder.
+
+“I shall remain here. Someone ought to consider the entire picture.”
+
+Elizabeth and Seamus went below and discovered that the entire picture was situated in about an inch of water.
+
+They spent an hour in the vessel. On returning to the quay, Elizabeth wrote several figures on the back of the notice advertising the sale.
+
+“That's what the repairs will cost,” she said.
+
+“Ah.”
+
+“And that's what she'll be worth when they're done.”
+
+“Excellent.”
+
+The captain leaned over her shoulder.
+
+“What's that figure?”
+
+“What we must pay the seller.”
+
+“Splendid.”
+
+“It's a negative number.”
+
+There was a silence.
+
+“How are we to convey it to him?”
+
+“By means of an offer.”
+
+* * *
+
+The seller was a retired gentleman who had bought the vessel a year earlier in the expectation that ownership of a ship would lead to wealth without necessitating the acquisition of any knowledge of ships.
+
+He had become rather less fond of the idea.
+
+“The ship is sound,” he said.
+
+Seamus made a noise.
+
+“Comparatively sound.”
+
+Seamus made it again.
+
+The retired gentleman looked at Elizabeth.
+
+“I cannot possibly accept your proposal.”
+
+“Then you may keep her.”
+
+“And what about the harbour dues?”
+
+“You may keep those too.”
+
+The gentleman sent for tea.
+
+Elizabeth had brought to Falmouth a little money from the sale of the charts in Newcastle, and rather more from two ventures in which she had been permitted to exchange her wages for a share of the cargo. The first had been profitable. The second had consisted chiefly of a lesson in what happened to a profit when the person who owed it disappeared.
+
+She had learnt to distinguish a sum due to her from a sum available to her. She had also learnt how much the distinction could hurt.
+
+The gentleman who had commissioned the ship was anxious to have the harbour charges settled and the burden of the vessel removed from his hands. Elizabeth wanted the ship, but not at the expense of all the money upon which her ability to employ it depended.
+
+They eventually devised an arrangement which obliged the gentleman to discharge the arrears and contribute a modest sum towards the repairs. In return, he was to retain a small interest in the repaired vessel, payable only out of what the enterprise actually earned. Elizabeth and her companions undertook the remaining expenses and the much greater uncertainty of whether there would be any earnings at all.
+
+Barnacle was particularly pleased to discover that he could become an owner without first being in possession of his share of the cost. His share was to be earned from future voyages. Seamus, who had already committed a considerable portion of his future to the repair of the ship, insisted on having all the terms written down.
+
+By the end of the afternoon the vessel belonged to an enterprise of which Elizabeth, Seamus, and the captain were the principal owners. The gentleman's residual interest was so small that it could not conveniently be represented in the drawing Barnacle subsequently prepared to explain the arrangement.
+
+Elizabeth's contribution was money. Seamus's was work. Barnacle's, according to Barnacle, was leadership. They agreed to value this at a sum which would become payable when it had been demonstrated.
+
+The work began on Monday.
+
+For three weeks a regular procession of wood, iron, pitch, and men travelled between the quay and the ship, while a less regular procession of discarded objects moved in the opposite direction.
+
+Elizabeth discovered a previously unsuspected skill in persuading merchants that payment upon completion of the first voyage was a perfectly reasonable proposition. Seamus discovered that no two pieces of timber were defective in precisely the same way. Barnacle discovered that his hat was not suitable for working in a shipyard, and purchased another.
+
+On the third Wednesday Seamus beckoned Elizabeth below.
+
+He had removed a plank from a place which she had allowed very little in her estimate for the necessary work. Behind it the timber was dark and soft.
+
+“Take a look at that.”
+
+She pressed it with her thumb. A little piece came away.
+
+“Is it all like that?”
+
+“Not all of it. I haven't seen the rest.”
+
+She had inspected the vessel with him before making her offer. She had been so intent upon determining how much they might save by repairing her in preference to buying another that she had mistaken Seamus's inability to inspect everything for evidence that what he could not inspect was satisfactory.
+
+“How much?”
+
+He told her what he thought, then added that it might be more.
+
+She went ashore and spent the afternoon at her desk in a lodging near the quay. She had paid for the better part of a cargo which she intended to carry to Bristol on the first voyage. The profit upon that cargo was to pay for the rest of the timber. But she could not take a cargo to Bristol in a ship which had not been repaired.
+
+She considered every alternative she could devise. There was a considerable temptation to go back to the seller and explain that his ship had proved to be rather worse than his representations of it.
+
+Unfortunately, she had been the one who undertook to estimate the repairs.
+
+At supper she asked Seamus whether the ship ought to be abandoned.
+
+“Not if we can mend her.”
+
+“Can we?”
+
+“Yes. But it won't be for the money you put down.”
+
+He folded his hands.
+
+“I'm not sending her out as she is.”
+
+“Nor am I.”
+
+She discovered that she had become remarkably fond of a vessel which was costing her almost every shilling she possessed.
+
+The following morning she sold her intended share of the Bristol cargo to a merchant whose ship was ready to sail. He had no particular reason to buy, except at a price which was less than she had paid for it.
+
+They settled.
+
+It was an irritating transaction, chiefly because the man's offer was perfectly reasonable. By nightfall Seamus had what he needed to begin the next part of the repairs.
+
+She entered the loss in her book, below the original estimate.
+
+Barnacle, who had noticed that she was in rather low spirits, did not explain to her what he would have done. Instead he turned up next morning in an old coat and asked Seamus for something to carry.
+
+For several days he was considerably more helpful than usual.
+
+The repairs took longer than anticipated. On the day the last defective piece was removed, Seamus brought it to Elizabeth.
+
+“There's your profit on the Bristol cargo.”
+
+She laughed, though the joke would have been considerably less amusing a week earlier.
+
+“Keep it somewhere I can see it.”
+
+It remained in the yard until they sailed.
+
+When the repairs were nearing completion a young fellow named Peck came to inquire whether there was any employment.
+
+“Able seaman?” Barnacle asked.
+
+“Quartermaster, sir.”
+
+“What ships have you served aboard?”
+
+“Two, sir.”
+
+Barnacle looked impressed.
+
+“What became of them?”
+
+“One was sold, sir.”
+
+“And the other?”
+
+“Sold again, sir.”
+
+“Capital. A fellow who understands continuity.”
+
+Peck was engaged on Elizabeth's recommendation after he had demonstrated that he could count nine coils of rope without the assistance of the captain.
+
+The name of the ship proved more difficult.
+
+Her existing name had belonged to a lady of whom the retired gentleman remained sufficiently fond to demand its removal. Barnacle proposed the *Invincible*. Seamus suggested that a few months' service ought to precede any such declaration. Elizabeth pointed out that the cost of painting a long name was rather greater than the cost of painting a short one.
+
+For several days the captain produced lists. Every name was magnificent, and most were already employed by somebody else.
+
+Seamus had reached the end of his patience.
+
+“Why don't we call her whatever we please? It's arbitrary.”
+
+For once the captain said nothing.
+
+“Arrrbitrary,” he said.
+
+Elizabeth looked up.
+
+“With three r's?”
+
+“Three.”
+
+“Then I shall charge the extra two to your account.”
+
+The captain accepted the expense.
+
+* * *
+
+The ceremony at which the new name was announced took place on a grey morning, under circumstances sufficiently economical that the bottle of wine was opened and consumed rather than broken against the side of the vessel.
+
+In a recent letter her father had mentioned a Scottish gentleman who was soliciting accounts of the condition of the country from its ministers. Archibald was delighted by the prospect of other people carrying out good work with columns of figures, and had enclosed a copy of a passage in which the gentleman employed a curious new word: *statistical*. She had been considering whether anything not ordinarily thought the subject of an account might profitably be described in those terms.
+
+A small crowd gathered, including the retired gentleman, who was anxious to see whether his former property would sink.
+
+It did not.
+
+A man on the quay asked Elizabeth whether she was confident in her ship.
+
+She watched Seamus examining the rigging, Peck counting the crew, and Barnacle gesturing magnificently towards a completely different ship.
+
+“Statistically,” she said.
+
+“Statistically what?”
+
+“Seaworthy.”
+
+She climbed aboard.
+
+Barnacle liked the expression so much that he ordered a sign painted for the captain's cabin, although it was several years before he discovered exactly what it meant.
+
+The *Arrrbitrary* departed with a modest cargo of goods and three principal owners, of whom two had a rather good understanding of the difficulties they had undertaken.
+
+The third waved to the crowd.
+
+Elizabeth took a little book from her pocket and entered the value of the ship, the amount of the outstanding accounts, the wages of the men, and the date of departure.
+
+She wondered how her father would have valued leadership.
+
+Then she crossed out a figure and wrote a smaller one.
+
+It seemed unwise to be too optimistic on the first morning.
+
+# Chapter V — The Woman Who Would Not Apologise
+
+*London, November 1792*
+
+![Outside the Instrument Shop](images/blackwater/plates/04-Chapter-III-The-Woman-Who-Would-Not-Apologise.jpg){.plate}
+
+The window of a shop in London contained a very fine sextant which Elizabeth Blackwater wished to possess, and a notice explaining why she could not.
+
+The notice said simply that the proprietor also supplied instruments to gentlemen engaged in navigation.
+
+Elizabeth entered.
+
+“Good morning, madam. May I assist you in choosing a gift?”
+
+“Yes. I should like the sextant in your window.”
+
+“For your husband?”
+
+“For navigation.”
+
+The shopkeeper looked relieved.
+
+“Then your husband is a gentleman of the sea?”
+
+“I have no husband.”
+
+A woman standing near the door gave a little involuntary laugh. She was examining a globe with a degree of attention which Elizabeth immediately recognised as genuine curiosity.
+
+The shopkeeper explained, with increasing elaboration, the difficulty of using a sextant and the mathematical education which its usefulness presumed.
+
+Elizabeth asked him to demonstrate an adjustment. He did so incorrectly.
+
+She corrected it.
+
+The woman by the globe laughed again.
+
+The sextant was eventually sold.
+
+Outside, the woman caught up with Elizabeth.
+
+“I am obliged to you,” she said. “I had nearly bought that globe merely to discover whether he would refuse to sell the world to a woman.”
+
+“I am Elizabeth Blackwater.”
+
+“Miss Blackwater?”
+
+“Elizabeth will do.”
+
+“Are you residing in London?”
+
+“Temporarily.”
+
+“And you intend to return to sea?”
+
+“Eventually.”
+
+The woman smiled.
+
+They walked together for some distance, arguing about the world which the shopkeeper had almost succeeded in retaining.
+
+The woman's name was Mary. Elizabeth discovered, by degrees, that she wrote books, that she had made very little money out of them, and that several gentlemen were extremely anxious that she should write rather fewer.
+
+* * *
+
+At Mary's invitation Elizabeth attended a dinner in a house which contained considerably more books than chairs. She had never before met so many people who appeared to regard an interruption as a contribution to a conversation.
+
+France was the principal subject. A gentleman in a green coat spoke eloquently of liberty and then asked Mary to pass him the bread without interrupting his argument.
+
+She passed it.
+
+“Whose liberty?” she asked.
+
+“Every man's.”
+
+“Ah.”
+
+He continued for a while, apparently reassured that agreement had been reached.
+
+Elizabeth had been thinking of ships. She wondered whether a revolution, like a vessel in a gale, might be carried farther in the direction of its original intention than its crew had intended.
+
+“Do you suppose,” asked another gentleman, “that the French will improve upon everything that has gone before?”
+
+“Possibly,” Elizabeth replied. “But improvement and destruction occasionally wear the same uniform.”
+
+Mary requested that Elizabeth explain.
+
+She described a harbour where a new official had introduced a system of regulations intended to make the unloading of ships more equitable. Small vessels were required to await their turn according to the date of their arrival. The large merchants, whose agents knew when the regulations would come into effect, had arranged for their vessels to arrive in advance. The scheme was pronounced a success.
+
+“And the small vessels?”
+
+“Several went out of business.”
+
+The gentleman in the green coat patiently explained that the principle of equality remained sound.
+
+“I am pleased to hear it,” said Elizabeth. “I had feared it might have gone out of business as well.”
+
+Mary set down her glass.
+
+“You should write.”
+
+“I keep accounts.”
+
+“That is not entirely different.”
+
+“People are generally displeased by my accounts.”
+
+“Then it is hardly different at all.”
+
+* * *
+
+The dinner party dispersed. Mary asked Elizabeth to stay.
+
+They sat by an inadequate fire and discussed marriage, a subject in which neither professed an absolute faith.
+
+Mary believed that a woman's dependence upon a man could scarcely produce a very admirable sort of affection.
+
+Elizabeth said that she had never considered dependence particularly attractive in any form.
+
+“Have you ever been in love?”
+
+Elizabeth considered the question.
+
+“I have been at sea.”
+
+“That was not what I asked.”
+
+“No. But once, in the Channel, I believed a tide was carrying me safely into harbour. I was so pleased that I gave considerably less attention to the chart than I ought to have done.”
+
+“And?”
+
+“It was carrying me towards a sandbank.”
+
+Mary laughed.
+
+“Do you intend never to trust a tide again?”
+
+“Certainly not. But I have learnt to consult the chart.”
+
+There was a silence.
+
+Mary, looking at the fire, said that there remained a difficulty with education: women were taught to desire their own dependence and then blamed if they proved incapable of independence.
+
+Elizabeth thought of the kitchen table at home, her father's innumerable columns of figures, and her mother, who had entrusted her with cargo before entrusting her with the circumstances of its acquisition.
+
+“I have been fortunate,” she said.
+
+“You have been free.”
+
+“Not always.”
+
+Mary watched her.
+
+“Would you exchange it for security?”
+
+Elizabeth thought about this rather longer than Mary had expected.
+
+“I might exchange security for a good berth. But I should require a very precise description of the berth.”
+
+* * *
+
+When Elizabeth called upon her again, two days later, Mary was at work at a desk which looked as if it had survived a small engagement with the Admiralty.
+
+Elizabeth placed the sextant upon it.
+
+“I have been learning to use the smaller adjustment. I thought you might like to see.”
+
+Mary did. They spent several minutes in an unsuccessful attempt to determine the altitude of a church spire from an upstairs window. Elizabeth attributed their failure to the mathematical shortcomings of the street; Mary attributed it to the sextant's inability to appreciate the purpose of their enquiry.
+
+Before Elizabeth left, Mary handed her a book.
+
+“I hope you will disagree with some of it,” she said.
+
+“I generally do.”
+
+“And write to me.”
+
+“If I can find a post office.”
+
+“Or a ship.”
+
+Elizabeth opened the cover. On the flyleaf Mary had written:
+
+*For Elizabeth, who appears to have acquired in practice those liberties for which I have argued in principle.*
+
+Elizabeth closed the book.
+
+She was not often embarrassed by admiration. She found herself rather embarrassed by this.
+
+“Thank you,” she said.
+
+Mary kissed her cheek.
+
+Neither apologised for the sentiment.
+
+* * *
+
+Many years later a young woman came into the Tipsy Tentacle to ask whether Bess would recommend her for a position aboard a merchant vessel.
+
+“What can you do?” asked Bess.
+
+“Read. Write. Keep books. I know something of navigation.”
+
+“Then why are you asking me?”
+
+“No one will take me.”
+
+Bess looked at the young woman for a long time.
+
+Then she went upstairs and brought back a book which she had carried with her across several oceans.
+
+“Read this,” she said. “And come back tomorrow.”
+
+“Will you find me a ship?”
+
+“I didn't say I would.”
+
+The woman looked disappointed.
+
+Bess reached for her ledger.
+
+“But I happen to know a captain who is in need of a quartermaster.”
+
+She turned a page, and smiled.
+
+# Chapter VI — A Guest of Unusual Dimensions
+
+*The western approaches, March 1794*
+
+![A Guest of Unusual Dimensions](images/blackwater/plates/plate-Chapter-VI-The-Guest.jpg){.plate}
+
+On the return voyage from Portugal one of Elizabeth Blackwater's barrels of salted fish disappeared.
+
+It had been secured on deck, and the sea, though sufficiently lively to make drinking a matter of judgement, had not been sufficiently lively to remove a barrel without also removing a good deal of other property.
+
+Peck investigated.
+
+The lashings were intact. The barrel was gone.
+
+Captain Barnacle was particularly annoyed because the affair occurred in the interval between two quite satisfactory meals. He suspected theft.
+
+“Who would steal a barrel of fish?” asked Seamus.
+
+“A hungry man.”
+
+“Would he eat the barrel?”
+
+The captain was obliged to enlarge his theory.
+
+A second barrel disappeared the following night.
+
+Elizabeth stood for some time looking at the rail. She found a little mark in the wood, shaped like a circle, and another a few inches away. There was a third on the lid of a chest.
+
+That evening she borrowed a lantern and a piece of cold fish from the cook. She sat on deck until the rest of the company had retired.
+
+The stars moved slowly across the narrow strip of sky between the masts. She could hear the ship working, the movement of water, and the occasional vigorous expression of disappointment from the captain's cabin as somebody lost at cards.
+
+The smell of fish increased.
+
+Something came over the rail.
+
+Elizabeth raised the lantern.
+
+The thing was not a man.
+
+It was the same colour as the water, until it moved, at which point it became the colour of the ship. It laid the end of itself upon the deck, explored the lid of the chest, and extended a second, considerably larger portion of itself towards the fish.
+
+“Good evening,” said Elizabeth.
+
+It stopped.
+
+She placed the fish upon the deck.
+
+An eye opened just beyond the rail.
+
+The eye was enormous. Elizabeth found herself contemplating an intelligence which was either unusually patient or unusually hungry.
+
+“That's yours.”
+
+The fish disappeared.
+
+A small piece of wood from the missing barrel was placed before her.
+
+“Is that intended as payment?”
+
+The eye blinked.
+
+She fetched another piece of fish.
+
+* * *
+
+In the morning Elizabeth explained the matter to the captain.
+
+Barnacle was delighted.
+
+“A kraken!”
+
+“Probably.”
+
+“I have always maintained—”
+
+“Please don't maintain anything until we've discussed the expense.”
+
+It appeared that a large marine animal could consume a remarkable proportion of the profits of a voyage, particularly if permitted to select its meals from the most valuable parts of the cargo.
+
+On the other hand, there was a great deal of fish in the sea which did not belong to Elizabeth.
+
+They agreed to attempt a more satisfactory arrangement.
+
+The creature followed them for three days. Sometimes only an eye was visible, sometimes a portion of its extraordinary arms, and sometimes nothing at all. When the wind failed, it came so close that the entire vessel rose gently upon a movement in the water beneath it.
+
+Barnacle announced to the crew that he had acquired a sea monster.
+
+The creature turned the ship approximately ninety degrees.
+
+Elizabeth suggested that the captain reconsider his choice of verb.
+
+On the fourth day a boat was seen some distance away. Seamus climbed the rigging and reported two men in it. One appeared to be injured. The wind was contrary; the sea between the ship and the boat was becoming unpleasantly confused.
+
+Elizabeth was preparing to lower their own boat when the creature disappeared.
+
+A moment afterwards the distant boat began to move towards them.
+
+It came alongside with remarkable dignity, although no one aboard it appeared to have been rowing. The men were brought aboard. One had been clinging to the unconscious other for a considerable time.
+
+There was a long wet mark upon the outside of their boat.
+
+Barnacle stood at the rail and looked down.
+
+“Well done,” he said.
+
+A tentacle emerged beside him, accepted the hat which he had removed in acknowledgment, and disappeared.
+
+“That,” said Elizabeth, “was nearly a compliment.”
+
+* * *
+
+The injured man recovered sufficiently to tell them that he and his companion had become separated from a fishing vessel during the previous night's weather. Neither had expected to be seen again.
+
+They ate, slept, and were put ashore at the next convenient harbour.
+
+One offered money.
+
+Elizabeth refused it.
+
+“Then what do we owe you?”
+
+“Nothing to me.”
+
+The man looked at the ship, and then at the captain.
+
+“May I ask who—”
+
+“No,” said Elizabeth gently.
+
+She watched the men walk towards the houses. At the head of the quay one turned and raised his hand.
+
+She raised hers.
+
+That night, when she returned aboard, there was no sign of the creature.
+
+She waited beside the rail.
+
+She had not quite appreciated how accustomed she had become to the dark moving shape beneath the water. Ships were full of men who made claims upon her time, her money, or her patience. This extraordinary creature, once its appetite had been accommodated, had made surprisingly few.
+
+A ripple passed under the lantern light. The eye appeared.
+
+Elizabeth put a hand upon the rail.
+
+“I thought you'd gone.”
+
+The creature placed before her a small heap of fish, still silver and shining. They were considerably fresher than those which it had removed from her cargo.
+
+It waited.
+
+As the creature withdrew one arm, Elizabeth noticed something in its flesh: the remains of a hook, trailing a short piece of line.
+
+“Wait.”
+
+She drew her dagger from its sheath.
+
+The eye sank a little below the surface. She held up her empty hand and set the knife upon the rail, then patted the stone-coloured arm.
+
+Eventually the arm returned.
+
+It took a good deal of patience on both sides. When the hook came free, she cut the tangled line away and laid both upon the rail where the creature could see them.
+
+She put the dagger back in its sheath.
+
+The creature touched her wrist, lightly enough that she might have imagined the touch.
+
+She looked at the fish again.
+
+“Thank you.”
+
+It vanished.
+
+When she went below, Peck was completing the account for the voyage. Elizabeth instructed him to enter a small sum against the cost of provisions.
+
+“For the two men, ma'am?”
+
+“For a guest.”
+
+“Name?”
+
+She considered the question.
+
+“Leave it blank.”
+
+He did so.
+
+The guest was to become a regular feature of their voyages, although it was many years before anyone contrived to construct a mug which was both suitable for its consumption of grog and sufficiently robust to survive its enthusiasm.
+
+For the present, Elizabeth was content to have the fish.
+
+# Chapter VII — The Doctor and the Octopus
+
+*Derby, October 1795*
+
+![The Examination of a Snail](images/blackwater/plates/05-Chapter-IV-The-Doctor-and-the-Octopus.jpg){.plate}
+
+The physician whom Elizabeth Blackwater had come to consult possessed a remarkably large number of interests, only one of which appeared to be medicine.
+
+He received her in a room containing books, instruments, shells, several ingenious models, and a chair upon which an object with an alarming resemblance to a human larynx had been placed.
+
+“Please sit,” he said.
+
+Elizabeth examined the chair.
+
+“Will it mind?”
+
+“Ah. Forgive me.”
+
+He moved the object.
+
+“An experiment in speech.”
+
+“Successful?”
+
+“It has produced something resembling a vowel.”
+
+“What did it attempt to say?”
+
+“That is among the difficulties.”
+
+Elizabeth liked him immediately.
+
+She had come about an ache in her shoulder, acquired during a disagreement with a hatch. He examined it, prescribed rest, and appeared to recognise the impracticality of his own advice before she had an opportunity to explain.
+
+“Have you been long at sea?”
+
+“Long enough to have acquired a number of aches.”
+
+“Then perhaps you have seen things which my other patients have not.”
+
+“That seems probable.”
+
+“Would you mind describing some of them?”
+
+The shoulder ceased to be of interest to either of them.
+
+* * *
+
+A fossil lay on the table between them. The doctor explained that it was the remains of a creature which had lived before the beginning of any history known to man.
+
+“Before the Flood?”
+
+“Possibly before several.”
+
+“Did it know?”
+
+“The creature?”
+
+“Yes.”
+
+He considered the question.
+
+“I doubt it.”
+
+“Then we appear to have the advantage of it.”
+
+“The advantage of being able to enquire.”
+
+“And the disadvantage of being obliged to.”
+
+The doctor chuckled.
+
+He was an expansive man, both in person and in thought. His ideas seemed to inhabit his rooms rather as his instruments did: some carefully arranged, some quite plainly awaiting repair, and some occupying places whose suitability he had not yet established.
+
+“Do you suppose,” he asked, “that all creatures might ultimately descend from a common ancestor?”
+
+“Have you met Captain Barnacle?”
+
+“I have not.”
+
+“Then you have yet to examine the strongest evidence.”
+
+The doctor laughed so heartily that Elizabeth was briefly concerned for his health.
+
+He showed her a drawer of shells. Among them was one of an unusual coloration, which he had acquired from a traveller. Elizabeth recognised a similar shell from the coast of Portugal, and described the animal she had once found within it.
+
+“Have you observed many living molluscs?” he asked.
+
+“Some with shells. Some without.”
+
+“Ah. The cephalopods.”
+
+“I know an octopus.”
+
+“Indeed?”
+
+“An Atlantic one.”
+
+“He must have been a considerable specimen.”
+
+“He is.”
+
+The doctor looked delighted.
+
+“Have you observed signs of intelligence?”
+
+“He cheated at cards.”
+
+The delight was gradually replaced by something more complicated.
+
+“Did you say cards?”
+
+“Yes.”
+
+“An octopus?”
+
+“Yes.”
+
+“At what game?”
+
+“I should be reluctant to expose the extent of his accomplishments.”
+
+The physician stood up, walked to the window, and returned.
+
+“Do you understand, Miss Blackwater, the importance of the observation you have just made?”
+
+“Yes. I no longer play cards with him.”
+
+He sat back down.
+
+“Have you made a written account?”
+
+“I have kept the account of my losses.”
+
+He was silent for a moment.
+
+Then he asked whether she had considered that intelligence might not depend upon the shape of the creature possessing it.
+
+Elizabeth said that this had long been her opinion, particularly after several years in the company of merchant captains.
+
+* * *
+
+There was a snail in a little glass vessel. The doctor took it out and placed it on a leaf. They watched it slowly extend its little tentacles.
+
+Elizabeth asked whether it was thinking.
+
+“I cannot establish that it is not.”
+
+“Nor can you establish that it is.”
+
+“Precisely.”
+
+“Then perhaps we should refrain from disturbing it.”
+
+The doctor looked at her.
+
+“You have a considerable sympathy for animals.”
+
+“I have a considerable sympathy for anything obliged to endure unnecessary examination.”
+
+He sat beside her. After a while the snail began to move. Each watched its deliberate progress.
+
+“Consider,” he said, “the great difficulty of drawing a boundary around intelligence.”
+
+Elizabeth watched the snail leave a shining line behind it.
+
+“Perhaps we are too fond of drawing boundaries.”
+
+The doctor rested his chin upon his hand.
+
+“Indeed,” he said. “The natural world appears to have very little respect for our arrangements.”
+
+“Neither does the sea.”
+
+They remained silent until the snail had reached the other side of the leaf.
+
+* * *
+
+At the end of her visit he gave Elizabeth a small volume from his desk.
+
+“Something to occupy you while your shoulder recovers.”
+
+“How much do I owe you?”
+
+“Nothing. I have been rather better entertained than usual.”
+
+“Then you ought to pay me.”
+
+“Indeed.”
+
+He took the book back, opened it, and wrote a short inscription. Elizabeth read it on her way to the door.
+
+*To E. B., whose observations I should very much like to verify.*
+
+She tucked the volume under her arm.
+
+“If you encounter that octopus again,” he called after her, “I should be most grateful for an introduction.”
+
+Elizabeth promised to convey the request.
+
+* * *
+
+Twenty-five years later the Kraken found the book lying open on the counter of the Tipsy Tentacle.
+
+“Was he a good doctor?”
+
+“Very.”
+
+“Did you ever tell him about me?”
+
+“A little.”
+
+“Did you mention the cards?”
+
+“Only briefly.”
+
+The Kraken withdrew a tentacle which had been resting beside the counter's open drawer.
+
+“Do you suppose there is a common ancestor of all living creatures?” Bess asked.
+
+He considered the question.
+
+“I should like to meet him.”
+
+“Why?”
+
+“To ask him why he didn't give me pockets.”
+
+Bess looked at the tentacle, and then at the drawer.
+
+She shut it.
+
+It was a small precaution, but one which she had learnt through experience.
+
+# Chapter VIII — The Island of Unnecessary Things
+
+*Somewhere in the North Atlantic, June 1798*
+
+![The Silver Thimble](images/blackwater/plates/06-Chapter-V-The-Island-of-Unnecessary-Things.jpg){.plate}
+
+On the fourth morning without wind, the island appeared.
+
+This was not particularly remarkable in itself. What troubled Elizabeth was that there had been no island there the previous evening, although at the time she had been looking directly at the place where it now stood.
+
+Captain Barnacle declared that it had probably been obscured by mist.
+
+There had been no mist.
+
+Professor Arrr consulted the chart. The chart contained nothing but a small and insufficiently convincing expanse of water.
+
+“Perhaps it is new,” suggested Barnacle.
+
+“Geologically?” asked the Professor.
+
+“Otherwise.”
+
+The island was low, green, and possessed a little beach on which something glittered in the sunlight. There was a stream, and behind it the outline of a cottage.
+
+They lowered a boat.
+
+* * *
+
+A clock stood in the shallows, upright despite the movement of the water.
+
+Elizabeth waded past it. Its pendulum was moving, although she could hear no ticking.
+
+There was a quantity of broken crockery upon the beach. There were shoes, umbrellas, books whose pages had separated from their bindings and, inexplicably, the brass door-knocker from a house which Elizabeth had never visited but recognised with considerable certainty.
+
+Barnacle picked up a hat.
+
+“Ah!”
+
+It appeared to be his own.
+
+“Didn't you lose that in Bristol?” Elizabeth asked.
+
+“That's what I was told.”
+
+He put it on.
+
+The beach stretched beyond a little headland. As they followed it they found a violin with three strings, a remarkably fine pair of boots, and an anchor so small that it could have belonged only to a vessel which had no particular intention of remaining where she was put.
+
+A path led upwards to the cottage.
+
+Its door was open.
+
+Inside, an elderly woman sat by a window. She was winding wool from a skein into a ball.
+
+“Good morning,” said Elizabeth.
+
+“Depends.”
+
+“On what?”
+
+“What you came for.”
+
+“Water.”
+
+The woman indicated a jug.
+
+“Other things, too, perhaps?”
+
+“I don't know.”
+
+“Then have a look.”
+
+The cottage contained shelves upon which stood thousands of boxes. Some were no larger than a snuffbox. Others would have required two men to carry them.
+
+*Aspirations which became inconvenient.*
+
+*Arguments abandoned shortly before their conclusion.*
+
+*Apologies postponed indefinitely.*
+
+Barnacle reached towards the latter shelf.
+
+“Not that one,” said the woman.
+
+“Why?”
+
+“It isn't yours.”
+
+He removed his hand.
+
+The Professor discovered a drawer containing several equations. He made to inspect them.
+
+“Those were never finished,” the woman said.
+
+“I might be able to finish them.”
+
+“You might.”
+
+He closed the drawer. Something in her manner persuaded him that he would have neither the time nor the inclination to undertake the enterprise.
+
+Elizabeth saw a shelf containing objects which did not, at first, appear closely related to one another: a wedding ring, a wooden spoon, a bootlace, a child's glove, a teaspoon. Each had its own little box.
+
+“Who brings these here?” she asked.
+
+“Nobody.”
+
+“How do they arrive?”
+
+“They're left behind.”
+
+The woman continued winding her wool.
+
+“There's a difference.”
+
+* * *
+
+Barnacle had discovered a box with his name upon it.
+
+He opened it.
+
+Inside was a letter.
+
+Elizabeth watched his face. It altered perceptibly, though so briefly that she could almost believe she had imagined the alteration.
+
+He closed the box.
+
+“Nothing of consequence.”
+
+He put it back on the shelf.
+
+The woman looked up.
+
+“You may take it.”
+
+Barnacle shook his head.
+
+“No.”
+
+He proceeded to the door.
+
+There he stopped.
+
+“Will it always be here?”
+
+“Possibly.”
+
+He nodded, and went outside.
+
+Elizabeth found her own box on a lower shelf. The lid bore her name in a hand which she could not place.
+
+She lifted it.
+
+There were a few flowers, perfectly dry, still bound with a piece of ribbon; two small stockings of the sort knitted for a child; and a silver thimble.
+
+She touched the thimble.
+
+For several moments she did not move.
+
+“Who decides that something is unnecessary?” she asked.
+
+The woman set down her wool.
+
+“No one, necessarily.”
+
+“Yet here it is.”
+
+“Sometimes we merely learn to live without it.”
+
+Elizabeth looked at the tiny stockings.
+
+The woman did not speak again.
+
+Eventually Elizabeth closed the lid, but she did not return the box to precisely the position in which she had found it.
+
+* * *
+
+They left with fresh water and very little else. On the beach Barnacle suggested that they take the little anchor.
+
+“What for?” asked the Professor.
+
+Barnacle considered it.
+
+He looked at the sea.
+
+“Nothing in particular.”
+
+They left it where it lay.
+
+The boat carried them back to the ship. They raised the water casks and secured them. Soon afterwards the wind came up, and the Professor ordered the sails set.
+
+By evening the island could no longer be seen. By the following morning the Professor, now in possession of several observations, was unable to establish that it had ever been there.
+
+Barnacle listened to his explanation.
+
+“Have you considered the water?” he asked.
+
+“The water?”
+
+“Where did we get it?”
+
+The Professor looked at the casks.
+
+He made a small correction to his notes.
+
+* * *
+
+Some days later Elizabeth sat below deck repairing a tear in her coat.
+
+She reached into her sewing basket for a thimble.
+
+The one she usually employed was made of brass.
+
+This one was silver.
+
+She turned it over.
+
+Nothing was engraved upon it. It fitted her finger perfectly.
+
+She looked at it for a while, at the fine needle already threaded in her other hand, and at the distance between herself and the island.
+
+Then she put it on, and finished repairing her coat.
+
+# Chapter IX — The Business of Being Amused
+
+*Bristol, November 1799*
+
+![The Bristol Experiment](images/blackwater/plates/plate-Chapter-IX-The-Bristol-Experiment.jpg){.plate}
+
+The following report was prepared by Quartermaster Peck at the express request of Elizabeth Blackwater. It was intended for the private use of the owners of the *Arrrbitrary*, but was afterwards employed by Captain Barnacle to settle an entirely different argument.
+
+### Statement of the matter
+
+A sum of two guineas having been advanced to the captain for the purchase of necessaries while in Bristol, he returned with no necessaries, one guinea, and a most extraordinary degree of good humour.
+
+In consequence of the proprietor's desire for particulars, the captain and I returned to the house at which the said guinea had been expended.
+
+It was not a public house.
+
+### Examination of the premises
+
+We found a gentleman from Penzance, considerably younger than the captain and in possession of a particularly enthusiastic manner, attending to several articles of philosophical apparatus.
+
+He explained that the air in which we live is by no means the only kind of air to be found, and that certain other kinds may produce surprising effects when breathed.
+
+The captain affirmed that he could testify to the truth of this.
+
+The gentleman asked whether any unusual consequences had followed the captain's earlier visit.
+
+“Not in me,” said the captain.
+
+He was not entirely correct in this respect. Three of the crew had received forgiveness for offences which, on the preceding afternoon, the captain had intended to punish with considerable severity. The following morning he remembered neither the offences nor the forgiveness, but was agreeably persuaded that both had taken place.
+
+The proprietor asked the gentleman what he expected to learn from his investigations.
+
+“Whether certain sorts of air might relieve suffering.”
+
+“Have you found that they do?”
+
+“In certain circumstances.”
+
+“Then you are not merely in the business of amusing captains?”
+
+He assured her that this was not his principal object.
+
+### A conversation concerning evidence
+
+The proprietor: What do you do when somebody tells you that he has experienced an extraordinary sensation?
+
+The gentleman: Ask him to describe it.
+
+The proprietor: Do you believe him?
+
+The gentleman: I believe that he has experienced something.
+
+The proprietor: What is the distinction?
+
+The gentleman: I am not yet obliged to believe everything he says about it.
+
+The captain: I should like to make a contribution.
+
+The proprietor: You already have.
+
+The gentleman was amused. He explained that it was difficult to describe in ordinary terms sensations for which ordinary experience had furnished no satisfactory words. He had been collecting the accounts of a number of persons, whose observations were not always in agreement.
+
+The captain asserted that on the previous day he had understood the whole universe.
+
+“What part?” asked the proprietor.
+
+“All of it.”
+
+“Could you write it down?”
+
+“It wouldn't fit on the paper.”
+
+The gentleman appeared to regard this answer as less conclusive than the captain did.
+
+The proprietor offered him a seat at dinner if he cared to see how the captain described certain equally extraordinary phenomena after a meal composed entirely of ordinary victuals.
+
+### Dinner
+
+We entertained the gentleman at a small establishment near the river.
+
+There was also present a man who made books and was much interested in the relation between sensation and imagination. I understood that the two gentlemen were friends, though their friendship appeared to consist partly in contradicting one another in long and affectionate sentences.
+
+The proprietor told them of an island which she had once visited and which was absent from every chart she had subsequently consulted.
+
+The young gentleman asked where it was.
+
+The proprietor said she did not know.
+
+The gentleman who made books asked what she had found there.
+
+“Things which people had given up.”
+
+“What things?”
+
+“Ordinary ones, mostly.”
+
+“Do you suppose the island was a dream?”
+
+“No.”
+
+“Why?”
+
+“Because I have a silver thimble.”
+
+She produced the object. The young gentleman examined it carefully, then returned it.
+
+“It would be possible,” he said, “to dream of the island and acquire the thimble elsewhere.”
+
+“Quite.”
+
+“Or to visit an island and misunderstand what you saw there.”
+
+“Also quite.”
+
+He asked what conclusion she had reached.
+
+“I have a thimble which fits me.”
+
+She resumed her dinner.
+
+The captain, who had been listening, declared that if Professor Arrr had been present he could have supplied a mathematical explanation of the island. The proprietor observed that this would have been an additional difficulty, since they should then have had to find an explanation of the mathematics.
+
+### Conclusion of accounts
+
+The guinea was not returned. The young gentleman would not hear of taking payment for the captain's amusement, but the captain had, in fact, expended the money upon an unsolicited contribution to the gentleman's researches.
+
+The proprietor enquired of him whether he had made the contribution while in the state of intellectual enlightenment which he had described.
+
+“No. Afterwards.”
+
+“Then I suppose we must allow it.”
+
+The proprietor entered the guinea as a contribution to philosophical inquiries.
+
+### Postscript, in the proprietor's hand
+
+The foregoing report is substantially correct. I remain uncertain whether the captain understood the universe, but he did understand the young man's genuine desire to be useful.
+
+I have encountered a great many people who wished to relieve suffering, and a smaller number willing to endure the inconvenience of discovering whether they had succeeded. This gentleman belonged to the latter class.
+
+I have therefore allowed the guinea.
+
+I shall not allow another.
+
+### Second postscript, in the captain's hand
+
+The proprietor has neglected to mention that she laughed more at dinner than any other person there.
+
+I have entered this as evidence.
+
+### Third postscript, in the proprietor's hand
+
+It is the first thing you have entered.
+
+# Chapter X — The Harbour Without a Name
+
+*The Atlantic coast, September 1801*
+
+![The Harbour Without a Name](images/blackwater/plates/plate-Chapter-X-The-Harbour-Without-a-Name.jpg){.plate}
+
+It began with the disappearance of a word.
+
+Seamus was making a small repair to the ship's boat and asked Peck if he would fetch the thing with which one secured the loose end of a rope.
+
+“Which thing?”
+
+“The thing.”
+
+Peck suggested several things. None was the thing.
+
+Seamus made a little drawing. Peck went away and returned with the correct implement.
+
+“What did you call it?” Seamus asked.
+
+Peck looked down at it.
+
+“I didn't.”
+
+They had put into a pleasant little harbour to await a change in the weather. It was not on Elizabeth's chart, though a rather similar indentation in the coast lay several miles to the south. The houses were white, the water green, and the harbourmaster wore a yellow waistcoat.
+
+He was very glad to see them.
+
+Elizabeth asked the name of the port.
+
+The harbourmaster took off his hat, scratched his head, and showed her where to put the ship.
+
+She assumed that he had not understood the question.
+
+By evening the cook had forgotten the word for salt. Barnacle could no longer introduce himself, which proved to be a positive advantage to his social life. A woman in the market sold Elizabeth some tomatoes without being able to tell her their name, her own name, or the denomination of the coins for which she exchanged them.
+
+The interesting thing was that none of these omissions appeared to cause the inhabitants the slightest distress.
+
+They went about their business. A man held a ladder for a boy. Two women carried a basket between them. A dog ran noisily after a horse and was rebuked by the horse's owner in a language which consisted of several gestures and an exceptionally expressive noise.
+
+Elizabeth bought bread.
+
+In the evening she opened her ledger and discovered that she could no longer recall the word which belonged beneath the column of figures.
+
+She could add the figures.
+
+She could not tell anybody what she had added.
+
+* * *
+
+The next day the harbourmaster came aboard.
+
+He was still wearing the yellow waistcoat. He examined the ship with obvious admiration and indicated, by pointing to his chest and then towards the shore, that he had something to show them.
+
+Elizabeth followed him.
+
+He led her to a small building at the head of the harbour. Its door was open. Within were shelves containing books, every one of which was blank.
+
+The harbourmaster took one down and opened it.
+
+Elizabeth understood.
+
+She took her little notebook from her coat and opened it for him.
+
+The pages were not blank. There were numbers, the suggestion of a crude drawing of a seabird, a few strokes which might have been letters, and the imprint of an earlier entry which had been written rather too firmly.
+
+She ran her thumb over the imprint.
+
+She knew what she had written there. She knew the circumstances in which she had written it, the face of the person who had stood beside her, and the smell of the coal fire in the room.
+
+She could not read it.
+
+She looked up at the harbourmaster.
+
+He smiled, not sadly.
+
+Outside in the street a small girl was learning to walk. Her mother held out her hands. The girl took two steps, fell, laughed, and tried again.
+
+Elizabeth sat beside the harbourmaster for a long time.
+
+At last he showed her another book.
+
+It contained a picture of a ship.
+
+She was pleased to see it, though the ship was not hers. On the next page were two ships, one with a single sail and one with three. There were drawings of baskets, houses, people, nets, gulls, and the various stages in the building of a boat.
+
+The final page contained a drawing of an empty harbour.
+
+The harbourmaster pointed to it.
+
+Then he pointed out of the window.
+
+She understood that he would like to have a picture of the place before the next ship arrived.
+
+Together they went down to the quay. Elizabeth drew the harbour as accurately as she could, from the green water to the small white house at the end of the pier. She drew the man in his yellow waistcoat.
+
+He clapped his hands.
+
+She gave him the picture.
+
+* * *
+
+In the afternoon she met Barnacle on the quay.
+
+He had lost the entire vocabulary by which he usually described his importance. Nevertheless, he was assisting two men in repairing a large fishing net. He had become quite proficient at the task and, without the need to offer explanations, was noticeably more effective than usual.
+
+When he saw Elizabeth, he raised a hand.
+
+She smiled.
+
+It was time to go.
+
+They took aboard bread, water, and a small jar of preserves. Elizabeth paid with the coins which the shopkeeper indicated. They shook hands with several people.
+
+At the last moment the girl who had been learning to walk came down to the water with her mother. She waved.
+
+Elizabeth waved back.
+
+The harbourmaster stood at the end of the pier until the ship was no more than a speck beneath the afternoon sun.
+
+The first word Elizabeth recovered was *sea*.
+
+It came to her suddenly, and she said it aloud.
+
+Peck, standing nearby, repeated it. He laughed.
+
+The second word was *home*, which she said rather more quietly.
+
+By sunset their vocabulary had returned. Seamus described the missing implement with considerable satisfaction. Barnacle stood upon the deck and introduced himself to everyone in turn.
+
+Professor Arrr, who had spent the visit making marks on the back of a paper, showed Elizabeth a series of symbols which, he explained, could be interpreted as mathematical expressions even in the absence of any agreed names for their component parts.
+
+“Can you say what they mean?”
+
+“Now I can.”
+
+“Could you before?”
+
+“I could manipulate them.”
+
+She gave him an apple.
+
+* * *
+
+They searched for the port on several occasions afterwards.
+
+They found the similar indentation shown on the chart. They found one rather ugly fishing village, and a rocky bay in which no ship of their size could safely anchor.
+
+They did not find the little white houses.
+
+In due course Elizabeth's notebook was again filled with letters and numbers. On one of its pages she drew a man in a yellow waistcoat.
+
+Underneath she intended to write his name.
+
+She left the space empty.
+
+There was nothing wrong with the drawing.
+
+# Chapter XI — An Account of the Stars
+
+*Slough, October 1802*
+
+![At the Telescope](images/blackwater/plates/plate-Chapter-XI-The-Woman-Astronomer.jpg){.plate}
+
+The astronomical instrument which Elizabeth had come to see was so large that she initially mistook it for a building.
+
+She had been accustomed to instruments which could be taken apart, packed in straw, and carried from one place to another. The construction before her was an intersection of carpentry, ironwork, ingenuity, and what appeared to be a profound dissatisfaction with the unaided human eye.
+
+A little woman came out of the house.
+
+“Are you lost?”
+
+“Not especially.”
+
+“Then you must be here about the instrument.”
+
+Elizabeth owned to it.
+
+The woman was rather brisk. She had a great deal of work to do before darkness and wanted to know whether Elizabeth had come merely to express admiration, in which case there was an excellent view of the apparatus from the garden.
+
+Elizabeth explained that she was interested in the use of observations for establishing position at sea.
+
+“Do you command a ship?”
+
+“Occasionally.”
+
+“Do you observe?”
+
+“When the clouds permit.”
+
+“Ah. You will understand.”
+
+She took Elizabeth inside.
+
+* * *
+
+Every available surface within the room seemed to be occupied by sheets of paper. On several of them columns of figures had been carefully written. A man sitting near the window was completing an entry in a book.
+
+He spoke with an accent sufficiently familiar to Elizabeth from her dealings with merchants on the Continent.
+
+His sister handed him a sheet.
+
+“No. Look here.”
+
+He looked.
+
+“Ah.”
+
+He made a correction.
+
+Elizabeth examined the other sheets. There were columns of figures, an occasional drawing, and an unexpectedly large number of alterations made in the same small hand.
+
+“Are those observations of your own?” she asked.
+
+“Some belong to my brother. Those are mine.”
+
+She indicated a different book.
+
+In it were several observations of what had at first appeared to be a small ill-defined object in the heavens. A succession of observations had established that the object moved with respect to the neighbouring stars.
+
+“You found it?”
+
+“Yes. A comet. I've had the pleasure of finding more than one.”
+
+Elizabeth examined the entries. She understood from her own observations at sea the difficulty of locating a thing when one could not expect to find it in precisely the place where it had last been seen.
+
+“How did you first know it was a comet?”
+
+“I didn't. I went back to look.”
+
+Her brother, who had been listening, remarked upon the general inconvenience of clouds.
+
+His sister collected the sheets.
+
+“Then we had better not waste the fine evening.”
+
+The man asked Elizabeth what instruments she used. She described the sextant, the difficulty of obtaining a satisfactory horizon in certain weather, and some disagreements which she had had with people who believed that additional decimal places necessarily bestowed additional accuracy upon an observation.
+
+He laughed.
+
+They spent a little while discussing the relation between the accuracy of an instrument and the accuracy of the person who used it.
+
+The sister rose.
+
+“We ought to begin.”
+
+* * *
+
+The evening was cold.
+
+The sister showed Elizabeth a smaller instrument which she herself employed. It was a handsome affair, capable of being moved through the heavens in a most agreeable manner.
+
+When the first stars appeared, Elizabeth was given a place from which she could look.
+
+There was nothing which she recognised.
+
+She had expected that the familiarity of the stars would be enhanced by magnification, but the point of the instrument seemed to be that it disclosed things which had not been visible before.
+
+“Slowly,” said the woman.
+
+She guided the instrument.
+
+A little patch of light came into view. Elizabeth tried to see the separate points of which she imagined it to be composed. They were very beautiful.
+
+“Can you tell how far away they are?”
+
+“Not nearly so well as we should like.”
+
+Elizabeth looked again.
+
+It had often occurred to her, in the middle of an ocean, that her little ship was an insignificant thing. It had not occurred to her that the ocean itself might be scarcely worthy of attention.
+
+For a moment she felt something quite like vertigo.
+
+“Are all of them suns?”
+
+“Many, I think.”
+
+“And do they have worlds?”
+
+“Perhaps.”
+
+The woman smiled.
+
+“Do not let my brother hear you ask him that question just before supper.”
+
+* * *
+
+The work continued long after Elizabeth thought it ought to have been stopped upon grounds of temperature.
+
+The astronomer called out observations. His sister wrote them. A heavy cloud passed overhead; for some minutes the two waited in silence, the man's face turned upwards and his sister's pen poised above the paper.
+
+Then the cloud moved away.
+
+They resumed.
+
+Elizabeth was permitted to help with the writing. She was twice corrected. Neither correction was accompanied by an apology, and she was very glad of it.
+
+Towards the end of the evening the woman took charge of the smaller instrument herself and instructed Elizabeth to read an entry from her own book. Elizabeth had scarcely finished before the woman moved the instrument.
+
+“Here it is.”
+
+Elizabeth was permitted to look.
+
+She saw the fine point of light they had been seeking and another, fainter one very close to it. She was sure that the latter was not there.
+
+“Are you looking directly at it?” the woman asked.
+
+“Yes.”
+
+“Then look a little to one side.”
+
+Elizabeth did so. There it was.
+
+“How extraordinary.”
+
+“It doesn't seem to mind which way you look, but your eye does.”
+
+She recorded the observation, then asked Elizabeth to repeat it with her. By the time they went inside, Elizabeth was able to see the faint star without having it pointed out.
+
+The woman brought her a cup of something hot. On the table lay several sheets from the woman's work on a catalogue of stars; she explained that it had been necessary to reconcile observations scattered through a very large number of pages.
+
+“Who undertook that?”
+
+“I did.”
+
+Elizabeth understood the magnitude of the task rather better than she understood the magnitude of the instrument in the garden.
+
+They drank in silence.
+
+The gentleman came in and enquired what had detained them.
+
+“Cold feet,” said his sister.
+
+He appeared to understand that a further enquiry would be a mistake.
+
+* * *
+
+When Elizabeth returned to the *Arrrbitrary*, the captain was delighted to hear that she had been looking at the heavens through a very large telescope.
+
+“Did you see anything remarkable?”
+
+“Quite a lot.”
+
+“Anything which might be of interest to a seaman?”
+
+“Everything.”
+
+“Can you tell me where the ship is?”
+
+She looked at the shore, the church tower, and the quay. A man was standing beside them selling eels.
+
+“Yes.”
+
+The captain was pleased.
+
+That night Elizabeth stood at the rail. Around her the stars were the same stars which she had seen during her childhood, though it seemed to her that there were now considerably more of them.
+
+She thought about the woman who had swept the heavens in search of comets, and about the faint star which became visible when she ceased to look directly at it.
+
+The following morning Elizabeth requested that Peck take particular care to identify, in the ship's accounts, the person who had actually performed any task for which a reward was due.
+
+Peck asked whether the captain had complained.
+
+“No.”
+
+He made the alteration.
+
+Elizabeth went on deck.
+
+She had acquired no new instrument, and she had brought home no object. But on a clear evening she found that the sky required rather more of her attention than it had before.
+
+# Chapter XII — Extracts from the Log of the Arrrbitrary
+
+*August 1804*
+
+![The Other Vessel](images/blackwater/plates/07-Chapter-VI-The-Duplicate-Ship.jpg){.plate}
+
+*The following entries are reproduced from a surviving portion of the log of the Arrrbitrary. The shorter observations in italics are written in Elizabeth Blackwater's hand. No attempt has been made to reconcile the two accounts.*
+
+### 12 August
+
+Departed Falmouth with satisfactory stores, crew in reasonable spirits, and every prospect of a swift passage to Lisbon.
+
+*Madeira.*
+
+### 13 August
+
+A small dispute with Miss Blackwater concerning our destination. She has produced a document signed by myself, in which Madeira is specified.
+
+I have explained that a captain's responsibility extends beyond the mere execution of documentary instructions.
+
+*Madeira is also where the cargo is to be delivered.*
+
+Latterly we have been accompanied by a goat. The explanation offered by the carpenter is unsatisfactory.
+
+### 14 August
+
+The goat has been given the name Admiral by the men. I have objected on grounds of naval propriety.
+
+The goat has eaten a portion of my hat.
+
+*The goat was included in the stores. Its name is not entered against the stores.*
+
+### 15 August
+
+A cat had been observed in the forward part of the ship. No entry in the manifest.
+
+Have questioned Quartermaster Peck, who was able to report that there is one cat and, apparently, a small number of subsidiary cats.
+
+*Four kittens.*
+
+It would appear that five animals have been received aboard without documentary evidence of their admission.
+
+*Six, counting the Admiral.*
+
+### 17 August
+
+Good weather. Professor Arrr has conducted a series of experiments concerning the effect of the ship's motion upon the accuracy of a pendulum.
+
+Results unsatisfactory.
+
+I have suggested that the experiments be repeated when the ship is motionless.
+
+*The professor has responded by suggesting that the captain be motionless.*
+
+### 19 August
+
+Wind increasing. Have issued orders to shorten sail.
+
+An argument with Miss Blackwater concerning the manner of our approach to the weather. She regards it as something toward which we should adopt a degree of caution.
+
+I regard it as a matter of no great consequence.
+
+*At six bells I was obliged to relieve the captain at the helm.*
+
+The Admiral appears to have taken possession of my cabin.
+
+*The goat was put there by the captain.*
+
+I shall enquire into the circumstances in the morning.
+
+### 20 August
+
+A somewhat disagreeable night, during which the sea acquired a number of characteristics with which I was previously unfamiliar.
+
+I am assured that the vessel is intact.
+
+*Two boats damaged. Pumped throughout the night. No lives lost. Captain remarkably helpful once relieved of command.*
+
+My second hat cannot be found.
+
+### 23 August
+
+Weather fair. Several of the men have been playing at guessing what they would most like for supper.
+
+No agreement reached.
+
+The cat has been seen entering the captain's cabin with considerable confidence.
+
+*I had little difficulty finding a corner for the kittens.*
+
+### 24 August
+
+At approximately four in the afternoon we observed a vessel under sail to the westward.
+
+The vessel bore a resemblance to the Arrrbitrary.
+
+Subsequent examination of the vessel revealed that it possessed the same number of masts, the same arrangement of rigging, a damaged boat in the same position, and a flag rather remarkably like our own.
+
+A goat was observed standing beside its mainmast.
+
+I requested that the Professor examine its position.
+
+He did so, following which he asked whether we were content with the position of our own vessel.
+
+I found the enquiry unnecessary.
+
+Miss Blackwater watched the vessel through her glass until it disappeared beyond the horizon. At one point a person of her appearance was observed on its quarterdeck using a glass directed towards ourselves.
+
+The whole observation was independently made by six members of the crew.
+
+*Seven.*
+
+The other vessel was observed to have a number of flags which, when correctly interpreted, appeared to request an explanation of our presence.
+
+I have entered the observation as made.
+
+*Let it stand.*
+
+### 25 August
+
+The Professor has spent much of the day attempting to ascertain the reliability of yesterday's observation.
+
+He has concluded that the probability of two vessels sharing all the characteristics which we recorded is very small.
+
+He refuses, however, to put a number to it.
+
+*An unusually reasonable conclusion.*
+
+### 27 August
+
+Land sighted. Miss Blackwater identifies it as Madeira.
+
+I recognise that our position is consistent with an intention to proceed to Madeira.
+
+Madeira has therefore been entered as our destination.
+
+*The original entry of 12 August has not been altered.*
+
+The Admiral has eaten the brim of the Professor's hat.
+
+### 28 August
+
+Arrived.
+
+Cargo delivered. Accounts settled, with the exception of a minor matter concerning damage to the captain's clothing.
+
+A customs official expressed surprise at the presence of the Admiral and requested that he be detained pending further enquiries.
+
+I was content for the enquiries to be extensive.
+
+*The requisite paperwork was completed and the animal returned before supper.*
+
+### 29 August
+
+The cat and four kittens have disappeared.
+
+I have requested a report as to the place and manner of their disembarkation.
+
+No one claims to have witnessed it.
+
+Miss Blackwater has asked me whether I require the report for any practical purpose.
+
+I have reminded her that the log is a record of what happens aboard the vessel, regardless of its practical purpose.
+
+*Agreed.*
+
+### 30 August
+
+The Professor has suggested that the observation of the 24th might be struck from the log, as its inclusion could be detrimental to the standing of the vessel.
+
+I have declined.
+
+I do not claim to understand the observation. Nevertheless, I made it.
+
+*Agreed.*
+
+Miss Blackwater has presented me with a new hat.
+
+I have thanked her.
+
+### 31 August
+
+The Admiral has eaten it.
+
+---
+
+# Chapter XIII — The Letter in the Coat
+
+*Scotland, February 1806*
+
+![The Letter in the Coat](images/blackwater/plates/plate-Chapter-XIII-The-Letter-in-the-Coat.jpg){.plate}
+
+The letter which Elizabeth's mother had given her was not the letter she wished to read.
+
+She had travelled north in winter, carrying with her a message from a neighbour whose handwriting she could scarcely recognise. It told her that her father was ill. It asked her to come if she could.
+
+There was a great deal of snow.
+
+For several days she sat inside coaches with strangers, some of whom remarked upon the inconvenience of the weather. She did not join in these conversations. She was becoming increasingly conscious of the fact that she had sufficient money to employ rather more horses than were available.
+
+She reached the house in the afternoon.
+
+The door was opened by Margaret.
+
+“Lizzie.”
+
+Elizabeth kissed her mother.
+
+“Am I in time?”
+
+Margaret took her coat.
+
+“He's sleeping.”
+
+In the kitchen there was the same table. One of her father's books lay open upon it, in a shaft of winter light. Elizabeth went upstairs.
+
+Archibald was awake.
+
+“Have you come far?”
+
+“Not very.”
+
+“Liar.”
+
+She sat beside him.
+
+He wished to know about the business. She told him about the *Arrrbitrary*, the cargo with which they had most recently returned from Madeira, and a small disagreement she was having with an insurer.
+
+“Has the captain learnt to keep accounts?”
+
+“No.”
+
+“Then I suppose he is still your captain.”
+
+“Yes.”
+
+Her father smiled.
+
+They talked until the light went out of the room. She told him some things which she had never written, and several things which she had written more than once without ever quite explaining them.
+
+He was particularly interested in the island on which she had discovered objects which people had abandoned.
+
+“Did you find anything that belonged to me?”
+
+“I shouldn't have known.”
+
+“Probably not.”
+
+He took her hand.
+
+“One accumulates a great many things, Lizzie.”
+
+She waited.
+
+“Some of them are people.”
+
+They sat together until Margaret arrived with a candle.
+
+* * *
+
+For the next few days Elizabeth found herself undertaking small tasks which were comforting chiefly because they were tasks.
+
+She fetched coal. She counted the money in a drawer. She repaired a hinge. She sat with her father while Margaret went to market. The two women spoke of money, of the old boat, of Duncan's daughter, and of a tree which had come down in the autumn.
+
+There were long periods in which they said nothing.
+
+One evening Margaret gave her a piece of material intended for mending the lining of Elizabeth's coat.
+
+“You still put things in the wrong pockets.”
+
+“I put things in a great many pockets.”
+
+“That isn't the same thing.”
+
+They sat on either side of the table. After a while Elizabeth took from the coat a letter which had been there so long that the wax had become worn against the cloth.
+
+Margaret recognised it.
+
+“You've still got it.”
+
+“Yes.”
+
+“Have you read it?”
+
+“No.”
+
+She looked at her mother.
+
+“Am I supposed to?”
+
+“If you like.”
+
+“Is it about Father?”
+
+“No.”
+
+“About yourself?”
+
+“Not especially.”
+
+Margaret placed her needle upon the table.
+
+“Read it.”
+
+Elizabeth opened the letter.
+
+It was not a letter in the usual sense. It was a list, in her mother's hand, of people to whom she could turn if she became stranded in different parts of the country. There was a widow in Plymouth, a boatbuilder in Hull, a woman who kept a shop near the docks in London, and several others, generally accompanied by a brief observation concerning their characters.
+
+Beside one of the names Margaret had written: *She knows what it is to have nowhere to go.*
+
+At the bottom was a sentence.
+
+*If none of these people will help you, come home.*
+
+Elizabeth read the list a second time.
+
+“Most of them must be dead by now.”
+
+“Some.”
+
+“Why didn't you tell me?”
+
+“You were going away.”
+
+Margaret picked up her needle.
+
+“I didn't want you to go away thinking that you couldn't manage.”
+
+Elizabeth folded the letter.
+
+She put it in the inside pocket, beside the compass.
+
+* * *
+
+Archibald died on a Monday morning.
+
+There was snow upon the sill. Elizabeth sat beside the bed for a while after Margaret had gone downstairs.
+
+She had imagined that at such a moment events would assume a significance commensurate with their importance. Instead, a cart passed in the street. Somebody dropped a piece of coal in the kitchen. She could hear a child crying in another house.
+
+The world continued with a great deal of business in hand.
+
+She went downstairs.
+
+Her mother was sitting at the table.
+
+Elizabeth sat beside her.
+
+After a while Margaret said that there was bread, and asked whether she should make some toast.
+
+Elizabeth said that would be nice.
+
+They ate it slowly.
+
+* * *
+
+In the weeks that followed, Elizabeth learnt more about her father than she had learnt in many years of listening to his explanations. The papers in his desk included accounts which he had not shown anybody, among them the amount paid by a widow for the use of a cottage he owned.
+
+The amount was less than the sum required for the cottage's maintenance.
+
+She examined the entries.
+
+Margaret looked over her shoulder.
+
+“He could afford it.”
+
+Elizabeth nodded.
+
+There was no reason to correct the arrangement. She entered the next quarter's payment at the same figure.
+
+She spent the remainder of the afternoon putting his papers in order.
+
+On the last shelf she found her own first notebook. The little drawings in it were still recognisable, though some of the entries were surprisingly bad accounts. The first four pages had been ruled in her father's hand.
+
+Beside one of her mistakes he had drawn a neat line.
+
+He had not erased the figure.
+
+She closed the notebook and placed it among the things which she would take back with her.
+
+Before leaving Scotland she went with Margaret to the shop. They bought some things which were wanted in the house, a pair of stockings, and a piece of very good cheese.
+
+At the kitchen table Margaret cut the cheese with the little dagger Elizabeth had carried for so many years.
+
+“Still sharp,” she said.
+
+“Yes.”
+
+Elizabeth stayed another night.
+
+Her ship could wait. The cheese was excellent.
+
+# Chapter XIV — An Eligible Misunderstanding
+
+*Southampton, October 1807*
+
+![An Eligible Misunderstanding](images/blackwater/plates/plate-Chapter-XIV-An-Eligible-Misunderstanding.jpg){.plate}
+
+The occasion was an evening party to which Captain Barnacle had been invited under circumstances which Elizabeth had not been able to establish.
+
+The invitation was addressed to Captain Barnacle and Lady.
+
+There was considerable discussion aboard the *Arrrbitrary* concerning the identity of the lady.
+
+Barnacle regarded the question as a matter of no importance. Peck suggested that it might be an error in the address. Seamus said that if the captain had acquired a lady without notifying the crew, it seemed positively unkind of him not to have introduced her.
+
+Elizabeth eventually agreed to accompany him.
+
+The captain dressed magnificently. Elizabeth dressed well.
+
+They arrived.
+
+Their hostess greeted them with that particular enthusiasm which follows the discovery of a new captain in a town containing a great many captains whom one has already met.
+
+“Mrs Barnacle!”
+
+Elizabeth looked at the captain.
+
+He took an extremely deep breath.
+
+“She is my business partner.”
+
+The hostess was obliged to reconsider a number of things at once.
+
+“How interesting!”
+
+“Frequently,” Elizabeth agreed.
+
+The captain was immediately captured by three gentlemen who wished to discuss the war. Elizabeth was conveyed to a group of ladies near the fireplace where the conversation concerned the prospect of a young woman's marriage.
+
+The young woman in question was present. She appeared to have very little to contribute to the discussion of her prospects.
+
+“What does the gentleman do?” Elizabeth asked.
+
+“An estate,” said one of the ladies.
+
+“Does he manage it?”
+
+“He has a steward.”
+
+“And what does she propose to do?”
+
+“Why, marry him.”
+
+The girl turned her fan over in her lap.
+
+Elizabeth was about to say something which would probably have deprived the hostess of the pleasure of inviting her a second time when a woman seated nearby put down her fan.
+
+“Perhaps Miss Blackwater is interested in the question of occupation after marriage,” she said.
+
+“I am interested in the question of occupation before, during, and after a great many things.”
+
+The woman smiled.
+
+“I have a brother at sea. I am acquainted with the difficulty of discovering what a person does merely by asking what he is.”
+
+They were introduced.
+
+Her name was Jane.
+
+* * *
+
+The evening developed in a manner not wholly agreeable to its hostess.
+
+The captain had been asked to describe his property and had described the *Arrrbitrary* in such affectionate terms that several listeners supposed him to be referring to a country house. One of them asked how many rooms it contained.
+
+“Not enough,” he said.
+
+A gentleman who wished to establish the captain's prospects of obtaining a title inquired whether he had any connexion with the Admiralty.
+
+“Not at present.”
+
+This reply produced a quite unreasonable degree of optimism.
+
+As Elizabeth laughed, Jane asked how long she had known him.
+
+“Seventeen years, more or less.”
+
+“And you have never married?”
+
+“No.”
+
+“Either of you?”
+
+“The captain has been married to a number of opinions.”
+
+“Are they still with him?”
+
+“Not the same ones.”
+
+Jane laughed.
+
+They walked towards a window. In the room behind them the girl whose marriage had been under discussion had been introduced to the prospective gentleman, who was explaining something to her.
+
+“Do you think she likes him?” Jane asked.
+
+“I think she is attempting to hear what he says.”
+
+“Perhaps she likes him sufficiently to endure that.”
+
+“Perhaps.”
+
+The gentleman continued.
+
+Elizabeth found it curious that almost every remark made concerning the girl's future had contained the word *comfortable*, while very few of the people making the remarks appeared to have noticed her discomfort.
+
+Jane watched the girl's face.
+
+“An unhappy marriage can be supported by a great many excellent recommendations.”
+
+“Is that a matter of observation?”
+
+“Sometimes. And sometimes of imagination, which has the convenience of permitting one to alter the circumstances.”
+
+Elizabeth looked at her.
+
+“Do you write?”
+
+“A little.”
+
+“About people?”
+
+“Very little else.”
+
+* * *
+
+An opportunity to alter the circumstances arose when a younger gentleman asked the girl to dance.
+
+The prospective husband turned away, offended that she had not first attended to his account of an improvement he was making to his stables.
+
+The girl hesitated.
+
+Jane rose.
+
+“Miss Blackwater,” she said, “will you show me the little compass you mentioned?”
+
+Elizabeth had mentioned no compass.
+
+Nevertheless she took it out of her pocket, and they contrived to occupy the prospective husband for several minutes discussing the question of whether a magnetic needle could be affected by his watch.
+
+The girl accepted the invitation to dance.
+
+She was considerably prettier when she was smiling.
+
+The captain, who had arrived to see what Elizabeth was doing, offered to demonstrate the use of the compass in navigating towards the refreshment table.
+
+He was stopped by a gentleman with an interest in naval affairs.
+
+Jane laughed again.
+
+“Are you always surrounded by people who wish to be elsewhere?”
+
+“Quite often.”
+
+“Then perhaps I ought to go to sea.”
+
+“Would you like it?”
+
+“I fear I should disappoint the sea.”
+
+The music began again.
+
+* * *
+
+Nothing was settled that evening. The girl's relations remained interested in the prospective husband. The prospective husband remained interested in his stables.
+
+When the younger gentleman came to take leave, the girl asked him if there would be another dance before supper.
+
+Her aunt remarked that Mr —— had expressed a wish to take her in to supper.
+
+“I know, Aunt.”
+
+The girl turned to the younger man.
+
+“Shall we?”
+
+He offered her his arm.
+
+Elizabeth found herself rather more pleased by this small act than she had been by their earlier intervention. Jane, who had said nothing, watched the couple join the company.
+
+Jane stood beside Elizabeth as the company began to depart.
+
+“I have enjoyed meeting you.”
+
+“And I, you.”
+
+“You have a remarkably unusual occupation.”
+
+“Compared to what?”
+
+“Most people's ideas of what you ought to be doing.”
+
+Elizabeth smiled.
+
+They parted.
+
+On the way back to the ship, Barnacle was much pleased with the evening.
+
+“I believe I have made a number of valuable connexions.”
+
+“Have you?”
+
+“One gentleman has invited me to visit his estate.”
+
+“Does he know you own no land?”
+
+“He made no enquiry.”
+
+Elizabeth decided that it would be better to leave the gentleman in ignorance.
+
+At the gangplank she stopped and looked back towards the town.
+
+She thought about the girl, the gentleman and his stables, and the woman who had been watching them all.
+
+“What are you smiling at?” asked Barnacle.
+
+“An improvement in my understanding of commerce.”
+
+He was intrigued.
+
+“Of what kind?”
+
+“Some people appear to regard marriage as the purchase of a property, except that the property is expected to be grateful.”
+
+He considered this.
+
+“Is it not rather more like taking a share in a vessel?”
+
+Elizabeth looked at him.
+
+“Now that,” she said, “depends entirely upon who is permitted to take the helm.”
+
+He went aboard in some perplexity.
+
+She followed him, still smiling.
+
+# Chapter XV — A Small Property by the Water
+
+*Falmouth, May 1808*
+
+![The Tipsy Tentacle](images/blackwater/plates/plate-Chapter-XV-The-Tipsy-Tentacle.jpg){.plate}
+
+The public house which Elizabeth eventually purchased had a roof which leaked in three places, a chimney which smoked in four, and a cellar which the previous proprietor described as exceptionally dry.
+
+It was exceptionally dry when there was no water in it.
+
+The previous proprietor had lost interest in the business. Elizabeth could not altogether blame him. It stood near the quay, where customers could enjoy an excellent view of the weather to which they were shortly to be exposed.
+
+“Why are you selling?” she asked him.
+
+“Retirement.”
+
+“From what?”
+
+He looked at her.
+
+“Everything.”
+
+She understood.
+
+The upper room had an agreeable aspect towards the harbour. She stood by its window. The *Arrrbitrary* lay at anchor, behind a larger vessel and beside a boat whose owner was engaged in some work upon it.
+
+From the window she could see men arriving and departing. The quay made a curious distinction between them. Among those arriving there was perhaps a greater variety of expressions. Some were glad to be home, some were anxious to be elsewhere, and some were looking for people whose faces they could not see.
+
+She had been observing these expressions for years.
+
+“Will you take an offer?” she asked.
+
+The proprietor named a sum.
+
+She named a smaller one.
+
+They inspected the roof again.
+
+By afternoon they were in business.
+
+* * *
+
+The arrangements for her purchase astonished the captain.
+
+“You're giving up the sea?”
+
+“No.”
+
+“Then why have you bought a house?”
+
+“So that I shall have somewhere to be when I am not at sea.”
+
+“But the ship—”
+
+“Is a particularly bad place to be when I am not at sea.”
+
+The captain understood neither the sentiment nor the arithmetic.
+
+She explained that the new establishment would also afford the crew somewhere to eat, and that good meals would be available at reasonable rates.
+
+“Excellent!”
+
+She mentioned the rates.
+
+His enthusiasm was diminished.
+
+Seamus undertook to examine the roof. Peck counted the chairs, of which there were exactly twelve. Professor Arrr expressed an interest in the disposition of the tables, which he believed could be improved by the application of a geometrical principle.
+
+Elizabeth asked him how many people the new arrangement would accommodate.
+
+“Twenty-three.”
+
+“And how many chairs would they have?”
+
+“Twelve.”
+
+She decided to leave the tables where they were.
+
+The previous proprietor removed most of his belongings over the course of the week. At the end he presented Elizabeth with a key which was longer than any key she had previously seen.
+
+“Cellar,” he said.
+
+She tried it in the cellar door.
+
+It went in but would not turn.
+
+“Other cellar.”
+
+“There's another cellar?”
+
+He pointed towards a door at the back of the stone passage. He could offer no account of it beyond the observation that it was usually advisable to leave it shut.
+
+“What's behind it?”
+
+“Never been in.”
+
+“Then why have you given me the key?”
+
+“It's yours now.”
+
+The man went away.
+
+Elizabeth put the key on a nail.
+
+* * *
+
+The name of the house was the subject of much discussion. It had previously been named in honour of a gentleman who had never visited it. Barnacle proposed several names in honour of himself, all rejected.
+
+The matter was settled one evening when Elizabeth discovered the Kraken beside the quay.
+
+It was attempting to drink out of a small and quite unsuitable vessel which Peck had borrowed from the kitchen of the new establishment. The mug disappeared, emerged, and disappeared again. It was returned to the quay devoid of one handle and accompanied by an expression which Elizabeth interpreted as disappointment.
+
+“You'll have to have one of your own.”
+
+She asked Seamus to make it.
+
+The result was a substantial wooden vessel with iron hoops and a handle which two men would have been glad to use when carrying a large bucket. It was left upon a low ledge by the water.
+
+The Kraken held it experimentally. It appeared satisfied.
+
+Barnacle arrived with a jug of rum. He poured himself a drink and, after some hesitation concerning the quantity, filled the Kraken’s mug.
+
+“To the acquisition of a new public house!”
+
+The Kraken raised its mug.
+
+Barnacle looked at it.
+
+“To our guest!”
+
+The Kraken raised its mug again.
+
+“To the—”
+
+“Be quiet, Captain,” said Elizabeth. “You'll get it tipsy.”
+
+Professor Arrr, who had been standing nearby, repeated the word.
+
+“Tipsy.”
+
+He looked at the tentacle emerging from the water.
+
+Elizabeth looked too.
+
+She laughed.
+
+The sign was commissioned on Monday. It depicted a large creature in a state of conviviality, although the painter had some difficulty representing the precise anatomical arrangements by which such a creature might hold so great a mug.
+
+The Kraken inspected the finished sign with interest, then accepted its mug.
+
+The Tipsy Tentacle opened on Thursday.
+
+* * *
+
+By closing time on the first evening there had been two arguments, one small injury, a regrettable accident involving a pie, and a succession of visitors of whom rather more had paid their bills than the captain had predicted.
+
+Elizabeth stood behind the bar with her book.
+
+She was tired.
+
+She was also pleased.
+
+The last visitor was an elderly sailor who came in when the candles had nearly burnt down. He wanted nothing to drink. He was waiting for a boat, though he did not know when it would arrive.
+
+“May I sit a while?”
+
+“Of course.”
+
+Elizabeth made him some tea. He sat by the fire with his hands around the cup, and eventually fell asleep.
+
+When the boat arrived, someone came to collect him. He went out with the other man, leaving his empty cup on the table.
+
+Elizabeth washed it.
+
+She made the account of the day's business and shut the book.
+
+As she went to the door, she heard a quiet movement in the harbour. A familiar eye appeared beside the ledge.
+
+“Good night,” she said.
+
+The creature rested a tentacle upon the stone.
+
+She sat there for a few minutes, watching the lights upon the water and the ships moving gently at their anchors.
+
+It occurred to her that she had spent a great deal of her life discovering the places to which she might go.
+
+This was a place to which she might return.
+
+She went inside and turned the key.
+
+# Chapter XVI — The Gentleman Who Wished to Drown
+
+*Falmouth, 1 July 1809*
+
+![The Rescue](images/blackwater/plates/08-Chapter-VII-The-Rescue.jpg){.plate}
+
+It was a warm afternoon when Elizabeth Blackwater interrupted a young gentleman's acquaintance with the sea.
+
+She had gone down to the quay to examine a boat whose owner owed her money. The boat, she discovered, was in excellent condition. Its owner was not there.
+
+She was considering what could reasonably be done in his absence when she heard someone call from the water.
+
+A young man was clinging to a mooring rope some little distance from the shore. His clothes were sodden, and his expression was one of considerable annoyance.
+
+Elizabeth stepped into the boat and rowed towards him.
+
+“Would you like a hand?”
+
+He looked up at her.
+
+“I should prefer to be left alone.”
+
+“Then I suggest you choose a more convenient place to be alone.”
+
+He attempted to answer, but the effort of keeping his head above the water obliged him to postpone the argument.
+
+Elizabeth brought the boat alongside and helped him aboard.
+
+He spent some moments recovering himself.
+
+“I had been swimming.”
+
+“Yes.”
+
+“I was quite capable of reaching the shore.”
+
+“Clearly.”
+
+He looked at her with suspicion.
+
+She pushed away from the rope.
+
+“Do you always rescue strangers without their consent?”
+
+“Only when they appear likely to become an inconvenience to the harbour.”
+
+The young man laughed in spite of himself.
+
+On shore she discovered that he walked with a difficulty which he endeavoured, with little success, to conceal.
+
+She made no comment.
+
+“Come along,” she said. “I have a fire.”
+
+* * *
+
+At the Tipsy Tentacle he sat in a borrowed coat, with his boots beside the hearth and a glass upon the table.
+
+“What is your name?” Elizabeth asked.
+
+“George.”
+
+He looked pleased with the simplicity of his answer.
+
+“Bess.”
+
+He bowed, which would have been considerably more impressive had he not been wearing the carpenter's coat.
+
+He professed a desire to travel. Portugal, Spain, Greece, and places considerably farther away figured in his plans.
+
+“Have you been to Greece?” he enquired.
+
+“No.”
+
+“Nor I. Yet I am quite certain I shall love it.”
+
+“Then I hope it will have the good manners to resemble your expectations.”
+
+He took a drink.
+
+“Have you ever wished to escape from England?”
+
+“Quite often.”
+
+“From society?”
+
+“Frequently.”
+
+“From yourself?”
+
+Elizabeth thought about this.
+
+“Not successfully.”
+
+The young man smiled. He was considerably more attractive when amused than when occupied by the consideration of his own misfortunes.
+
+“Suppose one were to wish to drown?”
+
+“I should recommend a different ambition.”
+
+“Why?”
+
+“The world contains a surprising number of things worth being surprised by. You haven't seen most of them.”
+
+“Have you?”
+
+“No. That is why I keep looking.”
+
+He sat quietly for a while.
+
+Then he asked if she knew anything of poetry.
+
+“A little.”
+
+“Do you write?”
+
+“Accounts.”
+
+“Then you will hardly appreciate the difficulty of translating a sentiment into words.”
+
+“Have you ever tried translating a cargo into money?”
+
+He admitted that he had not.
+
+“Then you will hardly appreciate the difficulty of translating a barrel into a sentiment.”
+
+For the first time since she had rescued him he seemed entirely at ease.
+
+* * *
+
+The captain arrived at this juncture and was introduced to George, who was keen to learn some details of life at sea.
+
+Barnacle obliged.
+
+He had been telling the young man of an engagement off the coast of Barbary for nearly twenty minutes when Elizabeth, passing with a tray, remarked that the captain had not been present.
+
+“I had the particulars from a gentleman who was.”
+
+“Then perhaps the young man should meet the gentleman.”
+
+“He was lost.”
+
+“Where?”
+
+Barnacle considered the geography of his answer.
+
+George began to laugh. He laughed so vigorously that the borrowed coat fell open.
+
+The captain was offended. He went to the bar, where he explained that the younger generation had no proper understanding of adventure.
+
+Elizabeth returned with another glass.
+
+“Is your captain always like that?”
+
+“Only when conscious.”
+
+The young man looked around the room with some pleasure.
+
+He had come to Falmouth prepared for the romance of departure. He had expected the sea, the wind, and the distant prospect of unfamiliar lands to inspire him. A wet afternoon in a tavern, among men who made a living out of the sea rather than writing about it, had not been included in his plans.
+
+He spent the rest of the day there.
+
+* * *
+
+Towards evening a messenger came to find him.
+
+George rose reluctantly. His clothes were dry enough, although the boots remained in a condition which would require him to endure a certain amount of humiliation.
+
+He borrowed a pencil and asked Elizabeth for a piece of paper.
+
+She supplied one.
+
+He drew a bird in a few rather deft lines. It was black, with a large bill, and perched upon a branch which appeared to have suffered as much as the poet.
+
+“A raven,” he said.
+
+“Have you a particular affection for ravens?”
+
+“They seem a little more honest about their melancholy than other birds.”
+
+He added a few words beneath the drawing:
+
+*For the lady who declined to let me become a tragedy.*
+
+Bess studied it.
+
+“What shall you do when you arrive in Portugal?”
+
+“Look about me.”
+
+“An excellent beginning.”
+
+He bowed.
+
+This time he was wearing his own coat.
+
+She stood at the door and watched him walk towards the harbour. There were many young men like him, she thought: full of longing for distant places, and considerably less certain what they intended to do once they had arrived.
+
+She hoped he would find something worth looking at.
+
+The following morning a vessel was seen departing Falmouth.
+
+Elizabeth was in the kitchen when the cannon sounded. She did not go to the window.
+
+Instead, she stuck the little drawing above her desk, where the raven regarded her accounts with an expression of appropriate melancholy.
+
+# Chapter XVII — A Clock for Lisbon
+
+*Lisbon, September 1812*
+
+![The Loss at Sea](images/blackwater/plates/plate-Chapter-XVII-The-Loss-at-Sea.jpg){.plate}
+
+The watch had stopped before its owner died.
+
+It was a silver thing, large enough to occupy most of Elizabeth's palm, with a little royal crest upon the back. She had seen it often during the voyage, in the hand of the Portuguese gentleman who had entrusted her with the carriage of two trunks and a box of papers.
+
+He was travelling home.
+
+They had spent their evenings at sea teaching one another inconvenient words. Elizabeth's Portuguese was already good enough for trade, but she enjoyed discovering expressions which did not belong to the vocabulary of bargaining. The gentleman particularly admired the English word *nevertheless*. He pronounced it slowly, enjoying each portion of it.
+
+“Nevertheless,” he would say, before returning to an opinion they had already discussed.
+
+He was a good chess player and an indifferent sailor.
+
+On the fourth morning in port a young man came aboard to enquire after him. Elizabeth showed him to the cabin.
+
+The visitor emerged after a while.
+
+“Are you the lady who brought him home?”
+
+“Yes.”
+
+He put his hands together.
+
+“He is my uncle.”
+
+They went ashore to obtain the assistance of a physician.
+
+* * *
+
+The gentleman had spoken often of his sister, whose house lay somewhere in the older part of the city. He had described a tree in the courtyard and a little room in which his sister liked to sit in the afternoon.
+
+The room proved to be exactly as he had described it, though the tree had grown in his absence.
+
+Elizabeth went back to the ship to fetch the trunks and the papers.
+
+By evening she had taken a room in the city. The streets were crowded in a fashion which had little to do with the usual business of a port. People who had lost houses during the war sought news of neighbours. People who had lost neighbours sought news of houses. There were places where the plaster remained bright and newly painted, though the rooms behind it were empty.
+
+The next morning a woman stood outside Elizabeth's lodging carrying an infant. She had been directed there by the young man.
+
+Elizabeth invited her in.
+
+There was a letter to be delivered. It belonged to the gentleman, but was not addressed to anyone in Lisbon.
+
+The woman could not read it.
+
+She understood, however, that the letter concerned her husband.
+
+He had gone away with a merchant vessel several years earlier. His last message to her had come from Brazil. The gentleman, on his return to Europe, had encountered him, and had undertaken to carry his letter.
+
+Elizabeth read it.
+
+The husband was alive. He had found work. He was unable to return at present, but intended to send money as soon as possible.
+
+She translated the few difficult words into simpler ones.
+
+When she had finished, the woman asked her to read it again.
+
+Elizabeth did so.
+
+This time the woman closed her eyes.
+
+The infant, who had shown no interest in the fortunes of its father, drew a little fist through Elizabeth's sleeve.
+
+“Have you somewhere to live?” Elizabeth asked.
+
+The woman nodded, then shook her head.
+
+The young man was sent for. Among his uncle's friends they discovered someone who was able to assist her.
+
+The letter cost the woman nothing.
+
+Elizabeth had already made an entry against the charge for its delivery. She returned to her lodging and drew a line through the amount.
+
+* * *
+
+The gentleman died the following Thursday.
+
+His nephew came to tell her.
+
+Elizabeth went with him to the house, where his sister received her very kindly. They sat in the little room overlooking the courtyard.
+
+The sister wished to hear something of the voyage.
+
+Elizabeth described the chess games. She described her brother standing on deck one evening, attempting to explain to Captain Barnacle why an expression which the captain had translated literally would have been better translated as something entirely different.
+
+The sister laughed.
+
+It was a relief to hear it.
+
+Then she gave Elizabeth the watch.
+
+“My brother wished me to give you this.”
+
+Elizabeth protested.
+
+“He said you were always asking the time, and seldom had enough of it.”
+
+She recognised the joke.
+
+She took the watch.
+
+The sister turned it over.
+
+“It isn't going.”
+
+“Neither is mine, sometimes.”
+
+“It was my father's.”
+
+“Then it should remain in your family.”
+
+The woman looked at her.
+
+“You brought my brother home.”
+
+Elizabeth was silent.
+
+The sister closed her hand over the watch.
+
+“Please.”
+
+She accepted it.
+
+* * *
+
+She did not put the circumstances of the voyage into her account book. She made the ordinary entries concerning the freight, the provisions, the harbour charges, and the wages of the crew.
+
+What had taken place during her days in Lisbon belonged somewhere else.
+
+On the morning of departure she walked through the market and found a man able to repair the watch. He examined it with interest.
+
+“A good watch, madam.”
+
+“Yes.”
+
+“Very old?”
+
+“I don't know.”
+
+“Does it belong to you?”
+
+“Yes.”
+
+The watchmaker returned it later that day.
+
+It ticked steadily in her hand. The hours appeared to be of approximately the same length as before, though she kept listening to them.
+
+The business of obtaining a return cargo had been proceeding during the gentleman's illness. Elizabeth had bought several consignments of wine on her own account, and had undertaken to carry a few other merchants' goods as freight.
+
+By the time the watch was repaired, most of the cargo was aboard the *Arrrbitrary*. The harbour was crowded with ships, and landings and departures were no longer the orderly affairs of peacetime. There were soldiers to be provisioned, officials to be satisfied, and people seeking passage for quite different reasons. More goods were offered to Elizabeth on her last afternoon than she had been able to obtain in the whole of the preceding week.
+
+The man who offered them had a considerable quantity of wine which had missed another vessel. He could give her a very good price if she would take it all at once.
+
+She made an estimate of the space remaining in her ship.
+
+Seamus had been standing beside her. He waited until the man was out of hearing.
+
+“She's well down already.”
+
+“I think there is room.”
+
+“There's room in a house to put a horse in the parlour. That wouldn't make it a stable.”
+
+She went aboard and calculated the additional weight from the quantities declared by the merchant. It was within the capacity she had allowed for the vessel, although rather uncomfortably close to it.
+
+The carpenter pointed out that the passage home might not resemble the passage out.
+
+“We shall have a full ship either way,” she said.
+
+“Full and too full aren't the same.”
+
+She consulted the account again. The profit promised by the additional cargo was sufficient to cover the cost of several repairs she wished to make at Falmouth, including one which Seamus had been asking her to undertake all summer.
+
+There was nothing obviously wrong with her figures. She accepted the offer.
+
+The additional consignment was loaded, and by dusk the last of the harbour business was concluded.
+
+The captain at once wished to examine the watch. He was delighted with the little crest, and proposed a number of explanations as to how Elizabeth had obtained it. Several involved royal gratitude. One involved a princess.
+
+She let him speculate.
+
+That evening she listened to the watch in the darkness of her cabin.
+
+She thought about the little room in Lisbon, the tree, the woman with the infant, and the gentleman saying *nevertheless*.
+
+One ran out of words for some things.
+
+Nevertheless, the watch went on.
+
+* * *
+
+For two days the wind suited them. On the third, the sea began to run across the course of the vessel. The captain changed their heading and the men went about their work with that curious quietness which distinguishes an experienced crew from a company attempting to appear courageous.
+
+Elizabeth felt the change in the manner in which the vessel moved. She could not initially have said precisely what was different. There was a slight hesitation after each roll, as if the ship had a reason for returning less readily to the upright.
+
+She thought of the additional cargo.
+
+Before going below she looked at Seamus, who was lashing something near the foremast. He said nothing to her.
+
+By nightfall it was difficult to eat. The meal which the cook had contrived to provide was unexpectedly good, but only half of it reached the persons for whom it was intended. Peck went from one end of the ship to the other checking the condition of the cargo.
+
+He returned to the cabin with water running from his hair.
+
+“A cask has shifted.”
+
+“How much damage?”
+
+“Can't tell yet.”
+
+She put down her cup.
+
+He told her that the men had already been below, and that there would be further work before the morning. She went with him. Behind the cargo they could hear water, in a place where there ought not to have been so much of it.
+
+Seamus was waiting for them. He pointed towards a corner which was now inaccessible.
+
+“We'll have to get some of that out.”
+
+“Can it be moved?”
+
+“Aye. Where?”
+
+She understood what he meant.
+
+Above them the timbers groaned. Peck held the lantern steady with difficulty. Elizabeth had spent many years making the most of every foot of available space aboard her ship. For the first time the extent to which she had succeeded seemed a matter for dread.
+
+There was no place in which the troublesome cargo could safely be moved. And there would be less possibility of making a satisfactory repair while it remained where it was.
+
+“Very well,” she said. “Get the men.”
+
+* * *
+
+By morning one of the men had been injured.
+
+He had been working when the ship rolled and a great weight shifted nearby. A cry came from the darkness. Elizabeth went down with Seamus and found the man sitting on the floor with blood running down his face. He was conscious but unable to stand. They brought him up between them.
+
+At the top of the ladder the ship lurched. Elizabeth caught the edge of the opening with her shoulder. For an instant her hand ceased to obey her, and she was afraid that she would drop the man.
+
+Someone took his weight.
+
+It was Barnacle.
+
+“Go and sit down, Bess.”
+
+They got the injured man into the cabin. There was nowhere to sit which was altogether dry. Elizabeth fetched what was required, and the captain left her with him while he returned to the deck.
+
+For a while she held the man's hand. He asked her a question about the ship.
+
+“We're still on it,” she said.
+
+He laughed weakly.
+
+She wanted to promise him that the vessel would reach Falmouth. She knew as she looked at him that a promise would serve nobody but herself.
+
+“Seamus is attending to her.”
+
+The man nodded.
+
+He had been at sea with them for five years. She knew his wife and his two children. She had bought a little cap for the younger child in Lisbon.
+
+She thought of all the sums which she had entered in her books to represent the wages of men. How disproportionate to the value of the thing itself a number could be.
+
+Peck came to the door.
+
+“The carpenter wants you.”
+
+She went.
+
+* * *
+
+In the small space where they stood, it was possible to hear without seeing some of the things which were happening to the rest of the ship.
+
+Seamus told her plainly that they needed to lighten her.
+
+There was no time to examine the policies or calculate what they stood to lose. A considerable part of the cargo was not theirs at all. The space they most needed to clear was occupied by the wine Elizabeth had purchased on the last afternoon in Lisbon.
+
+“Take mine,” she said.
+
+He paused for no more than a moment.
+
+“All of it, if you have to.”
+
+The men began.
+
+Elizabeth watched from a place where she could be of some assistance. It surprised her that the lost wine did not look beautiful or valuable. The casks were large, inconvenient things which would have made the fortune of some people in Falmouth for a little while, and which were now keeping the men from doing something much more urgent.
+
+One by one they went over the side.
+
+There was no ceremony.
+
+Towards evening the motion of the ship altered. The men had room to work. Peck came to tell her that they could now get at the place Seamus wanted to inspect.
+
+She thanked him.
+
+He went away before she had time to say anything else.
+
+For the remainder of the night the crew worked in circumstances which none of them would willingly have described as satisfactory.
+
+Elizabeth stayed on her feet for as long as she could be of use. At one point she went below for her little compass, meaning to see whether it could help her make sense of an observation which she had been unable to repeat.
+
+She found it in the pocket of her coat.
+
+The case had been struck when she helped bring the injured man up the ladder. Its glass was cracked, and the needle, no longer resting freely upon its pivot, made an uncertain movement when she turned the case.
+
+She tried it again.
+
+There was no time to attend to it. She put it away and went where she was needed.
+
+* * *
+
+The weather moderated before noon on the following day.
+
+The men emerged slowly into the light. The deck and several of their possessions had suffered. One of the boats had been damaged. There were marks everywhere of things having moved farther than their owners had ever intended.
+
+Nevertheless the ship was still afloat.
+
+Elizabeth found Seamus at the rail.
+
+“I'm sorry,” she said.
+
+He looked out over the water.
+
+“Aye.”
+
+“I knew what you meant.”
+
+“Aye.”
+
+“I thought the figures—”
+
+He turned to her.
+
+“You don't have to explain them to me.”
+
+She remembered her own irritation when the seller in Falmouth had assured her that the ship was sound. How easily an intelligent person could become a stupid one when the answer she wanted was particularly convenient.
+
+She stood beside Seamus.
+
+“What do you need?”
+
+He told her.
+
+She fetched it.
+
+By the time they sighted the English coast, the injured man was able to eat for himself. He had still not recovered the use of one arm. The ship limped towards Falmouth in a pleasant afternoon breeze, looking, from a distance, like any other merchant vessel coming home.
+
+Elizabeth stood at the rail.
+
+The silver watch ticked in her pocket.
+
+* * *
+
+In the days which followed there were papers to prepare, damage to inspect, and claims of various sorts to consider. Elizabeth did not pretend that the loss of the casks had been an event which nobody could have anticipated.
+
+Her declaration of the loss was a brief one. She stated the circumstances, and entered the quantity of wine which had been abandoned.
+
+She told the other owners that the extra consignment had been accepted for her own account and against the carpenter's advice. There would be no deduction from the crew's agreed wages on account of the loss. The owners would have to find the money required for repairs, but she would bear the loss on the cargo herself.
+
+She feared that it would be a very long time before the sum could be recovered from the profits of the tavern.
+
+The captain read her account twice. He asked whether she intended to enter the damaged compass among the things lost upon the voyage.
+
+“No. I still have it.”
+
+“Is it of any use?”
+
+“No.”
+
+He seemed about to make a remark. Instead he put down the report.
+
+“Well,” he said, “we got home.”
+
+She looked at him and thought of the man whose weight he had taken from her on the ladder.
+
+“Yes. We did.”
+
+The injured man's wages were paid. His wife arrived at the tavern one morning with both children, and Elizabeth gave the young one the little cap from Lisbon. It fitted.
+
+The man himself came in a few weeks afterwards. He could not yet return to sea, but was helping Seamus with work which did not require both hands. They sat together at the bar. Elizabeth paid him to help with the repairs to the tavern while the ship was in the yard.
+
+She did not ask him to thank her for anything.
+
+She had been aboard ships which had suffered losses without anybody having made a mistake. This had not been one of them.
+
+In the evening she took out her account book. She wrote down the final cost of the voyage, including the additional work on the ship and the wine which was somewhere at the bottom of the Atlantic.
+
+Then she drew a line beneath it.
+
+The result was a loss.
+
+She had been properly taught to recognise one.
+
+She shut the book and took the silver watch from her pocket. Afterwards she took out the brass compass and tried once again to free its needle. It would not move as it ought.
+
+She contemplated asking Seamus to mend it. But it occurred to her that for most of the evening she had been looking at it without the least expectation that it would tell her which direction to take.
+
+She put it back in its case.
+
+# Chapter XVIII — The Thirteenth Chair
+
+*Falmouth, December 1816*
+
+![The Thirteenth Chair](images/blackwater/plates/09-Chapter-VIII-The-Thirteenth-Chair.jpg){.plate}
+
+There were twelve chairs in the Tipsy Tentacle.
+
+There had been twelve when Elizabeth acquired the establishment, and although the individual chairs had occasionally changed—through breakage, theft, and the captain's regrettable experiments in balance—the number had remained constant.
+
+On a cold December evening she discovered a thirteenth.
+
+It stood by the fire.
+
+The chair was oak, of excellent workmanship, with an upright back and a little horseshoe-shaped mark upon the arm. Elizabeth was certain that she had seen it somewhere before.
+
+She could not remember where.
+
+“Have you purchased a chair?” she asked Seamus.
+
+“No.”
+
+“Repaired one?”
+
+“No.”
+
+“Counted them lately?”
+
+He counted.
+
+“Thirteen.”
+
+“Did you notice anything unusual?”
+
+“There's an extra one.”
+
+She thanked him for his assistance.
+
+The door opened and an elderly woman entered, wearing a remarkably dry cloak. It had been raining all afternoon.
+
+“Is this seat taken?”
+
+Elizabeth looked at the oak chair.
+
+“No.”
+
+The woman sat.
+
+“Will you have something?”
+
+“In a little while.”
+
+The woman warmed her hands.
+
+* * *
+
+The clock stopped at about a quarter before nine.
+
+Peck noticed it first.
+
+“Quarter before nine,” he announced, and then repeated the announcement some time afterwards.
+
+Elizabeth fetched a stool and tried the clock. Its hands resisted her with a gentle but quite unnecessary firmness.
+
+“Leave it,” said the elderly woman.
+
+“Why?”
+
+“It isn't finished.”
+
+Elizabeth looked at her.
+
+“What's your name?”
+
+“Is that necessary?”
+
+“No.”
+
+She returned to the bar.
+
+A man entered, bringing with him the smell of a summer morning. He asked for a glass of beer and enquired whether a certain person had been there. Elizabeth had not heard the name before.
+
+The woman by the fire nodded in the direction of an empty chair.
+
+He went to it.
+
+Another visitor arrived, then another. They spoke quietly to the elderly woman; sometimes she appeared to answer, sometimes she merely looked at them.
+
+A girl came in holding a little parcel. She asked whether she might wait for her brother.
+
+“Certainly,” said Elizabeth.
+
+“Will he be late?”
+
+“I don't know.”
+
+The girl sat down.
+
+There was no need to charge anybody for anything. Bess discovered that the visitors had already paid, though she could not recall taking their money.
+
+The door opened again.
+
+A man stood on the threshold.
+
+Elizabeth saw him and put down the glass she was holding.
+
+He was not wearing the coat in which she remembered him, but the way in which he stood, with one hand upon the doorframe, was so familiar that she momentarily forgave the years for their passage.
+
+“Hello, Lizzie,” he said.
+
+She had not heard that voice for a very long time.
+
+“Hello.”
+
+He came towards her.
+
+There were so many things which she might have said to him. She had often imagined saying them. Now he was standing before her, and all the speeches she had composed so carefully appeared quite absurd.
+
+She took his hand.
+
+It was warm.
+
+* * *
+
+They sat by the fire.
+
+The elderly woman had relinquished the oak chair. He sat in it as if no other chair in the world could possibly have suited him so well.
+
+He asked her how she was.
+
+“Very well.”
+
+“I am pleased.”
+
+“And you?”
+
+“Very well.”
+
+It seemed perfectly satisfactory.
+
+He enquired about her business. She explained that she had purchased a tavern, that the roof had required more work than she had anticipated, and that her principal remaining difficulty was a captain who refused to understand the difference between a debt and a promise to pay.
+
+He laughed.
+
+She asked whether he would like a glass of whisky.
+
+“Yes, please.”
+
+She brought two.
+
+They talked for a while. She told him of places she had been, ships she had owned, acquaintances she had made, and a very large creature of whom she was particularly fond.
+
+He listened as he had always listened.
+
+Eventually she found herself describing an afternoon in which she had been given a compass. She stopped.
+
+“I'm afraid I've broken it.”
+
+“Have you?”
+
+“Yes.”
+
+“Does it matter?”
+
+“I had hoped to keep it.”
+
+“Then keep it.”
+
+She did not reply.
+
+He reached across and touched her hand.
+
+Neither looked at the clock.
+
+A little later he put down his glass.
+
+“I must be going.”
+
+Elizabeth did not ask where.
+
+At the door he kissed her forehead. She was surprised to discover that she could remember exactly the feel of the kiss.
+
+Then he was gone.
+
+* * *
+
+The rain had stopped.
+
+A little breeze carried the smell of the harbour into the room.
+
+The clock struck nine.
+
+The regulars appeared to be engaged in precisely the same conversations in which they had been engaged a quarter of an hour earlier. Barnacle was explaining why an entry in his account ought to have been made in pencil. Peck was attempting to convince him that the medium in which a debt was recorded had no bearing upon its amount.
+
+The elderly woman was nowhere to be seen.
+
+Elizabeth walked to the fireplace.
+
+There were twelve chairs in the tavern.
+
+She counted them a second time.
+
+Twelve.
+
+There was a glass on the floor beside the hearth.
+
+She picked it up, washed it, and returned it to the shelf.
+
+She stood for a while looking at the place where the chair had been. She had the curious feeling that something she had lost, without ever having been entirely willing to accept its loss, had been returned to her for an hour.
+
+She turned the clock's little winding key.
+
+Then she went back behind the bar.
+
+Twelve, she decided, were sufficient.
+
+# Chapter XIX — The Girl Who Collected Monsters
+
+*Lyme Regis, April 1818*
+
+![A Fossil on the Shore](images/blackwater/plates/plate-Chapter-XIX-The-Fossil-Fish.jpg){.plate}
+
+A girl in an old coat was sitting beside a heap of stones.
+
+Elizabeth had been watching her from the path above the shore. It was a cold day, with a wind coming in off the sea. The girl was working carefully upon one of the stones with a tool which she used with notable economy.
+
+A gentleman approached her.
+
+“Found anything pretty?”
+
+The girl held up a stone.
+
+The gentleman turned it over.
+
+“How much?”
+
+She named a price.
+
+He offered rather less than half of it.
+
+She took the stone back.
+
+Elizabeth, who had observed this transaction with considerable approval, sat beside her when the gentleman had gone.
+
+“What is it?”
+
+“A fish.”
+
+Elizabeth looked at the stone.
+
+“A remarkably still fish.”
+
+The girl showed her the markings. She pointed out the head and the arrangement of the bones.
+
+“Did you find it here?”
+
+“Further along.”
+
+“Did you know what it was when you found it?”
+
+“Not immediately.”
+
+Elizabeth watched her uncover a little more of the fish.
+
+“What happens if you strike it in the wrong place?”
+
+“You break it.”
+
+“Then I imagine the important part of your work is knowing where not to strike.”
+
+The girl looked up.
+
+“Yes.”
+
+She resumed her work.
+
+Elizabeth was pleased. Most of the occupations she had known had required much the same principle.
+
+* * *
+
+The girl's family had been collecting such things for years. She told Elizabeth of specimens her brother had found and others which she herself had taken from the rock. Some had been sold to gentlemen who had travelled considerable distances to acquire them.
+
+“Do the gentlemen collect them?”
+
+“Some do.”
+
+“And the others?”
+
+“They collect me.”
+
+Elizabeth laughed.
+
+The girl took her to a place where she had found part of something which she did not yet understand.
+
+A portion of a bone was visible. The rock around them contained a great many other shapes, and the cliff rose above them in layers of grey and brown.
+
+Elizabeth thought of the sea creatures with which she was familiar.
+
+“Have you ever found anything very large?”
+
+“Yes.”
+
+“Something with a great many arms?”
+
+“Not that I could tell.”
+
+Elizabeth described an animal she had once seen in the Atlantic.
+
+“Was it dead?”
+
+“No.”
+
+The girl was disappointed.
+
+“Then you don't know what it looks like inside.”
+
+“Not exactly.”
+
+“That would be interesting.”
+
+“I daresay it would disagree.”
+
+The girl smiled.
+
+A little way off, two men were examining the cliff. One of them beckoned to her.
+
+She went to see what they wanted.
+
+Elizabeth remained with the partly exposed bone.
+
+* * *
+
+The men were interested in a different piece of rock, which they had been unable to identify. The girl examined it and told them what she thought it was. One made a note in his book.
+
+Elizabeth watched him.
+
+When they returned, the girl was carrying a tool which one of the gentlemen had borrowed. He had returned it blunt.
+
+She sat down and began sharpening it.
+
+“Did he pay you?”
+
+“For the stone, when I've got it out.”
+
+“And for telling him what it is?”
+
+The girl laughed.
+
+“He'll put that in his book.”
+
+Elizabeth remembered a woman working at a window by candlelight, and a woman standing in the cold beside a telescope. A good many books had been made in such circumstances.
+
+The girl took a piece of paper out of her pocket. On it were some words which Elizabeth could scarcely make out, beside a drawing of a section of the cliff.
+
+“Where did you learn to do that?”
+
+“Here.”
+
+She pointed at a line across the paper and then at the cliff. Elizabeth had been attempting to establish the direction from which the rain would shortly arrive. The girl's attention was directed to a quite different question: the exact level at which the bone had been found.
+
+“Does it matter?”
+
+“Another piece may be in the same bed. If I find one much higher up, that may belong to a different animal.”
+
+Elizabeth considered this. She had supposed that a fish might be found anywhere in the rock, much as a fish might once have been found anywhere in the sea.
+
+“Then the place is something you sell with the stone.”
+
+The girl nodded.
+
+“If I remember it.”
+
+“Would a gentleman pay more for knowing it?”
+
+“Not always. But if he comes back and asks, I'd better know.”
+
+They went over the drawing together. Elizabeth suggested adding a mark identifying the person to whom a particular specimen had been sold. The girl thought that that would be useful, particularly when two gentlemen wanted to see something which could only be sold to one of them.
+
+Elizabeth then pointed to a piece of rock which appeared to her to contain a beautifully marked little creature.
+
+The girl examined it.
+
+“That's a crack. Look at the other side.”
+
+Elizabeth did so.
+
+The lines continued through the stone.
+
+“I should probably have bought it.”
+
+“Then I advise you not to collect fossils.”
+
+Elizabeth laughed and handed it back.
+
+A little afterwards the gentleman who had offered half the price of the fish returned.
+
+He wished to know whether she had reconsidered her figure.
+
+“No.”
+
+He would be prepared to pay somewhat more.
+
+The girl considered the fish.
+
+She named her original price.
+
+He bought it.
+
+Elizabeth congratulated her.
+
+“Now I can have some dinner,” said the girl.
+
+* * *
+
+They went to a small shop and obtained something to eat.
+
+Elizabeth asked her what she intended to do when she had sufficient money to do whatever she wished.
+
+“Buy better tools.”
+
+“Then what?”
+
+“Find things.”
+
+Elizabeth smiled.
+
+The girl spoke with enthusiasm of the shapes she had found. She drew several of them upon a scrap of paper. The creatures in her drawings were strange, but not strange in the manner of monsters invented by men who had never seen them. Their limbs appeared to have purposes. Their teeth seemed to belong to mouths capable of doing something with them.
+
+Elizabeth thought they were beautiful.
+
+“Were there really such animals here?”
+
+“Not here, as it is now.”
+
+The girl pointed across the water.
+
+“Before.”
+
+Elizabeth looked out at the sea.
+
+“How long before?”
+
+The girl shook her head.
+
+“A very long time.”
+
+They finished their dinner.
+
+* * *
+
+Elizabeth purchased a small stone containing the tightly coiled remains of an animal, not because she wished to own a curiosity, but because the girl had spent time showing her how to distinguish the form of the animal from the lines made by the stone itself.
+
+She paid the price asked.
+
+At the end of the afternoon they parted.
+
+The girl went home with her tools. Elizabeth returned to the vessel in which she had come to Lyme, with the stone in her pocket.
+
+She had spent her life at the edge of a world whose boundaries were constantly surprising her. She had seen things in the sea which she had often been unable to describe to other people.
+
+Now a girl had shown her something equally astonishing which the sea had ceased to contain.
+
+She wrapped the stone carefully before putting it away.
+
+Some things, she decided, belonged on a shelf. Some belonged in a book.
+
+And some belonged to the people who knew how to find them.
+
+# Chapter XX — The Door Beneath the Tentacle
+
+*Falmouth, December 1819*
+
+![The Door Beneath the Tentacle](images/blackwater/plates/plate-Chapter-XX-The-Door-Beneath-the-Tentacle.jpg){.plate}
+
+For eleven years the key had hung on the nail.
+
+From time to time a visitor to the cellar observed the door at the back of the passage and asked Elizabeth what was behind it.
+
+“Stone, mostly,” she would say.
+
+Nobody had ever been able to contradict her.
+
+On a cold afternoon, while Seamus was engaged in the repair of a shelf, there came a knock from the other side of the door.
+
+He listened.
+
+There was a second knock.
+
+He went upstairs.
+
+“Bess.”
+
+Elizabeth looked up from a book.
+
+“There's a gentleman in the cellar.”
+
+“Who?”
+
+“I don't know.”
+
+“Has he had something to drink?”
+
+“I haven't seen him.”
+
+“Then why do you suppose he's a gentleman?”
+
+“He knocked.”
+
+They went down together.
+
+The door was dry, though the walls beside it were damp. Elizabeth fetched the key. It turned without resistance.
+
+Behind the door there was no cellar.
+
+There was a passage which opened upon a little beach.
+
+The sky was blue.
+
+Seamus said something.
+
+Elizabeth did not disagree with him.
+
+On the beach, seated upon an overturned boat, was a woman repairing a net. Her face was shaded by a broad hat. Beside her stood a young boy.
+
+“Good afternoon,” said the woman.
+
+Elizabeth stepped out.
+
+The air smelt of warm stones.
+
+“Where are we?”
+
+“Here.”
+
+Elizabeth looked back. The door stood in a wall, beyond which the passage of the Tipsy Tentacle was plainly visible. Seamus was standing in it and had an expression which she found reassuringly ordinary.
+
+The boy got up.
+
+“Have you seen my boat?”
+
+He pointed to the boat on which the woman sat.
+
+“That one?”
+
+“No.”
+
+He looked out across the water.
+
+Elizabeth followed his gaze.
+
+There was a little boat coming towards the shore. It was empty.
+
+The woman put down the net.
+
+“Ah.”
+
+She took the boy's hand.
+
+He seemed pleased.
+
+Together they went down to the water.
+
+Elizabeth watched them enter the boat. They began to row away. After a little while the boy turned and waved.
+
+There was no more to be seen.
+
+When Elizabeth returned to the passage, Seamus was still there.
+
+“Did you see them?”
+
+“Yes.”
+
+“Good.”
+
+They shut the door.
+
+* * *
+
+In the evening the captain arrived with an account of something which he had not quite seen.
+
+Elizabeth offered him a glass and told him about the door.
+
+He put down the glass.
+
+“A passage to another place?”
+
+“Apparently.”
+
+“An opportunity!”
+
+“For what?”
+
+“Exploration.”
+
+He collected Professor Arrr, Peck, a lantern, his hat, and a coil of rope. Elizabeth followed them downstairs.
+
+The door opened upon an ordinary cellar containing three barrels, a damaged chair, and a broom.
+
+Barnacle was disappointed.
+
+He examined the wall.
+
+“There must be a mechanism.”
+
+Professor Arrr examined the floor.
+
+“There may be a mathematical explanation.”
+
+Seamus, who had seen the beach, suggested that they should not be too disappointed to find a dry cellar in an establishment in which dry cellars had never been particularly plentiful.
+
+Elizabeth returned the key to the nail.
+
+* * *
+
+Over the next week a number of people heard the knock.
+
+Once the captain opened the door and came back upstairs without his lantern. He told Elizabeth that he had seen a great ship lying in a quiet bay, and that a man aboard her had called out a name he knew.
+
+He had gone no farther than the threshold.
+
+“Whose name?”
+
+Barnacle folded his hands upon the bar.
+
+“Does it matter?”
+
+“No.”
+
+She fetched him a glass of rum.
+
+He drank it slowly.
+
+Peck recovered the lantern from the cellar the next morning. It was unlit.
+
+* * *
+
+On Christmas Eve a woman who had come into the tavern to keep warm sat beside the fire. She had made a long journey to Falmouth.
+
+There was nothing remarkable about her except that she was waiting for news of her son.
+
+Elizabeth brought her a bowl of soup.
+
+She explained that her son had gone to sea, and that a ship from which he had last been reported had arrived in the harbour.
+
+She had not found him.
+
+Elizabeth made some enquiries. There was an unfortunate resemblance between the names of two vessels. Neither was the one aboard which the boy had sailed.
+
+The woman listened.
+
+“Then I suppose I shall wait.”
+
+“Yes.”
+
+It was the answer Elizabeth least liked to give.
+
+She offered the woman a room for the night.
+
+At a little before midnight there came a knock upon the cellar door.
+
+Elizabeth went downstairs.
+
+It opened upon a windy quay. A vessel lay nearby, and a young man stood beside a pile of baggage.
+
+He was speaking to somebody on the ship. The wind made the words difficult to hear.
+
+Elizabeth went to the edge of the passage.
+
+“Which port is this?”
+
+The young man did not turn.
+
+She called again.
+
+A man came down the gangplank and the two young fellows picked up their baggage. They went away along the quay. Elizabeth could hear their footsteps upon the stones for a while, until the door swung gently against her hand.
+
+She opened it again.
+
+There were three barrels and a broom.
+
+Upstairs the woman was still awake.
+
+“Did somebody come to the door?”
+
+Elizabeth took off her wet shoes.
+
+“I thought so.”
+
+“Was it a young man?”
+
+She hesitated.
+
+“Yes. But I couldn't tell where he was.”
+
+The woman was silent.
+
+“Did he look well?”
+
+“Whoever he was, yes.”
+
+She made the woman another cup of tea.
+
+At breakfast the next morning the woman was making arrangements to visit somebody in Plymouth who might know the ship's owner. Elizabeth put her in touch with a woman there whose address she knew; then she told her where she might obtain passage.
+
+There was a little money to find, which she and Peck contrived to find without involving the captain.
+
+On her way out the woman stopped at the door.
+
+“Thank you for telling me.”
+
+Elizabeth wanted to say that what she had seen might not have been the woman's son. But she had said that already, as clearly as she was able.
+
+“Write if you hear anything.”
+
+The woman promised.
+
+She went towards the quay.
+
+Elizabeth never discovered whether she had any connection with the young man behind the door.
+
+* * *
+
+By the New Year the knock was heard no more.
+
+The door remained, and the cellar behind it was certainly drier than the other cellar. Elizabeth made use of it for storing several articles which had previously occupied too much room in the kitchen.
+
+Once she went down after closing time and tried the key. It opened upon the three barrels and the broom.
+
+She shut it.
+
+At the bar the captain asked whether it was working again.
+
+“It works perfectly well.”
+
+“I mean—”
+
+“I know what you mean.”
+
+They sat beside the harbour with two glasses and the Kraken's enormous mug. The captain spoke for a little while of a passage which he hoped to make in the spring.
+
+Elizabeth listened.
+
+The creature stretched an arm towards the cellar wall, rested it briefly upon the stone, and withdrew it.
+
+She looked at the wall.
+
+Then she looked at the water.
+
+There were some doors, she thought, which were helpful precisely because one could not open them whenever one pleased.
+
+The key remained upon the nail.
+
+# Epilogue — A Satisfactory Account
+
+*Falmouth, 1820 — the morning after the Prologue*
+
+The Portuguese frigate was still in the harbour when Elizabeth came downstairs.
+
+The Kraken had gone beneath the water, leaving a large damp mark beside the wall and an empty mug in the place where it belonged. Someone was unloading a little boat. A gull on the roof of the next house was making a complaint which none of the inhabitants appeared disposed to investigate.
+
+She opened the window.
+
+It was a good morning.
+
+She made herself some coffee and sat at the table beside the fire. She had taken the little box of things upstairs the night before, brought it down again, and now took from it the brass compass in its worn case.
+
+She had been intending for years to ask Seamus whether anything might be done about the needle.
+
+She looked at it.
+
+Then she shut the case and put the compass back in the box.
+
+At about this time Captain Barnacle arrived.
+
+He had brought her a folded paper.
+
+“An account of my intentions for the present year.”
+
+“Is it a long one?”
+
+“Only three pages.”
+
+She looked at the paper.
+
+“Have you accounted for the previous year?”
+
+He fetched another paper from his pocket.
+
+This was a bill which she had given him the preceding evening. Upon it he had made several annotations.
+
+She read them.
+
+“Captain.”
+
+“Yes?”
+
+“What does 'provisionally discharged' mean?”
+
+He explained.
+
+“Then it isn't discharged.”
+
+“Not in the strictly financial sense.”
+
+She handed him the bill.
+
+“Try the strictly financial sense.”
+
+He sat down.
+
+Presently Peck arrived, followed by Professor Arrr and Seamus. There was a great deal of conversation concerning the wind, the tide, the frigate, the properties of a particular variety of cheese, and the fact that the captain appeared to have made no definite arrangements concerning any of the things in his list of intentions.
+
+Elizabeth went to the kitchen.
+
+They ate breakfast together.
+
+* * *
+
+In the afternoon she received a visitor who asked if she was Elizabeth Blackwater.
+
+“Yes.”
+
+The visitor explained that he was collecting accounts of interesting people who had lived in Falmouth. He had heard that she had travelled very extensively. He wished to know some particulars of her life.
+
+Elizabeth asked him what particulars he generally recorded.
+
+“Birth, marriage, the principal events of a person's career.”
+
+“Then you'll find me rather unsatisfactory.”
+
+He laughed politely.
+
+“Would you say that you have led an interesting life?”
+
+“Yes.”
+
+“Have you done anything particularly remarkable?”
+
+She thought about this.
+
+There were the nights when they had been unable to see the stars, the ports she had never intended to visit, the great grey animal waiting by the ship, the people who had asked her to remember them, and those whose names she had never known.
+
+There were the faces of her parents. There was a silver thimble.
+
+She could remember precisely the sound which the clock in the tavern had made when it began to go again.
+
+“I have done quite a lot of things.”
+
+“Have you kept a record?”
+
+“Some of them.”
+
+“Would you permit me to see it?”
+
+She fetched him a recent account book.
+
+The visitor was very much disappointed.
+
+There were entries concerning butter, cheese, coal, wages, and a great many quantities of rum purchased at different times by the same gentleman.
+
+“Are these your adventures?”
+
+“Some of them.”
+
+He smiled.
+
+They spoke for a little while. Elizabeth gave him some tea and told him a thing or two about the harbour. She told him nothing of the door.
+
+Eventually he closed his book.
+
+“I am afraid that I shall be obliged to leave most of your life unrecorded.”
+
+“So shall I.”
+
+She saw him to the door.
+
+He went away.
+
+* * *
+
+That evening the frigate departed.
+
+Elizabeth stood beside the quay as the vessel moved down towards the mouth of the harbour. Its sails grew smaller against the darkening water.
+
+Beside her the Kraken watched.
+
+“Would you like to go?”
+
+A tentacle touched the stone.
+
+She smiled.
+
+“Perhaps another day.”
+
+She went inside and opened the account book.
+
+Captain Barnacle had paid a portion of his bill.
+
+She entered the amount.
+
+There was a smaller sum remaining, against which he had made another annotation. She left it as it was.
+
+On a new page of a very old green notebook, she drew a small bird.
+
+For a time she held the pencil above the page. Then she closed the book.
+
+Outside, there was a splash.
+
+“Good Lord!” cried Captain Barnacle. “The creature's got my hat!”
+
+Elizabeth laughed.
+
+She went to the door.
+
+# Historical endnotes
+
+The historical visitors in Chapters II, V, VII, and XVI are Robert Burns, Mary Wollstonecraft, Erasmus Darwin, and Lord Byron, respectively. Their meetings and conversations with Elizabeth Blackwater are fictional, as are the poem, inscriptions, and drawing. The original poem attributed to the character in Chapter II was composed for this novel and is not authentic Burns poetry. The date in Chapter XVI is the invented encounter on 1 July, consistent with the documented departure from Falmouth on 2 July 1809. The rescue and dialogue are inventions, not an account of a real drowning attempt. For the historical itinerary see the [Oxford Dictionary of National Biography](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article/579526849). Not every period detail has been independently verified.
+
+The following notes identify the historical figures appearing in the chapters. They are intentionally not named in the chapter titles or illustration directions. All encounters, dialogue, private circumstances, and Elizabeth's participation are invented.
+
+- **Chapter IX, The Business of Being Amused:** Humphry Davy (1778–1829) worked at Thomas Beddoes's Pneumatic Institution in Bristol from 1798 and investigated nitrous oxide. The report and dinner are fictional; the gentleman who makes books is deliberately unidentified. See the [Royal Institution biography](https://www.rigb.org/explore-science/explore/person/sir-humphry-davy-1778-1829).
+- **Chapter XI, An Account of the Stars:** William Herschel (1738–1822) and Caroline Herschel (1750–1848) worked with astronomical instruments in Slough. Their observations and instruments were real; Caroline was an independent discoverer of comets and compiled a star catalogue as well as assisting her brother. The particular observations shown, Elizabeth's visit and all dialogue are invented. See [MacTutor’s Caroline Herschel biography](https://mathshistory.st-andrews.ac.uk/Biographies/Herschel_Caroline/). See the [Royal Society Picture Library, Herschel reflecting telescope](https://pictures.royalsociety.org/image-rs-12159).
+- **Chapter XIV, An Eligible Misunderstanding:** Jane Austen (1775–1817) resided in Southampton between 1806 and 1809. This party, the girl and her suitors, and the conversation with Elizabeth are fictional. See the [Jane Austen Society's Southampton account](https://janeaustensociety.org.uk/jane-austen/places/southampton/).
+- **Chapter XIX, The Girl Who Collected Monsters:** Mary Anning (1799–1847) collected and sold fossils near Lyme Regis from a young age. The fish specimen, dialogue, sale, and account form described here are invented. See the [Natural History Museum biography](https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html) and [Oxford University Museum of Natural History biography](https://www.oumnh.ox.ac.uk/learn-mary-anning-0).
+
+The novel establishes fictional dates for the purchase of the Arrrbitrary (1790), encounter with the Kraken (1794), Archibald's death (1806), and acquisition of the Tipsy Tentacle (1808). No claim is made that the invented magical incidents, ships, establishments, individuals, or commercial arrangements are historical facts.
+
+- **Chapter IV, The Price of a Leaky Ship:** The Scottish discussion of the adjective *statistical* is inspired by Sir John Sinclair's new statistical inquiry in 1790; the father's letter, commercial arrangements and motto are inventions. The statistical usage is a deliberate literary joke, not a claim that the modern probability-related meaning was established at that date. See the [Statistical Accounts of Scotland](https://stataccscot.ed.ac.uk/static/statacc/dist/support/introduction).
+- **Chapter XVII, A Clock for Lisbon:** The homeward ordeal, losses and injury are entirely fictional. The vessel and type of maritime commerce have not received an independent technical-historical review.

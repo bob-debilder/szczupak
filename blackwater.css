@@ -1,0 +1,9 @@
+/* Blackwater reading edition; leave the rest of Szczupak Press unchanged. */
+.blackwater-edition {text-align:center;margin:1.5em auto 3em}
+body {font-size:1.28rem;line-height:1.7}
+main.content {max-width:900px}
+main.content h1:not(.title) {margin:2.2em 0 .6em;font-size:clamp(1.8rem,4vw,2.5rem)}
+main.content figure {text-align:center;margin:1.7em auto}
+main.content img.plate,main.content img.frontispiece {max-width:min(100%,480px);height:auto}
+main.content figcaption {font-size:.9em;color:#5a5249;font-style:italic}
+@media(min-width:900px) and (hover:hover) and (pointer:fine){main.content{font-size:1.5rem}}
